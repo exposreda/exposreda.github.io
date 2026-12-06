@@ -1,0 +1,1 @@
+(()=>{function polish(){document.querySelectorAll('.welcome055').forEach(w=>{const p=w.querySelector('p');if(p)p.textContent='Твой проводник в мире выставок. Найду материалы, подскажу выставки и помогу подготовиться.';});}const r=render;render=function(){r();polish()};const a=showArticle;showArticle=function(i){a(i);polish()};polish();})();

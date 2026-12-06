@@ -1,12 +1,19 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+SEQUENCE:1
 UID:woodex@exposreda.ru
-DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261205
 SUMMARY:Woodex 2026
-LOCATION:Москва\, Крокус Экспо
+LOCATION:Красногорск\, ул. Международная\, 16\, 1
+ 8\, 20
+DESCRIPTION:Оборудование и технологии деревоо
+ бработки и мебельного производства.
+URL:https://exposreda.ru/exhibitions/woodex/
 END:VEVENT
 END:VCALENDAR

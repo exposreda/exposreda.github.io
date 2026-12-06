@@ -1,12 +1,19 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+SEQUENCE:1
 UID:ladya@exposreda.ru
-DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261221
 SUMMARY:Ладья. Зимняя сказка 2026
 LOCATION:Москва\, Тимирязев Центр
+DESCRIPTION:Выставка-ярмарка изделий народных
+  художественных промыслов и декоративно
+ -прикладного искусства.
+URL:https://exposreda.ru/exhibitions/ladya/
 END:VEVENT
 END:VCALENDAR

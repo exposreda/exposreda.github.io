@@ -1,0 +1,207 @@
+/* Calendar rendering keeps the existing feed and favorite entry points. */
+(() => {
+  const app = window.Expo064;
+  expoStatus = app.status;
+  const filterLabels = [
+    ['country', 'Страна'], ['city', 'Город'], ['topic', 'Тематика'],
+    ['venue', 'Площадка'], ['organizer', 'Организатор']
+  ];
+
+  function element(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  function updateState(state, changes, personal) {
+    const next = { ...state, ...changes };
+    const params = { section: personal ? 'Сохранённое' : 'Афиша' };
+    for (const [key, value] of Object.entries(next)) if (value) params[key] = value;
+    go(params);
+  }
+
+  app.eventCard = function(event) {
+    const row = element('article', '', 'event event-banner');
+    row.dataset.eventId = event.id;
+    const imageLink = element('a');
+    imageLink.href = `exhibitions/${event.id}/`;
+    imageLink.addEventListener('click', () => app.rememberCalendar(event.id));
+    const image = element('img');
+    image.src = event.cover;
+    image.alt = 'Редакционная афиша ' + event.title;
+    image.width = 96;
+    image.height = 96;
+    image.loading = 'lazy';
+    imageLink.append(image);
+    const copy = element('div');
+    const title = element('a', event.title, 'event-title');
+    title.href = imageLink.getAttribute('href');
+    title.addEventListener('click', () => app.rememberCalendar(event.id));
+    const meta = element('p', app.dateRange(event.start, event.end) + ' · ' + event.city);
+    const venue = element('a', event.venue, 'venue064');
+    venue.href = app.calendarURL({ venue: event.venueId, month: event.start.slice(0, 7) });
+    const venueLine = element('p');
+    venueLine.append(venue);
+    const button = element('button');
+    button.type = 'button';
+    const selected = app.savedEvents().includes(event.id);
+    app.heart(button, selected);
+    button.dataset.favorite = event.id;
+    button.setAttribute('aria-label', (selected ? 'Убрать из избранного — ' : 'В избранное — ') + event.title);
+    button.addEventListener('click', () => {
+      const ids = app.savedEvents();
+      const next = ids.includes(event.id) ? ids.filter(id => id !== event.id) : [...ids, event.id];
+      if (typeof eventSaved !== 'undefined') eventSaved = next;
+      const persisted = app.storeFavorites(next);
+      if (typeof render === 'function') render();
+      else app.refreshFavorites?.();
+      if (!persisted) {
+        const notice = element('p', 'Браузер ограничил сохранение избранного. Выбор доступен в текущем просмотре.', 'muted');
+        document.querySelector('.calendar-view')?.append(notice);
+      }
+    });
+    copy.append(expoBadge(event));
+    if (app.recSupport(event)) {
+      const support = element('a', 'При поддержке РЭЦ', 'rec-badge064');
+      support.href = imageLink.getAttribute('href') + '#rec-support';
+      support.addEventListener('click', () => app.rememberCalendar(event.id));
+      copy.append(support);
+    }
+    copy.append(title, meta, venueLine, button);
+    row.append(imageLink, copy);
+    return row;
+  };
+
+  app.renderCalendar = function(personal = false) {
+    let state = app.calendarState();
+    const params = new URLSearchParams(location.hash.slice(1));
+    const stateKey = personal ? 'personal' : 'public';
+    const hasExplicitState = ['country', 'city', 'topic', 'venue', 'organizer', 'rec', 'month', 'day', 'period'].some(key => params.has(key));
+    app.calendarMemory ||= {};
+    if (!hasExplicitState && app.calendarMemory[stateKey]) {
+      state = { ...app.calendarMemory[stateKey] };
+      const restored = { section: personal ? 'Сохранённое' : 'Афиша' };
+      for (const [key, value] of Object.entries(state)) if (value) restored[key] = value;
+      try {
+        history.replaceState(null, '', app.homeURL(restored));
+      } catch (error) {}
+    }
+    else if (personal && !['period', 'month', 'day'].some(key => params.has(key))) state.period = 'all';
+    app.calendarMemory[stateKey] = { ...state };
+    const ids = app.savedEvents();
+    // The existing application keeps favorite state in memory as well.
+    eventSaved = ids;
+    const pool = app.events.filter(event => !personal || ids.includes(event.id));
+    const root = element('section', '', 'calendar-view calendar064');
+    root.append(element('h2', personal ? 'Мои мероприятия' : 'Календарь выставок'));
+
+    const tools = element('div', '', 'calendar-tools');
+    for (const [key, label] of filterLabels) {
+      const field = element('label', label);
+      const select = element('select');
+      select.name = key;
+      select.setAttribute('aria-label', label);
+      select.add(new Option('Все', ''));
+      const options = app.facets(pool, state, key);
+      for (const value of options) select.add(new Option(app.optionLabel(key, value), value));
+      if (state[key] && !options.includes(state[key])) {
+        select.add(new Option(app.optionLabel(key, state[key]) + ' · нет событий в периоде', state[key]));
+      }
+      select.value = state[key];
+      select.addEventListener('change', () => {
+        const changes = { [key]: select.value };
+        if (key === 'country') Object.assign(changes, { city: '', venue: '' });
+        if (key === 'city') changes.venue = '';
+        updateState(state, changes, personal);
+      });
+      field.append(select);
+      tools.append(field);
+    }
+    const recField = element('label', '', 'rec-filter064');
+    const recCheckbox = element('input');
+    recCheckbox.type = 'checkbox';
+    recCheckbox.name = 'rec';
+    recCheckbox.checked = state.rec === '1';
+    recCheckbox.addEventListener('change', () => updateState(state, { rec: recCheckbox.checked ? '1' : '' }, personal));
+    recField.append(recCheckbox, element('span', 'При поддержке РЭЦ'));
+    tools.append(recField);
+    const reset = element('button', 'Сбросить фильтры');
+    reset.type = 'button';
+    reset.addEventListener('click', () => updateState(state, {
+      country: '', city: '', topic: '', venue: '', organizer: '', rec: '',
+      month: app.dateInZone('Europe/Moscow').slice(0, 7), day: '', period: ''
+    }, personal));
+    tools.append(reset);
+    root.append(tools);
+
+    const periods = element('div', '', 'quick-period');
+    const choices = [['today', 'Сегодня'], ['week', 'Эта неделя'], ['next-week', 'Следующая неделя'], ['month', 'Этот месяц'], ['all', 'Все даты']];
+    const today = app.dateInZone('Europe/Moscow');
+    for (const [period, label] of choices) {
+      const button = element('button', label);
+      button.type = 'button';
+      button.classList.toggle('active', state.period === period);
+      button.setAttribute('aria-pressed', String(state.period === period));
+      button.addEventListener('click', () => {
+        const next = { ...state, period, day: '', month: today.slice(0, 7) };
+        const interval = app.range(next);
+        if (interval && period !== 'month') next.month = interval[0].slice(0, 7);
+        updateState(state, next, personal);
+      });
+      periods.append(button);
+    }
+    const currentDate = element('button', 'К текущей дате');
+    currentDate.type = 'button';
+    currentDate.addEventListener('click', () => updateState(state, {
+      month: today.slice(0, 7), day: '', period: ''
+    }, personal));
+    periods.append(currentDate);
+    root.append(periods);
+
+    const [year, month] = state.month.split('-').map(Number);
+    const navigation = element('div', '', 'month-nav');
+    const shiftMonth = delta => {
+      const value = new Date(Date.UTC(year, month - 1 + delta, 1, 12)).toISOString().slice(0, 7);
+      updateState(state, { month: value, day: '', period: '' }, personal);
+    };
+    const previous = element('button', 'Предыдущий');
+    previous.type = 'button';
+    previous.setAttribute('aria-label', 'Предыдущий месяц');
+    previous.addEventListener('click', () => shiftMonth(-1));
+    const next = element('button', 'Следующий');
+    next.type = 'button';
+    next.setAttribute('aria-label', 'Следующий месяц');
+    next.addEventListener('click', () => shiftMonth(1));
+    const monthTitle = new Date(Date.UTC(year, month - 1, 1)).toLocaleDateString('ru-RU', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+    navigation.append(previous, element('strong', monthTitle), next);
+    root.append(navigation);
+
+    const grid = element('div', '', 'month-grid');
+    for (const label of ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс']) grid.append(element('span', label));
+    const offset = (new Date(Date.UTC(year, month - 1, 1)).getUTCDay() + 6) % 7;
+    for (let i = 0; i < offset; i++) grid.append(element('span'));
+    const dayPool = pool.filter(event => app.matches(event, { ...state, day: '', period: 'all' }));
+    const interval = app.range(state);
+    for (let day = 1; day <= new Date(Date.UTC(year, month, 0)).getUTCDate(); day++) {
+      const value = state.month + '-' + String(day).padStart(2, '0');
+      const button = element('button', String(day));
+      button.type = 'button';
+      button.classList.toggle('has-event', dayPool.some(event => event.start <= value && event.end >= value));
+      button.classList.toggle('today-cell', value === today);
+      button.classList.toggle('chosen', value === state.day);
+      button.classList.toggle('range54', !!state.period && !!interval && value >= interval[0] && value <= interval[1]);
+      button.setAttribute('aria-label', app.readableDate(value));
+      button.setAttribute('aria-pressed', String(value === state.day || !!state.period && !!interval && value >= interval[0] && value <= interval[1]));
+      button.addEventListener('click', () => updateState(state, { day: state.day === value ? '' : value, period: '' }, personal));
+      grid.append(button);
+    }
+    root.append(grid);
+    const explanation = state.period === 'all' ? 'Показаны все даты' : interval ? 'Период · ' + app.dateRange(interval[0], interval[1]) : '';
+    root.append(element('p', explanation, 'muted'));
+    const rows = pool.filter(event => app.matches(event, state)).sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title, 'ru'));
+    if (!rows.length) root.append(element('p', personal && !ids.length ? 'Пока нет сохранённых выставок. Добавляйте их с помощью сердечка.' : state.rec === '1' ? 'Нет выставок с подтверждённой поддержкой РЭЦ для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : 'Нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.'));
+    for (const event of rows) root.append(app.eventCard(event));
+    return root;
+  };
+})();

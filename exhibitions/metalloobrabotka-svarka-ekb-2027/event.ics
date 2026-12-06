@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+SEQUENCE:1
+UID:metalloobrabotka-svarka-ekb-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:Металлообработка. Сварка — 2027
+LOCATION:Екатеринбург\, ЭКСПО-бульвар\, 2
+DESCRIPTION:Международная промышленная выста
+ вка в Екатеринбурге\, посвящённая станка
+ м\, оборудованию и технологиям металлооб
+ работки и сварки.
+URL:https://exposreda.ru/exhibitions/metalloobrabotka-svarka-ekb-2027/
+END:VEVENT
+END:VCALENDAR

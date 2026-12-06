@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+SEQUENCE:1
+UID:miningworld-russia-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:MiningWorld Russia 2027
+LOCATION:Красногорск\, ул. Международная\, 18
+DESCRIPTION:Выставка оборудования и технологи
+ й для добычи и переработки полезных иско
+ паемых.
+URL:https://exposreda.ru/exhibitions/miningworld-russia-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,12 +1,19 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+SEQUENCE:1
 UID:comic-con@exposreda.ru
-DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
 SUMMARY:Comic Con Игромир 2026
 LOCATION:Москва\, Тимирязев Центр
+DESCRIPTION:Фестиваль игр\, комиксов\, кино и по
+ п-культуры. Условия доступа на каждый де
+ нь уточняйте у организатора.
+URL:https://exposreda.ru/exhibitions/comic-con/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+SEQUENCE:1
+UID:ish-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:ISH 2027
+LOCATION:Ludwig-Erhard-Anlage 1\, 60327 Frankfurt am Main
+DESCRIPTION:Выставка инженерных систем зданий
+ \, отопления\, вентиляции\, кондициониров
+ ания и решений для водоснабжения.
+URL:https://exposreda.ru/exhibitions/ish-2027/
+END:VEVENT
+END:VCALENDAR

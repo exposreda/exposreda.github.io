@@ -1,12 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+SEQUENCE:1
 UID:healthcare@exposreda.ru
-DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261211
-SUMMARY:Российская неделя здравоохранения 2026
-LOCATION:Москва\, Крокус Экспо
+SUMMARY:Российская неделя здравоохранения 20
+ 26
+LOCATION:Красногорск\, ул. Международная\, 16\, 1
+ 8\, 20
+DESCRIPTION:Медицинское оборудование\, технол
+ огии диагностики и решения для здравоох
+ ранения.
+URL:https://exposreda.ru/exhibitions/healthcare/
 END:VEVENT
 END:VCALENDAR

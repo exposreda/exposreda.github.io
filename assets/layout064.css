@@ -1,0 +1,64 @@
+/* Compact event labels at all screen sizes. Titles always start on their own line. */
+body .event-banner .status052{display:table!important;width:fit-content!important;max-width:100%;margin:0 0 6px;white-space:normal;line-height:1.4}
+body .event-banner .event-title{display:block}
+body .event-banner .rec-badge064{display:table!important;width:fit-content!important;max-width:100%;margin:0 0 6px;white-space:normal}
+
+/* A common desktop canvas. Mobile container widths and spacing stay unchanged. */
+@media(min-width:651px){
+ :root{--page-gutter064:clamp(24px,3vw,56px)}
+ body:not(.event064):not(.organizer064)>header,
+ body:not(.event064):not(.organizer064)>main,
+ body:not(.event064):not(.organizer064)>footer,
+ body:not(.event064):not(.organizer064)>.menu-panel{
+  box-sizing:border-box;width:100%;max-width:none!important;margin-left:0;margin-right:0;
+  padding-left:var(--page-gutter064);padding-right:var(--page-gutter064)
+ }
+ body.article-mode #article{width:100%;max-width:none!important;margin-left:0;margin-right:0}
+ body.event064,body.organizer064{
+  box-sizing:border-box;width:100%;max-width:none!important;margin-left:0;margin-right:0;
+  padding-left:var(--page-gutter064);padding-right:var(--page-gutter064)
+ }
+ body.event064>header,body.organizer064>header,
+ body.event064>main,body.organizer064>main,
+ body.event064>footer,body.organizer064>footer{
+  box-sizing:border-box;width:100%;max-width:none!important;margin-left:0;margin-right:0
+ }
+ body.event064 h1,body.organizer064 h1,
+ body.event064 .lead064,body.organizer064 .lead064{max-width:none}
+}
+
+/* One cover format throughout the site; mascot artwork is deliberately excluded. */
+body .event-banner{grid-template-columns:144px minmax(0,1fr)!important}
+body .event-banner>a{width:144px!important;height:auto!important;aspect-ratio:16/9!important}
+body .event-banner>a img{display:block;width:100%!important;height:auto!important;aspect-ratio:16/9!important;border-radius:10px}
+body .card .thumb{width:144px!important;height:auto!important;aspect-ratio:16/9!important;flex:0 0 144px;max-height:none!important}
+body.home055 .card .thumb{width:100%!important;flex:0 0 auto}
+body .article-cover,body .focus-grid055 img,body .hero-link img,
+body.event064 .event-cover064 img{width:100%;height:auto!important;aspect-ratio:16/9!important;max-height:none!important}
+body .related064 .event-banner{grid-template-columns:112px minmax(0,1fr)!important}
+body .related064 .event-banner>a{width:112px!important;height:auto!important}
+@media(max-width:650px){
+ body .event-banner{grid-template-columns:112px minmax(0,1fr)!important}
+ body .event-banner>a,body .card .thumb{width:112px!important}
+ body .card .thumb{flex-basis:112px}
+ body.home055 .card .thumb{width:100%!important;flex-basis:auto}
+ body .related064 .event-banner{grid-template-columns:96px minmax(0,1fr)!important}
+ body .related064 .event-banner>a{width:96px!important}
+}
+
+/* Exhibition lists use two independent columns on desktop. Calendar controls span both. */
+@media(min-width:1000px){
+ body .afisha055,body .calendar064,body .event-search51,
+ body #upcoming-events064,body #past-events064{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start
+ }
+ body .afisha055>:not(.event-banner),body .calendar064>:not(.event-banner),
+ body .event-search51>:not(.event-banner){grid-column:1/-1}
+ body .afisha055>.event-banner,body .calendar064>.event-banner,
+ body .event-search51>.event-banner,body #upcoming-events064>.event-banner,
+ body #past-events064>.event-banner{min-width:0;align-self:stretch;border-bottom:1px solid var(--line)}
+}
+body .event-banner>a img,body .card .thumb,body .article-cover,
+body .focus-grid055 img,body .hero-link img,body.event064 .event-cover064 img{
+ object-fit:cover!important;object-position:center;background:var(--panel)
+}

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+SEQUENCE:1
+UID:hannover-messe-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:HANNOVER MESSE 2027
+LOCATION:Messegelände\, 30521 Hannover
+DESCRIPTION:Промышленная выставка с направлен
+ иями автоматизации\, цифровизации произ
+ водства и энергетических решений.
+URL:https://exposreda.ru/exhibitions/hannover-messe-2027/
+END:VEVENT
+END:VCALENDAR

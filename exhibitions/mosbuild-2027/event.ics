@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+SEQUENCE:1
+UID:mosbuild-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:MosBuild 2027
+LOCATION:Красногорск\, ул. Международная\, 16\, 1
+ 8\, 20\, комплекс «Крокус Экспо»
+DESCRIPTION:Международная строительно-интерь
+ ерная выставка материалов и решений для 
+ строительства\, отделки\, ремонта и декор
+ ирования.
+URL:https://exposreda.ru/exhibitions/mosbuild-2027/
+END:VEVENT
+END:VCALENDAR

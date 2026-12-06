@@ -1,12 +1,19 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+SEQUENCE:1
 UID:gitex@exposreda.ru
-DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261212
 SUMMARY:GITEX Global 2026
-LOCATION:Дубай\, Dubai Exhibition Centre
+LOCATION:Expo City Dubai
+DESCRIPTION:Технологическая выставка: искусст
+ венный интеллект\, цифровые решения и ки
+ бербезопасность.
+URL:https://exposreda.ru/exhibitions/gitex/
 END:VEVENT
 END:VCALENDAR
