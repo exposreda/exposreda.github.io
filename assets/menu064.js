@@ -24,9 +24,9 @@
   panel.addEventListener('click', event => {
     if (event.target.closest('a[href]')) close();
   });
-  document.addEventListener('pointerdown', event => {
+  document.addEventListener('click', event => {
     if (isOpen() && !panel.contains(event.target) && !toggle.contains(event.target)) close();
-  }, { capture: true, passive: true });
+  }, { passive: true });
   document.addEventListener('focusin', event => {
     if (event.target.matches?.('input[type="search"]')) close();
   });
