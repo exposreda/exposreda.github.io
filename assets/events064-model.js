@@ -27,6 +27,12 @@
     return 'Идёт сейчас';
   }
 
+  // Move an edition to the archive only after its ending month has passed locally.
+  function isArchived(event, now = new Date()) {
+    const cutoff = dateInZone(event.timezone || 'Europe/Moscow', now).slice(0, 7) + '-01';
+    return !!normalizeDate(event.end) && event.end < cutoff;
+  }
+
   function savedEvents() {
     try {
       const value = JSON.parse(localStorage.getItem(expoKey('expoEventsSaved')) || '[]');
@@ -74,6 +80,7 @@
       topic: params.get('topic') || '', venue: params.get('venue') || '',
       organizer: params.get('organizer') || '',
       rec: params.get('rec') === '1' ? '1' : '',
+      archive: params.get('archive') === '1' ? '1' : '',
       month: /^\d{4}-(0[1-9]|1[0-2])$/.test(month) && Number(month.slice(0, 4)) >= 1900 && Number(month.slice(0, 4)) <= 2200 ? month : today.slice(0, 7),
       day: normalizeDate(params.get('day')),
       period: ['', 'today', 'week', 'next-week', 'month', 'all'].includes(params.get('period') || '') ? params.get('period') || '' : ''
@@ -161,7 +168,7 @@
 
   function setReturnLink(link, event) {
     const item = returnState(event.id);
-    link.href = item ? homeURL(Object.fromEntries(new URLSearchParams(item.hash.slice(1)))) : calendarURL({ month: event.start.slice(0, 7), period: '' });
+    link.href = item ? homeURL(Object.fromEntries(new URLSearchParams(item.hash.slice(1)))) : calendarURL({ month: event.start.slice(0, 7), period: '', archive: isArchived(event) ? '1' : '' });
     link.addEventListener('click', () => {
       if (!item) return;
       try {
@@ -179,14 +186,15 @@
     } catch (error) {}
   }
 
-  function searchEvents(query) {
+  function searchEvents(query, includeArchive = false) {
+    const pool = app.events.filter(event => includeArchive || !isArchived(event));
     const normalize = value => String(value).toLocaleLowerCase('ru').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
     const text = normalize(query);
-    if (!text) return [...app.events];
+    if (!text) return [...pool];
     const exactOrganizers = app.organizers.filter(item => normalize(item.name) === text).map(item => item.id);
-    if (exactOrganizers.length) return app.events.filter(event => event.organizerIds.some(id => exactOrganizers.includes(id)));
+    if (exactOrganizers.length) return pool.filter(event => event.organizerIds.some(id => exactOrganizers.includes(id)));
     const words = text.split(/\s+/);
-    return app.events.filter(event => {
+    return pool.filter(event => {
       const content = normalize([event.title, event.city, event.country, event.venue, event.topic,
         event.desc, recSupport(event) ? 'РЭЦ Российский экспортный центр Сделано в России' : '', ...event.organizerIds.map(id => organizers.get(id)?.name || '')].join(' '));
       return words.every(word => content.includes(word));
@@ -213,7 +221,7 @@
   }
 
   Object.assign(app, {
-    dateRange, heart, searchEvents, recSupport,
+    dateRange, heart, searchEvents, recSupport, isArchived,
     dateInZone, status, savedEvents, storeFavorites, homeURL, calendarURL,
     calendarState, range, matches, facets, optionLabel, rememberCalendar,
     setReturnLink, restoreScroll, readableDate,

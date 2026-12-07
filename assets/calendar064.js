@@ -40,7 +40,7 @@
     title.addEventListener('click', () => app.rememberCalendar(event.id));
     const meta = element('p', app.dateRange(event.start, event.end) + ' · ' + event.city);
     const venue = element('a', event.venue, 'venue064');
-    venue.href = app.calendarURL({ venue: event.venueId, month: event.start.slice(0, 7) });
+    venue.href = app.calendarURL({ venue: event.venueId, month: event.start.slice(0, 7), archive: app.isArchived(event) ? '1' : '' });
     const venueLine = element('p');
     venueLine.append(venue);
     const button = element('button');
@@ -77,7 +77,7 @@
     let state = app.calendarState();
     const params = new URLSearchParams(location.hash.slice(1));
     const stateKey = personal ? 'personal' : 'public';
-    const hasExplicitState = ['country', 'city', 'topic', 'venue', 'organizer', 'rec', 'month', 'day', 'period'].some(key => params.has(key));
+    const hasExplicitState = ['country', 'city', 'topic', 'venue', 'organizer', 'rec', 'month', 'day', 'period', 'archive'].some(key => params.has(key));
     app.calendarMemory ||= {};
     if (!hasExplicitState && app.calendarMemory[stateKey]) {
       state = { ...app.calendarMemory[stateKey] };
@@ -88,13 +88,34 @@
       } catch (error) {}
     }
     else if (personal && !['period', 'month', 'day'].some(key => params.has(key))) state.period = 'all';
+    if (personal) state.archive = '';
     app.calendarMemory[stateKey] = { ...state };
     const ids = app.savedEvents();
     // The existing application keeps favorite state in memory as well.
     eventSaved = ids;
-    const pool = app.events.filter(event => !personal || ids.includes(event.id));
+    const pool = app.events.filter(event => personal ? ids.includes(event.id) : app.isArchived(event) === (state.archive === '1'));
     const root = element('section', '', 'calendar-view calendar064');
-    root.append(element('h2', personal ? 'Мои мероприятия' : 'Календарь выставок'));
+    root.append(element('h2', personal ? 'Мои мероприятия' : state.archive === '1' ? 'Архив выставок' : 'Календарь выставок'));
+    if (!personal) {
+      const tabs = element('div', '', 'archive-switch064');
+      tabs.setAttribute('role', 'group');
+      tabs.setAttribute('aria-label', 'Афиша и архив');
+      for (const [archive, label] of [['', 'Афиша'], ['1', 'Архив выставок']]) {
+        const button = element('button', label);
+        button.type = 'button';
+        button.classList.toggle('active', state.archive === archive);
+        button.setAttribute('aria-pressed', String(state.archive === archive));
+        button.addEventListener('click', () => {
+          const today = app.dateInZone('Europe/Moscow');
+          const previous = new Date(today.slice(0, 7) + '-01T12:00:00Z');
+          previous.setUTCMonth(previous.getUTCMonth() - 1);
+          updateState(state, { archive, month: archive ? previous.toISOString().slice(0, 7) : today.slice(0, 7), day: '', period: archive ? 'all' : '' }, false);
+        });
+        tabs.append(button);
+      }
+      root.append(tabs);
+      if (state.archive === '1') root.append(element('p', 'Здесь выставки, завершившиеся до начала текущего месяца. Избранное сохраняется.', 'muted'));
+    }
 
     const tools = element('div', '', 'calendar-tools');
     for (const [key, label] of filterLabels) {
@@ -130,13 +151,13 @@
     reset.type = 'button';
     reset.addEventListener('click', () => updateState(state, {
       country: '', city: '', topic: '', venue: '', organizer: '', rec: '',
-      month: app.dateInZone('Europe/Moscow').slice(0, 7), day: '', period: ''
+      month: app.dateInZone('Europe/Moscow').slice(0, 7), day: '', period: state.archive === '1' ? 'all' : ''
     }, personal));
     tools.append(reset);
     root.append(tools);
 
     const periods = element('div', '', 'quick-period');
-    const choices = [['today', 'Сегодня'], ['week', 'Эта неделя'], ['next-week', 'Следующая неделя'], ['month', 'Этот месяц'], ['all', 'Все даты']];
+    const choices = state.archive === '1' ? [['all', 'Все даты']] : [['today', 'Сегодня'], ['week', 'Эта неделя'], ['next-week', 'Следующая неделя'], ['month', 'Этот месяц'], ['all', 'Все даты']];
     const today = app.dateInZone('Europe/Moscow');
     for (const [period, label] of choices) {
       const button = element('button', label);
@@ -156,7 +177,7 @@
     currentDate.addEventListener('click', () => updateState(state, {
       month: today.slice(0, 7), day: '', period: ''
     }, personal));
-    periods.append(currentDate);
+    if (state.archive !== '1') periods.append(currentDate);
     root.append(periods);
 
     const [year, month] = state.month.split('-').map(Number);
@@ -200,7 +221,7 @@
     const explanation = state.period === 'all' ? 'Показаны все даты' : interval ? 'Период · ' + app.dateRange(interval[0], interval[1]) : '';
     root.append(element('p', explanation, 'muted'));
     const rows = pool.filter(event => app.matches(event, state)).sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title, 'ru'));
-    if (!rows.length) root.append(element('p', personal && !ids.length ? 'Пока нет сохранённых выставок. Добавляйте их с помощью сердечка.' : state.rec === '1' ? 'Нет выставок с подтверждённой поддержкой РЭЦ для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : 'Нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.'));
+    if (!rows.length) root.append(element('p', personal && !ids.length ? 'Пока нет сохранённых выставок. Добавляйте их с помощью сердечка.' : state.rec === '1' ? 'Нет выставок с подтверждённой поддержкой РЭЦ для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : state.archive === '1' ? 'В архиве нет выставок для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : 'Нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.'));
     for (const event of rows) root.append(app.eventCard(event));
     return root;
   };

@@ -62,3 +62,17 @@ body .event-banner>a img,body .card .thumb,body .article-cover,
 body .focus-grid055 img,body .hero-link img,body.event064 .event-cover064 img{
  object-fit:cover!important;object-position:center;background:var(--panel)
 }
+
+.archive-switch064{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.archive-switch064 button{min-height:44px;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--fg);font:inherit;cursor:pointer}
+.archive-switch064 button.active{background:#1455ed;color:#fff;border-color:#1455ed}
+.archive-switch064 button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Explicit specificity also defeats the old 72px square rule in related cards. */
+body.event064 .related064 .event-banner>a img,
+body.organizer064 .related064 .event-banner>a img{
+ width:100%!important;height:auto!important;aspect-ratio:16/9!important;max-height:none!important
+}
+body .related-events img{height:auto!important;aspect-ratio:16/9!important;object-fit:cover!important}
+.cover-credit065{font-size:14px!important;line-height:1.55;color:var(--muted);margin:0 0 24px;overflow-wrap:anywhere}
+.article-sources065 a{overflow-wrap:anywhere}

@@ -18,8 +18,8 @@ window.Expo064 = {
       "timezone": "Europe/Moscow",
       "address": "Красногорск, ул. Международная, 16, 18, 20",
       "venueUrl": "https://www.crocus-expo.ru/",
-      "cover": "assets/events/woodex.webp?v=064main1",
-      "poster": "",
+      "cover": "assets/events/woodex.webp?v=065content1",
+      "poster": "assets/events/woodex-poster.jpg?v=065content1",
       "ics": "exhibitions/woodex/event.ics",
       "sources": [
         {
@@ -65,7 +65,7 @@ window.Expo064 = {
       "timezone": "Europe/Moscow",
       "address": "Москва, проспект Мира, 119",
       "venueUrl": "https://expo.vdnh.ru/",
-      "cover": "assets/events/qube.webp?v=064main1",
+      "cover": "assets/events/qube.webp?v=065content1",
       "poster": "",
       "ics": "exhibitions/qube/event.ics",
       "sources": [
@@ -112,8 +112,8 @@ window.Expo064 = {
       "timezone": "Europe/Moscow",
       "address": "",
       "venueUrl": "",
-      "cover": "assets/events/comic-con.webp?v=064main1",
-      "poster": "",
+      "cover": "assets/events/comic-con.webp?v=065content1",
+      "poster": "assets/events/comic-con-poster.jpg?v=065content1",
       "ics": "exhibitions/comic-con/event.ics",
       "sources": [
         {
@@ -170,7 +170,7 @@ window.Expo064 = {
       "timezone": "America/New_York",
       "address": "",
       "venueUrl": "",
-      "cover": "assets/events/art-basel.webp?v=064main1",
+      "cover": "assets/events/art-basel.webp?v=065content1",
       "poster": "",
       "ics": "exhibitions/art-basel/event.ics",
       "sources": [
@@ -218,8 +218,8 @@ window.Expo064 = {
       "timezone": "Africa/Cairo",
       "address": "El-Moshir Tantawy Axis, New Cairo",
       "venueUrl": "https://foodafrica-expo.com/show-hours-and-venue-guide",
-      "cover": "assets/events/food-africa.webp?v=064main1",
-      "poster": "assets/events/food-africa-poster.jpg?v=064main1",
+      "cover": "assets/events/food-africa.webp?v=065content1",
+      "poster": "assets/events/food-africa-poster.jpg?v=065content1",
       "ics": "exhibitions/food-africa/event.ics",
       "sources": [
         {
@@ -299,8 +299,8 @@ window.Expo064 = {
       "timezone": "Europe/Moscow",
       "address": "Красногорск, ул. Международная, 16, 18, 20",
       "venueUrl": "https://www.crocus-expo.ru/",
-      "cover": "assets/events/healthcare.webp?v=064main1",
-      "poster": "",
+      "cover": "assets/events/healthcare.webp?v=065content1",
+      "poster": "assets/events/healthcare-poster.jpg?v=065content1",
       "ics": "exhibitions/healthcare/event.ics",
       "sources": [
         {
@@ -345,7 +345,7 @@ window.Expo064 = {
       "timezone": "Asia/Dubai",
       "address": "Expo City Dubai",
       "venueUrl": "https://www.gitex.com/",
-      "cover": "assets/events/gitex.webp?v=064main1",
+      "cover": "assets/events/gitex.webp?v=065content1",
       "poster": "",
       "ics": "exhibitions/gitex/event.ics",
       "sources": [
@@ -398,7 +398,7 @@ window.Expo064 = {
       "timezone": "Europe/Moscow",
       "address": "Москва, ул. Ильинка, 4",
       "venueUrl": "https://zodchestvo.com/contacts/",
-      "cover": "assets/events/zodchestvo.webp?v=064main1",
+      "cover": "assets/events/zodchestvo.webp?v=065content1",
       "poster": "",
       "ics": "exhibitions/zodchestvo/event.ics",
       "sources": [
@@ -444,7 +444,7 @@ window.Expo064 = {
       "timezone": "Europe/Moscow",
       "address": "",
       "venueUrl": "",
-      "cover": "assets/events/ladya.webp?v=064main1",
+      "cover": "assets/events/ladya.webp?v=065content1",
       "poster": "",
       "ics": "exhibitions/ladya/event.ics",
       "sources": [
@@ -526,8 +526,8 @@ window.Expo064 = {
           "url": "https://ish.messefrankfurt.com/frankfurt/en/planning-preparation/visitors.html"
         }
       ],
-      "cover": "assets/events/ish-2027.webp?v=064main1",
-      "poster": "assets/events/ish-2027-poster.jpg?v=064main1",
+      "cover": "assets/events/ish-2027.webp?v=065content1",
+      "poster": "assets/events/ish-2027-poster.jpg?v=065content1",
       "ics": "exhibitions/ish-2027/event.ics",
       "hours": [],
       "age": "",
@@ -592,8 +592,8 @@ window.Expo064 = {
           "url": "https://metal-ekb.proexpo.ru/posetitelyam"
         }
       ],
-      "cover": "assets/events/metalloobrabotka-svarka-ekb-2027.webp?v=064main1",
-      "poster": "assets/events/metalloobrabotka-svarka-ekb-2027-poster.jpg?v=064main1",
+      "cover": "assets/events/metalloobrabotka-svarka-ekb-2027.webp?v=065content1",
+      "poster": "assets/events/metalloobrabotka-svarka-ekb-2027-poster.jpg?v=065content1",
       "ics": "exhibitions/metalloobrabotka-svarka-ekb-2027/event.ics",
       "hours": [
         {
@@ -674,8 +674,8 @@ window.Expo064 = {
           "url": "https://mosbuild.com/exhibition/"
         }
       ],
-      "cover": "assets/events/mosbuild-2027.webp?v=064main1",
-      "poster": "assets/events/mosbuild-2027-poster.jpg?v=064main1",
+      "cover": "assets/events/mosbuild-2027.webp?v=065content1",
+      "poster": "assets/events/mosbuild-2027-poster.jpg?v=065content1",
       "ics": "exhibitions/mosbuild-2027/event.ics",
       "hours": [],
       "age": "",
@@ -740,8 +740,8 @@ window.Expo064 = {
           "url": "https://www.hannovermesse.de/en/services/dates-opening-hours/"
         }
       ],
-      "cover": "assets/events/hannover-messe-2027.webp?v=064main1",
-      "poster": "assets/events/hannover-messe-2027-poster.jpg?v=064main1",
+      "cover": "assets/events/hannover-messe-2027.webp?v=065content1",
+      "poster": "assets/events/hannover-messe-2027-poster.jpg?v=065content1",
       "ics": "exhibitions/hannover-messe-2027/event.ics",
       "hours": [],
       "age": "",
@@ -806,8 +806,8 @@ window.Expo064 = {
           "url": "https://miningworld.ru/ru/about/mesto-provedeniya/"
         }
       ],
-      "cover": "assets/events/miningworld-russia-2027.webp?v=064main1",
-      "poster": "assets/events/miningworld-russia-2027-poster.jpg?v=064main1",
+      "cover": "assets/events/miningworld-russia-2027.webp?v=065content1",
+      "poster": "assets/events/miningworld-russia-2027-poster.jpg?v=065content1",
       "ics": "exhibitions/miningworld-russia-2027/event.ics",
       "hours": [],
       "age": "",
@@ -872,8 +872,8 @@ window.Expo064 = {
           "url": "https://www.metobr-expo.ru/"
         }
       ],
-      "cover": "assets/events/metalloobrabotka-2027.webp?v=064main1",
-      "poster": "assets/events/metalloobrabotka-2027-poster.jpg?v=064main1",
+      "cover": "assets/events/metalloobrabotka-2027.webp?v=065content1",
+      "poster": "assets/events/metalloobrabotka-2027-poster.jpg?v=065content1",
       "ics": "exhibitions/metalloobrabotka-2027/event.ics",
       "hours": [],
       "age": "",
@@ -938,8 +938,8 @@ window.Expo064 = {
           "url": "https://rosupack.com/"
         }
       ],
-      "cover": "assets/events/rosupack-2027.webp?v=064main1",
-      "poster": "assets/events/rosupack-2027-poster.jpg?v=064main1",
+      "cover": "assets/events/rosupack-2027.webp?v=065content1",
+      "poster": "assets/events/rosupack-2027-poster.jpg?v=065content1",
       "ics": "exhibitions/rosupack-2027/event.ics",
       "hours": [],
       "age": "",

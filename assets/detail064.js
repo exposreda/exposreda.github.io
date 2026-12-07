@@ -17,8 +17,15 @@
   });
   document.querySelector('.detail-search').addEventListener('submit', action => {
     action.preventDefault();
-    const query = action.currentTarget.elements.q.value.trim();
-    location.href = app.homeURL(query ? { q: query } : { search: '1' });
+    const input = action.currentTarget.elements.q;
+    const query = input.value.trim();
+    if (!query) { input.focus(); return; }
+    location.href = app.homeURL({ q: query });
+  });
+
+  document.querySelector('[data-shell-search]')?.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'auto' });
+    document.querySelector('.detail-search input[name=q]').focus();
   });
 
   app.refreshFavorites = function() {
@@ -137,13 +144,13 @@
   if (organizerId) {
     const rows = app.events.filter(item => item.organizerIds.includes(organizerId))
       .sort((a, b) => a.start.localeCompare(b.start));
-    const past = rows.filter(item => app.status(item) === 'Завершена');
-    const upcoming = rows.filter(item => app.status(item) !== 'Завершена');
+    const past = rows.filter(item => app.isArchived(item));
+    const upcoming = rows.filter(item => !app.isArchived(item));
     const upcomingRoot = document.getElementById('upcoming-events064');
     upcomingRoot.replaceChildren();
     if (!upcoming.length) {
       const empty = document.createElement('p');
-      empty.textContent = 'В календаре пока нет ближайших выставок организатора.';
+      empty.textContent = 'В текущей афише пока нет выставок организатора.';
       upcomingRoot.append(empty);
     }
     upcoming.forEach(item => upcomingRoot.append(app.eventCard(item)));
