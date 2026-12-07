@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261207T193933Z
+SEQUENCE:0
+UID:analitika-expo-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Аналитика Экспо 2027
+LOCATION:Красногорск\, ул. Международная\, 16\, 
+ МВЦ «Крокус Экспо». Павильон 3\, зал 14
+DESCRIPTION:Лабораторные приборы\, химические 
+ реактивы\, расходные материалы и решения
+  для оснащения и автоматизации лаборато
+ рий.
+URL:https://exposreda.ru/exhibitions/analitika-expo-2027/
+END:VEVENT
+END:VCALENDAR

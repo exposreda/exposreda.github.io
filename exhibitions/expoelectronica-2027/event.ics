@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261207T193933Z
+SEQUENCE:0
+UID:expoelectronica-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:ExpoElectronica 2027
+LOCATION:Красногорск\, ул. Международная\, 16\, 
+ МВЦ «Крокус Экспо». Павильон 3\, залы 14 и 15
+DESCRIPTION:Электронные компоненты\, встраива
+ емые системы и оборудование для разрабо
+ тки и производства электроники.
+URL:https://exposreda.ru/exhibitions/expoelectronica-2027/
+END:VEVENT
+END:VCALENDAR

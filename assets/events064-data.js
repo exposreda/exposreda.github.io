@@ -1228,6 +1228,283 @@ window.Expo064 = {
       "organizerSearch": "ITE Group",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
       "closingTime": "16:00"
+    },
+    {
+      "id": "transrussia-2027",
+      "title": "TransRussia 2027",
+      "start": "2027-03-16",
+      "end": "2027-03-18",
+      "country": "Россия",
+      "city": "Красногорск",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "topic": "Транспорт и логистика",
+      "url": "https://transrussia.ru/ru/",
+      "desc": "Транспортно-логистические услуги, складское оборудование и технологии для организации перевозок и хранения грузов.",
+      "summary": "Транспортно-логистические услуги, складское оборудование и технологии для организации перевозок и хранения грузов.",
+      "description": [
+        "TransRussia представляет решения для грузовых перевозок и управления логистикой. В экспозиции встречаются транспортные операторы, экспедиторы, поставщики складских и цифровых решений.",
+        "Совместно проходит специальная экспозиция SkladTech, посвящённая складской технике, системам хранения и автоматизации склада. Для подготовки визита разделите вопросы о маршрутах перевозки и о работе складской инфраструктуры."
+      ],
+      "themes": [
+        "Автомобильные, железнодорожные, морские и воздушные грузовые перевозки; экспедирование, порты и терминалы; складские технологии, сервисы и ИТ-решения для логистики."
+      ],
+      "audience": "Руководители и специалисты по транспортной и складской логистике, представители производственных и торговых компаний, экспедиторы и поставщики отраслевых решений.",
+      "focus": "Подготовьте описание груза, маршрута и требований к обработке. При обсуждении услуг уточняйте границы ответственности и состав предложения, чтобы сравнивать одинаковые задачи.",
+      "practical": "",
+      "organizerIds": [
+        "ite"
+      ],
+      "organizerContact": "https://transrussia.ru/ru/about/contacts/",
+      "registration": "https://transrussia.ru/ru/visit/visitor-registration/",
+      "registrationNote": "Актуальные условия регистрации и посещения уточняйте у организатора.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, МВЦ «Крокус Экспо». Павильон 3",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-07",
+      "sources": [
+        {
+          "name": "Официальный сайт: даты и место",
+          "url": "https://transrussia.ru/ru/"
+        },
+        {
+          "name": "Тематика выставки",
+          "url": "https://transrussia.ru/ru/about/"
+        },
+        {
+          "name": "Информация для посетителей",
+          "url": "https://transrussia.ru/ru/visit/visitor-registration/"
+        },
+        {
+          "name": "Контакты организатора",
+          "url": "https://transrussia.ru/ru/about/contacts/"
+        },
+        {
+          "name": "Подтверждённые часы работы",
+          "url": "https://transrussia.ru/ru/visit/mesto-provedeniya/"
+        }
+      ],
+      "cover": "assets/events/transrussia-2027.webp?v=068content1",
+      "poster": "assets/events/transrussia-2027-poster.jpg?v=068content1",
+      "ics": "exhibitions/transrussia-2027/event.ics",
+      "hours": [
+        {
+          "label": "16–17 марта",
+          "open": "10:00",
+          "close": "18:00"
+        },
+        {
+          "label": "18 марта",
+          "open": "10:00",
+          "close": "16:00"
+        }
+      ],
+      "age": "",
+      "override": null,
+      "materials": [
+        {
+          "status": "published",
+          "eventId": "transrussia-2027",
+          "url": "articles/17/",
+          "title": "Как спланировать один день на выставке"
+        },
+        {
+          "status": "published",
+          "eventId": "transrussia-2027",
+          "url": "articles/18/",
+          "title": "Как сравнить предложения поставщиков"
+        },
+        {
+          "status": "published",
+          "eventId": "transrussia-2027",
+          "url": "articles/21/",
+          "title": "Что записать после переговоров"
+        }
+      ],
+      "seriesId": "transrussia",
+      "organizerSearch": "ITE Group",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "closingTime": "16:00"
+    },
+    {
+      "id": "expoelectronica-2027",
+      "title": "ExpoElectronica 2027",
+      "start": "2027-04-13",
+      "end": "2027-04-15",
+      "country": "Россия",
+      "city": "Красногорск",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "topic": "Электроника и технологии производства",
+      "url": "https://expoelectronica.ru/ru/",
+      "desc": "Электронные компоненты, встраиваемые системы и оборудование для разработки и производства электроники.",
+      "summary": "Электронные компоненты, встраиваемые системы и оборудование для разработки и производства электроники.",
+      "description": [
+        "ExpoElectronica охватывает разные этапы создания электронной продукции: от компонентов и материалов до производственного оборудования и готовых систем. Среди направлений — встраиваемые решения, робототехника и технологии сборки.",
+        "Одновременно на площадке проходит ExpoCifra, посвящённая информационным и цифровым решениям. Программу визита стоит строить по конкретным продуктовым задачам, сверяя актуальные разделы и список участников у организатора."
+      ],
+      "themes": [
+        "Электронные компоненты, модули и комплектующие; технологии, материалы и оборудование для производства электроники; встраиваемые системы, робототехника и искусственный интеллект."
+      ],
+      "audience": "Разработчики электроники, инженеры, производственные компании, интеграторы, специалисты по закупкам компонентов и технологического оборудования.",
+      "focus": "Для технического разговора подготовьте требования к изделию и условиям эксплуатации. Отдельно фиксируйте совместимость, доступность документации и вопросы для проверки специалистами вашей команды.",
+      "practical": "",
+      "organizerIds": [
+        "ite"
+      ],
+      "organizerContact": "https://expoelectronica.ru/ru/about/contacts/",
+      "registration": "https://expoelectronica.ru/ru/visit/",
+      "registrationNote": "Актуальные условия регистрации и посещения уточняйте у организатора.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, МВЦ «Крокус Экспо». Павильон 3, залы 14 и 15",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-07",
+      "sources": [
+        {
+          "name": "Официальный сайт: даты и место",
+          "url": "https://expoelectronica.ru/ru/"
+        },
+        {
+          "name": "Тематика выставки",
+          "url": "https://expoelectronica.ru/ru/about/exhibition-sections/"
+        },
+        {
+          "name": "Информация для посетителей",
+          "url": "https://expoelectronica.ru/ru/visit/"
+        },
+        {
+          "name": "Контакты организатора",
+          "url": "https://expoelectronica.ru/ru/about/contacts/"
+        },
+        {
+          "name": "Подтверждённые часы работы",
+          "url": "https://expoelectronica.ru/ru/about/venue/"
+        }
+      ],
+      "cover": "assets/events/expoelectronica-2027.webp?v=068content1",
+      "poster": "assets/events/expoelectronica-2027-poster.jpg?v=068content1",
+      "ics": "exhibitions/expoelectronica-2027/event.ics",
+      "hours": [
+        {
+          "label": "13–14 апреля",
+          "open": "10:00",
+          "close": "18:00"
+        },
+        {
+          "label": "15 апреля",
+          "open": "10:00",
+          "close": "16:00"
+        }
+      ],
+      "age": "",
+      "override": null,
+      "materials": [
+        {
+          "status": "published",
+          "eventId": "expoelectronica-2027",
+          "url": "articles/17/",
+          "title": "Как спланировать один день на выставке"
+        },
+        {
+          "status": "published",
+          "eventId": "expoelectronica-2027",
+          "url": "articles/18/",
+          "title": "Как сравнить предложения поставщиков"
+        },
+        {
+          "status": "published",
+          "eventId": "expoelectronica-2027",
+          "url": "articles/21/",
+          "title": "Что записать после переговоров"
+        }
+      ],
+      "seriesId": "expoelectronica",
+      "organizerSearch": "ITE Group",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "closingTime": "16:00",
+      "registrationLabel": "Посещение и билеты"
+    },
+    {
+      "id": "analitika-expo-2027",
+      "title": "Аналитика Экспо 2027",
+      "start": "2027-04-21",
+      "end": "2027-04-23",
+      "country": "Россия",
+      "city": "Красногорск",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "topic": "Лабораторное оборудование и химические реактивы",
+      "url": "https://analitikaexpo.com/ru/",
+      "desc": "Лабораторные приборы, химические реактивы, расходные материалы и решения для оснащения и автоматизации лабораторий.",
+      "summary": "Лабораторные приборы, химические реактивы, расходные материалы и решения для оснащения и автоматизации лабораторий.",
+      "description": [
+        "«Аналитика Экспо» объединяет оборудование и материалы для лабораторий разных отраслей. Экспозиция включает приборы, реактивы, мебель, лабораторную посуду и системы автоматизации исследований.",
+        "В тематике выставки также представлены контрольно-измерительные решения, оборудование для биотехнологий и экологического мониторинга, сервисное обслуживание и ремонт лабораторной техники. Для посещения полезно заранее определить перечень методов и рабочих задач лаборатории."
+      ],
+      "themes": [
+        "Лабораторное и контрольно-измерительное оборудование; реактивы, посуда и расходные материалы; лабораторная мебель, автоматизация, биотехнологии, экологический мониторинг и сервис."
+      ],
+      "audience": "Специалисты исследовательских, производственных и независимых лабораторий, службы качества, закупщики и поставщики лабораторного оборудования.",
+      "focus": "Сопоставляйте предложения по одной лабораторной задаче: метод, тип образцов, необходимая производительность и условия эксплуатации. Перед выбором оборудования передайте технические вопросы профильным специалистам.",
+      "practical": "",
+      "organizerIds": [
+        "ite"
+      ],
+      "organizerContact": "https://analitikaexpo.com/ru/about/contacts/",
+      "registration": "https://analitikaexpo.com/ru/visit/visitor-registration/",
+      "registrationNote": "Актуальные условия регистрации и посещения уточняйте у организатора. Часы работы на 2027 год уточняйте на официальном сайте.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, МВЦ «Крокус Экспо». Павильон 3, зал 14",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-07",
+      "sources": [
+        {
+          "name": "Официальный сайт: даты и место",
+          "url": "https://analitikaexpo.com/ru/"
+        },
+        {
+          "name": "Тематика выставки",
+          "url": "https://analitikaexpo.com/ru/about/exhibition-sections/"
+        },
+        {
+          "name": "Информация для посетителей",
+          "url": "https://analitikaexpo.com/ru/visit/visitor-registration/"
+        },
+        {
+          "name": "Контакты организатора",
+          "url": "https://analitikaexpo.com/ru/about/contacts/"
+        }
+      ],
+      "cover": "assets/events/analitika-expo-2027.webp?v=068content1",
+      "poster": "assets/events/analitika-expo-2027-poster.jpg?v=068content1",
+      "ics": "exhibitions/analitika-expo-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [
+        {
+          "status": "published",
+          "eventId": "analitika-expo-2027",
+          "url": "articles/17/",
+          "title": "Как спланировать один день на выставке"
+        },
+        {
+          "status": "published",
+          "eventId": "analitika-expo-2027",
+          "url": "articles/18/",
+          "title": "Как сравнить предложения поставщиков"
+        },
+        {
+          "status": "published",
+          "eventId": "analitika-expo-2027",
+          "url": "articles/21/",
+          "title": "Что записать после переговоров"
+        }
+      ],
+      "seriesId": "analitika-expo",
+      "organizerSearch": "ITE Group",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "closingTime": ""
     }
   ],
   "organizers": [
@@ -1255,12 +1532,15 @@ window.Expo064 = {
       "id": "ite",
       "name": "ITE Group",
       "website": "https://ite.group/",
-      "description": "Организатор отраслевых выставок. В календаре ЭКСПОСРЕДЫ представлены мероприятия ITE Group для строительства, инженерных систем, промышленности, упаковки и пищевых производств.",
+      "description": "Организатор отраслевых выставок. В календаре ЭКСПОСРЕДЫ представлены мероприятия ITE Group для строительства, инженерных систем, промышленности, электроники, логистики, лабораторий, упаковки и пищевых производств.",
       "sources": [
         "https://woodexpo.ru/ru/about/news/2026/november/25/press-release-woodex-2026/",
         "https://dairytech-expo.ru/ru/about/organiser/",
         "https://aquaflame-expo.ru/ru/about/organiser/",
-        "https://airventmoscow.ru/ru/about/organiser/"
+        "https://airventmoscow.ru/ru/about/organiser/",
+        "https://transrussia.ru/ru/about/organiser/",
+        "https://expoelectronica.ru/ru/about/organiser/",
+        "https://analitikaexpo.com/ru/about/organiser/"
       ],
       "checkedAt": "2026-12-07"
     },
