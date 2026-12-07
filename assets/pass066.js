@@ -50,6 +50,14 @@
     panel.id = 'pass-panel066';panel.className = 'pass058 pass-panel066';
     panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby','pass-tab066-'+selected[0]);
     panel.tabIndex = 0;
+    if (selected[0] === 'dictionary') {
+      intro.querySelector('h1').textContent='Пропуск';
+      intro.querySelector('p').textContent='Билеты и инструменты для работы на выставках.';
+      window.ExpoDictionary0682.mount(panel);cards.append(panel);
+      const active=list.querySelector('[aria-selected="true"]');
+      if(active)list.scrollLeft=Math.max(0,active.offsetLeft-list.offsetLeft-16);
+      return;
+    }
     const icon = document.createElementNS('http://www.w3.org/2000/svg','svg');
     icon.setAttribute('viewBox','0 0 24 24');icon.setAttribute('fill','none');
     icon.setAttribute('stroke','currentColor');icon.setAttribute('stroke-width','1.5');icon.setAttribute('aria-hidden','true');
