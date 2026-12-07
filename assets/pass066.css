@@ -1,0 +1,8 @@
+/* A single swipeable row, inside Pass only. */
+.pass-tabs066{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;max-width:100%;min-width:0;padding:4px 2px 12px;margin:0 0 14px;scroll-padding-inline:12px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.pass-tabs066 [role=tab]{flex:0 0 auto;min-height:44px;padding:10px 16px;margin:0;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--fg);font:inherit;white-space:nowrap;cursor:pointer}
+.pass-tabs066 [aria-selected=true]{background:#1455ed;color:#fff;border-color:#1455ed}
+.pass-tabs066 [role=tab]:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.pass-panel066{box-sizing:border-box;border-color:var(--line);padding:28px 20px;overflow-wrap:anywhere}
+.pass-panel066 .muted{font-size:14px;line-height:1.55}
+.pass-panel066:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
