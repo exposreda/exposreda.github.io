@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261207T193010Z
+SEQUENCE:0
+UID:aquaflame-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Aquaflame 2027
+LOCATION:Красногорск\, ул. Международная\, 16\, 
+ МВЦ «Крокус Экспо». Павильон 3
+DESCRIPTION:Инженерные решения для отопления\,
+  водоснабжения\, канализации\, бассейнов\
+ , саун и спа.
+URL:https://exposreda.ru/exhibitions/aquaflame-2027/
+END:VEVENT
+END:VCALENDAR

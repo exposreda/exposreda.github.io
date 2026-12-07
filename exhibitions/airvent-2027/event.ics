@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261207T193010Z
+SEQUENCE:0
+UID:airvent-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:AIRVent 2027
+LOCATION:Красногорск\, ул. Международная\, 16\, 
+ МВЦ «Крокус Экспо». Павильон 3\, зал 15
+DESCRIPTION:Оборудование и технологии для вен
+ тиляции\, кондиционирования и холодосна
+ бжения жилых\, коммерческих и промышленн
+ ых объектов.
+URL:https://exposreda.ru/exhibitions/airvent-2027/
+END:VEVENT
+END:VCALENDAR

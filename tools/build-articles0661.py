@@ -31,4 +31,4 @@ for x in cfg['publications']:
 reg=json.loads((R/'assets/events064-data.js').read_text().removeprefix('window.Expo064 = ').rstrip().removesuffix(';'))
 urls=['https://exposreda.ru/']+[f'https://exposreda.ru/articles/{x["id"]}/' for x in cfg['publications']]+[f'https://exposreda.ru/{section}/{x["id"]}/' for section,rows in [('exhibitions',reg['events']),('organizers',reg['organizers'])] for x in rows]
 (R/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+E(u)+'</loc></url>\n' for u in urls)+'</urlset>\n')
-print('Prepared:',len(urls),'public URLs, 10 pre-rendered articles')
+print('Prepared:',len(urls),'public URLs,',len(cfg['publications']),'pre-rendered articles')
