@@ -21,10 +21,13 @@ for x in cfg['publications']:
  months=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря']
  byline='Редакция ЭКСПОСРЕДЫ'+(f' · {stamp.day} {months[stamp.month-1]} {stamp.year} г.' if x['kind']=='news' else '')
  body=f'<a class="back" href="./">К материалам</a><p class="tag">{E(x["rubric"])}</p><h1>{E(x["title"])}</h1><p class="muted">{E(byline)}</p><img class="article-cover" width="1920" height="1080" src="{E(x["cover"])}" alt="{E(x["title"])}"><p class="cover-credit065">{E(x["coverCaption"])}'
- if x.get('coverSource'):body+=f' <a href="{E(x["coverSource"])}" target="_blank" rel="noopener noreferrer">Источник фотографии</a>'
  body+='</p><div class="article-body"><p><strong>'+E(x['summary'])+'</strong></p>'
  for h,t in x['body']:body+='<h2>'+E(h)+'</h2>'+''.join('<p>'+E(v)+'</p>' for v in re.split(r'\n\s*\n',t))
- if x.get('sources'):body+='<h2>Источники и дополнительное чтение</h2><ul>'+''.join(f'<li><a href="{E(y["url"])}" rel="noopener noreferrer" target="_blank">{E(y["title"])}</a></li>' for y in x['sources'])+'</ul>'
+ for y in x.get('archiveImages',[]):body+=f'<figure class="archive0687"><img src="{E(y["image"])}" alt="{E(y["caption"])}" loading="lazy"><figcaption>{E(y["caption"])}</figcaption></figure>'
+ if x.get('sources'):
+  body+='<section class="article-sources065" aria-label="Источники публикации"><h2>Источники</h2><ul>'+''.join(f'<li>{E(y["title"])}</li>' for y in x['sources'])+'</ul>'
+  if x.get('checkedAt'):body+='<p>Проверено редакцией: '+E('.'.join(reversed(x['checkedAt'].split('-'))))+'.</p>'
+  body+='</section>'
  body+='</div>'
  page=page.replace('<section id="hero" class="hero">','<section id="hero" class="hero hidden">',1).replace('<section id="feed">','<section id="feed" class="hidden">',1)
  page=page.replace('<article id="article" class="hidden"></article>','<article id="article">'+body+'</article>',1)

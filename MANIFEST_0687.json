@@ -1,0 +1,272 @@
+{
+  "version": "0.6.8.7",
+  "requires": "0.6.8.6",
+  "fileCountIncludingManifest": 67,
+  "date": "2026-12-08",
+  "files": [
+    {
+      "path": "INSTALL_0687.txt",
+      "sha256": "711b14f2434d06a1df4a32c81fd6b5681e613c2a21d49532f59492ca652f6b03"
+    },
+    {
+      "path": "articles/10/index.html",
+      "sha256": "eae0948ad319c01131f6a5d361fa611ff31da303290ccde9a72acaed296e43bd"
+    },
+    {
+      "path": "articles/11/index.html",
+      "sha256": "abf296073ee727101641b55653c99cce3cf12aea4b3d0ead3034ad04006fcc13"
+    },
+    {
+      "path": "articles/12/index.html",
+      "sha256": "2f2b111d4796bfb38c1f1e2b615a51745b89afb37fc091357ee3f16eef17db76"
+    },
+    {
+      "path": "articles/13/index.html",
+      "sha256": "0891a65f63916af561b44c95e5e2fae178f1ed3dfcec5c5a435de1f8279a9cb5"
+    },
+    {
+      "path": "articles/14/index.html",
+      "sha256": "58b6c1ed6f05bae0a5fc8ac95855b795e2dc76f5ba58872e7f67e9b28b6a4b0f"
+    },
+    {
+      "path": "articles/15/index.html",
+      "sha256": "cfff92ffa949243c0ac8979c431fbdf115c745ad50a0622b08f0204c388bfec9"
+    },
+    {
+      "path": "articles/16/index.html",
+      "sha256": "cb503d5bdf1392458bff87bf817c59922c1b13c7e857e437aabe531b58db23bc"
+    },
+    {
+      "path": "articles/17/index.html",
+      "sha256": "04f7f7ff180998dc746c675fa4a1a80a5f52d55af5be709b0028dc1b14f79e51"
+    },
+    {
+      "path": "articles/18/index.html",
+      "sha256": "36a893ab94e52a4a1991d6dd90b7c6103a8bf27cd17224a7831f6ee31a50ce0a"
+    },
+    {
+      "path": "articles/19/index.html",
+      "sha256": "436b31b6e476c2fe87706b09fd3caf8129262267388847d8f24213ef44da02c3"
+    },
+    {
+      "path": "articles/20/index.html",
+      "sha256": "ff04b164bf2d610ee9fe00cc4cfb0ed873574f8d7df549ddb6cd34e7bbab1549"
+    },
+    {
+      "path": "articles/21/index.html",
+      "sha256": "86f5836c1660d9dc3abe1b84e96e497fe04f43fb2d757be4626fdc5efdd8546b"
+    },
+    {
+      "path": "articles/22/index.html",
+      "sha256": "aa107de793f60513c3f4fe41842016df410f73f4fc282cf5cb9751c2d0568cee"
+    },
+    {
+      "path": "articles/23/index.html",
+      "sha256": "87a6aa275877b2e24b32cd37c2c726cf8e88d4270ee136e65e6d20ac73749589"
+    },
+    {
+      "path": "articles/24/index.html",
+      "sha256": "37b8d6f710fdfd60f5897a37408963247f684c12593bcac2048c52bf105f25b9"
+    },
+    {
+      "path": "articles/25/index.html",
+      "sha256": "c941c56db0d3401ac964163f2ad18d61c4cc1c7f88d6dc92b1cab1edfb919f88"
+    },
+    {
+      "path": "articles/7/index.html",
+      "sha256": "3fb400a3c114e0c38e71aa0710ef9456c485b6ddbcade9c28881d1e035c7bd01"
+    },
+    {
+      "path": "articles/8/index.html",
+      "sha256": "a8e8f83488533a4fd035594d4190fc91e9dc34db59bb34922ab6a829269d761e"
+    },
+    {
+      "path": "articles/9/index.html",
+      "sha256": "df32255b91fbb2f21d68df3da3d5b09f15122e20c8cc32fa4666756f17973bb2"
+    },
+    {
+      "path": "assets/editorial055.js",
+      "sha256": "b9c40863b057cac9e1b44b431261956a912f9f240afd89a7dc072587bcafa6e8"
+    },
+    {
+      "path": "assets/history0687.css",
+      "sha256": "b7d83d1e71a0cc03d39bb626756cc65a3d0b72813c7d9cb13d410602894a87e1"
+    },
+    {
+      "path": "assets/history0687/crystal-1851.webp",
+      "sha256": "5f74eb719130a66ff27b7027c5c3dcf8cd0b588589c17e2ddaf7b97851f0b9d8"
+    },
+    {
+      "path": "assets/history0687/eiffel-1889.webp",
+      "sha256": "9bd1d25d5941dd3ef369ae9bb0acba9e3ad0d05ad36f6b276994229491c10b06"
+    },
+    {
+      "path": "assets/history0687/paris-1937.webp",
+      "sha256": "53fb557ad7e23d6d874250c3420005fd3b81fbd7fdff86f4a3c37ba2d5e7420b"
+    },
+    {
+      "path": "assets/history0687/vdnh-1939.webp",
+      "sha256": "40f6ede3fa4081aa7e696b00591d167e69c30d4c47de0d80865daa2f858abb25"
+    },
+    {
+      "path": "exhibitions/airvent-2027/index.html",
+      "sha256": "acdc0ad2f27cc3cfe26e7efb92d90f297cc6d8ce8ada283db07b60664523ac1e"
+    },
+    {
+      "path": "exhibitions/analitika-expo-2027/index.html",
+      "sha256": "3c626f719da9241af190f77acbc87849eca4d0538781d53f3580db9ed4089257"
+    },
+    {
+      "path": "exhibitions/aquaflame-2027/index.html",
+      "sha256": "e914937e6bef25c76f6a2c09236a6cd51110824d467eb362c4ed37adb37bd226"
+    },
+    {
+      "path": "exhibitions/art-basel/index.html",
+      "sha256": "d32138485a1282fc0d7c91b68dae6a903457b7fd9021f0ddda71a1611ebd5187"
+    },
+    {
+      "path": "exhibitions/comic-con/index.html",
+      "sha256": "e76eafe09323138af110ce44dcb92ebb0e26205a2580ff3eaaf89205d4f6e5c2"
+    },
+    {
+      "path": "exhibitions/dairytech-2027/index.html",
+      "sha256": "dbadf43f2aac096312ffadc582eaca4e701cd73486d4e1d77836f360cbdbb3ce"
+    },
+    {
+      "path": "exhibitions/expoelectronica-2027/index.html",
+      "sha256": "e53b0be33924079bc8aa6a4d2399c310fd9c66b0c932624c39a2718d63088d82"
+    },
+    {
+      "path": "exhibitions/food-africa/index.html",
+      "sha256": "40001fb1301b2492b3df31e4afa331ae7f7f05cc45de618053724fa5d4a6bd17"
+    },
+    {
+      "path": "exhibitions/gitex/index.html",
+      "sha256": "6d55fa8923e117f28b27118257224095e0d3522c633d04b53d5275c9d6f9b313"
+    },
+    {
+      "path": "exhibitions/hannover-messe-2027/index.html",
+      "sha256": "dae840ee93617b8156844d17331c76890cdc0d0e0687fd306e1a410bbde9d099"
+    },
+    {
+      "path": "exhibitions/healthcare/index.html",
+      "sha256": "282c5d5f8e23ed5edaf78dafaca84594450805c40c1cc29aecd09a14030d91b4"
+    },
+    {
+      "path": "exhibitions/ish-2027/index.html",
+      "sha256": "88b48a86988acf03026900cc1f29291d709f96c99e16aa6028eec5203ddeb6e8"
+    },
+    {
+      "path": "exhibitions/ladya/index.html",
+      "sha256": "fa11562b007fe34c7af97d55bd754d1d37019ab55ffc41a891aae3dbbffcb6a8"
+    },
+    {
+      "path": "exhibitions/metalloobrabotka-2027/index.html",
+      "sha256": "71c0d78d424e37eebacbbe248e4f0268329f542e5f154d8afece1c843ff51877"
+    },
+    {
+      "path": "exhibitions/metalloobrabotka-svarka-ekb-2027/index.html",
+      "sha256": "889f45c9ce84013faeff63534a7633550786beebeec08800705c5dc87f0081ad"
+    },
+    {
+      "path": "exhibitions/miningworld-russia-2027/index.html",
+      "sha256": "ecca5397f7958af31a03b6b0df78a9729ebec15c9595ea5831876e5b34d13275"
+    },
+    {
+      "path": "exhibitions/mosbuild-2027/index.html",
+      "sha256": "5b8903d8bf03f3782d31992da658fb65e83b0bd6f7a029a18864fa6b04dcd983"
+    },
+    {
+      "path": "exhibitions/qube/index.html",
+      "sha256": "36bfec6f87dc1b352db9ceab1826de85299fdc4741b1ecd8f78c9ebeccc2e957"
+    },
+    {
+      "path": "exhibitions/rosupack-2027/index.html",
+      "sha256": "c8d260fbb7481bce698f188eaea522c1c7638e017ccdc498b2bb06998433b25e"
+    },
+    {
+      "path": "exhibitions/transrussia-2027/index.html",
+      "sha256": "c9971583dcf3b27c7ae0f536cb231b992aa94c43275491a56bc3301ecfce2689"
+    },
+    {
+      "path": "exhibitions/woodex/index.html",
+      "sha256": "10fb693b30d2d3fb35fb1d057e34da849f1cfbb4836c6ccb9a7937ab1cb9f26b"
+    },
+    {
+      "path": "exhibitions/zodchestvo/index.html",
+      "sha256": "3a3e4bf2955b3c304b0beec8b29e895745cbd0ba3b5c30d6936e7c7e220b78af"
+    },
+    {
+      "path": "index.html",
+      "sha256": "d823cf61c0dbb079af10988229d01deeadbe7dc1448a14a3b1c8faf947419e78"
+    },
+    {
+      "path": "organizers/art-basel/index.html",
+      "sha256": "fc35c5444252d75f04550d785e67e4f37d57c4642ffa58db34d504b7e69399f7"
+    },
+    {
+      "path": "organizers/deutsche-messe/index.html",
+      "sha256": "dc315af235a8bf05d85b5f96b5ae919d6b3c4dd14cb01ce89c0bc67ccce59320"
+    },
+    {
+      "path": "organizers/expocentr/index.html",
+      "sha256": "e9a5797dc9e0873b62ba8e94bd1a3cfd9463a21f09316535da06a8a80ebb8b34"
+    },
+    {
+      "path": "organizers/ifp/index.html",
+      "sha256": "633653eee7ad3fee62baca250484d4d3fbdc729734dfdbbfc2906a9c712b0c35"
+    },
+    {
+      "path": "organizers/ind/index.html",
+      "sha256": "b3aae0b8cf8cc566a3ec5468eae5e9764ea6ce0ca7c056e1aac5ff3bda410c71"
+    },
+    {
+      "path": "organizers/isg/index.html",
+      "sha256": "1150b6b2227c296089d2dc7c071367d81fdd98f64b39a3ec747aa597bea81cfe"
+    },
+    {
+      "path": "organizers/ite/index.html",
+      "sha256": "ab1f30aa4c7d035c9b584dd824eda45c60682c33a89ecfca2742edbfc23d8793"
+    },
+    {
+      "path": "organizers/konzept/index.html",
+      "sha256": "b836ff64d9c19c9e0dec973c21d24526bf865c880878e40033623942de47f507"
+    },
+    {
+      "path": "organizers/mdts/index.html",
+      "sha256": "b8747cd1a46ea30200095d28b1782773aefebbbe5ed258851567ffc92f3d35ab"
+    },
+    {
+      "path": "organizers/messe-duesseldorf/index.html",
+      "sha256": "4154df30331fa1fad110c28fcdc0f61b8bc68174c8ca0277377c3f0f5b245360"
+    },
+    {
+      "path": "organizers/messe-frankfurt/index.html",
+      "sha256": "8c62e40557e3c48324f12d4568fc0d8b9229a546c992bff5e4ddd80b9f8c1c3c"
+    },
+    {
+      "path": "organizers/nkhp/index.html",
+      "sha256": "fbd384bbd49aebf22baab691c40b68675b134bb4247916f9965426c8bb235cc5"
+    },
+    {
+      "path": "organizers/pro-expo/index.html",
+      "sha256": "a5fba7a616c79ebb48304d1e03c10a050f4d69f8eea578a0ac05a1baf8460c97"
+    },
+    {
+      "path": "organizers/uar/index.html",
+      "sha256": "01e3e7847a2f7cce85f6a5442f03a4b0d19afa2c6fcaac77e728774d88a173bf"
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "34311407375663e417b4365e301ab8930f274c7634d60dce25ad64e624a9b9f1"
+    },
+    {
+      "path": "tools/build-articles0661.py",
+      "sha256": "d01f5a83c0826be26425d92dd4c4195cdfa98f3170c63348e98f924a67b9ac88"
+    },
+    {
+      "path": "tools/build-events064.py",
+      "sha256": "e3c85820fc92482bdb34ad4d3805a9635ebab37a156d005e5dedadfe0f508703"
+    }
+  ]
+}
