@@ -5,6 +5,8 @@ from zoneinfo import ZoneInfo
 R=Path(__file__).resolve().parents[1]
 E=lambda x:html.escape(str(x),quote=True)
 s=(R/'assets/editorial055.js').read_text();cfg=json.loads(re.search(r'const editorial055 = (.*);\nconst published055',s,re.S).group(1))
+import runpy
+runpy.run_path(str(R/'tools/build-home06811.py'))
 base=(R/'index.html').read_text()
 # Publish pre-rendered full text at the existing stable /articles/<id>/ URLs.
 for x in cfg['publications']:
@@ -24,6 +26,7 @@ for x in cfg['publications']:
  body+='</p><div class="article-body"><p><strong>'+E(x['summary'])+'</strong></p>'
  for h,t in x['body']:body+='<h2>'+E(h)+'</h2>'+''.join('<p>'+E(v)+'</p>' for v in re.split(r'\n\s*\n',t))
  for y in x.get('archiveImages',[]):body+=f'<figure class="archive0687"><img src="{E(y["image"])}" alt="{E(y["caption"])}" loading="lazy"><figcaption>{E(y["caption"])}</figcaption></figure>'
+ if x.get('editorialNote'):body+='<p class="muted">'+E(x['editorialNote'])+'</p>'
  if x.get('sources'):
   body+='<section class="article-sources065" aria-label="Источники публикации"><h2>Источники</h2><ul>'+''.join(f'<li>{E(y["title"])}</li>' for y in x['sources'])+'</ul>'
   if x.get('checkedAt'):body+='<p>Проверено редакцией: '+E('.'.join(reversed(x['checkedAt'].split('-'))))+'.</p>'
