@@ -20,17 +20,22 @@
     if (today > event.end) return 'Завершена';
     if (today === event.end && event.closingTime) {
       const time = new Intl.DateTimeFormat('en-GB', {
-        timeZone: event.timezone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+        timeZone: event.timezone || 'Europe/Moscow', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
       }).format(now);
       if (time >= event.closingTime) return 'Завершена';
     }
     return 'Идёт сейчас';
   }
 
-  // Move an edition to the archive only after its ending month has passed locally.
+  // Archive immediately after the known local closing time, or after the last day.
   function isArchived(event, now = new Date()) {
-    const cutoff = dateInZone(event.timezone || 'Europe/Moscow', now).slice(0, 7) + '-01';
-    return !!normalizeDate(event.end) && event.end < cutoff;
+    if (!normalizeDate(event.end)) return false;
+    const zone=event.timezone || 'Europe/Moscow';
+    const today=dateInZone(zone,now);
+    if(event.end<today)return true;
+    if(event.end!==today || !/^([01]\d|2[0-3]):[0-5]\d$/.test(event.closingTime||''))return false;
+    const time=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(now);
+    return time>=event.closingTime;
   }
 
   function savedEvents() {

@@ -107,14 +107,12 @@
         button.setAttribute('aria-pressed', String(state.archive === archive));
         button.addEventListener('click', () => {
           const today = app.dateInZone('Europe/Moscow');
-          const previous = new Date(today.slice(0, 7) + '-01T12:00:00Z');
-          previous.setUTCMonth(previous.getUTCMonth() - 1);
-          updateState(state, { archive, month: archive ? previous.toISOString().slice(0, 7) : today.slice(0, 7), day: '', period: archive ? 'all' : '' }, false);
+          updateState(state, { archive, month: today.slice(0, 7), day: '', period: archive ? 'all' : '' }, false);
         });
         tabs.append(button);
       }
       root.append(tabs);
-      if (state.archive === '1') root.append(element('p', 'Здесь выставки, завершившиеся до начала текущего месяца. Избранное сохраняется.', 'muted'));
+      if (state.archive === '1') root.append(element('p', 'Здесь завершившиеся выставки: после указанного времени закрытия, а если оно неизвестно — после последнего дня. Избранное сохраняется.', 'muted'));
     }
 
     const tools = element('div', '', 'calendar-tools');

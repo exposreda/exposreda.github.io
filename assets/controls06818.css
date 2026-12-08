@@ -9,3 +9,7 @@ html body :is(.sections064 a,.detail-sections a,.button064,.event-actions055>a,.
 html body header.search-header064 .search-wrap:not(form),html body .dictionary-search0682 input,html body header.unified-header064 input[type=search]{background-color:var(--control-bg)!important}
 html body input[type=search]::placeholder{color:var(--control-placeholder);opacity:1}
 html body :is(button,select,input[type=search],.button064):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+/* The colored wrapper and its input must share a radius, including native Safari search. */
+html body header.search-header064 .search-wrap{border-radius:14px!important;background-clip:padding-box}
+html body header.search-header064 .search-wrap input[type=search],html body .dictionary-search0682 input[type=search]{border-radius:14px!important;-webkit-appearance:none;appearance:none;background-clip:padding-box}
+html body header.search-header064 .search-wrap:focus-within{outline:2px solid var(--accent);outline-offset:2px}

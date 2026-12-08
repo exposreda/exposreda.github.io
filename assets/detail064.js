@@ -141,13 +141,15 @@
     window.setInterval(updateStatus, 60000);
   }
 
-  if (organizerId) {
+  function refreshOrganizer() {
+    if(!organizerId)return;
     const rows = app.events.filter(item => item.organizerIds.includes(organizerId))
       .sort((a, b) => a.start.localeCompare(b.start));
     const past = rows.filter(item => app.isArchived(item));
     const upcoming = rows.filter(item => !app.isArchived(item));
     const upcomingRoot = document.getElementById('upcoming-events064');
     upcomingRoot.replaceChildren();
+    document.getElementById('past-events064').replaceChildren();
     if (!upcoming.length) {
       const empty = document.createElement('p');
       empty.textContent = 'В текущей афише пока нет выставок организатора.';
@@ -158,6 +160,8 @@
     document.getElementById('profile-archive064').hidden = past.length === 0;
   }
 
+  refreshOrganizer();
+  if(organizerId)window.setInterval(refreshOrganizer,60000);
   app.refreshFavorites();
   window.addEventListener('storage', action => {
     if (action.key === expoKey('expoEventsSaved')) app.refreshFavorites();
@@ -170,6 +174,7 @@
     if (document.visibilityState === 'visible') {
       app.refreshFavorites();
       updateStatus();
+      refreshOrganizer();
     }
   });
 })();
