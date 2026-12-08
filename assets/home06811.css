@@ -1,0 +1,30 @@
+/* One news feature, twelve rubric slots. Below 1000px: six rows of two. */
+#cards.rubric-grid06811{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px;align-items:start}
+.rubric-card06811{min-width:0;margin:0;padding:0;background:transparent;color:var(--fg)}
+.rubric-picture06811,.news-picture06811{display:block;min-width:0;line-height:0}
+.rubric-card06811 .rubric-cover06811,.news-feature06811 .rubric-cover06811{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.rubric-meta06811{display:flex;align-items:flex-start;gap:4px;margin-top:8px;min-width:0}
+.rubric-name06811{color:var(--accent);font-size:13px;font-weight:700;line-height:1.35;text-decoration:none;overflow-wrap:anywhere;min-width:0}
+.rubric-meta06811>.rubric-name06811{flex:1;padding-top:6px}
+.rubric-card06811 .home-heart06811{flex:0 0 44px;min-width:44px;min-height:44px;padding:4px;border:0;border-radius:8px;background:transparent!important;justify-content:center;align-self:flex-start}
+.rubric-title06811{margin:0;font-size:16px;line-height:1.35;overflow-wrap:anywhere;font-weight:700}
+.rubric-title06811 a,.news-copy06811 h1 a{color:var(--fg);text-decoration:none}
+.rubric-card06811 a:hover,.news-copy06811 h1 a:hover{text-decoration:underline}
+.home-rubrics06811 #hero{padding:0;border:0;margin:20px 0 28px;background:transparent}
+.news-feature06811{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:center}
+.news-copy06811{min-width:0}
+.news-copy06811 h1{font-size:clamp(24px,3vw,40px);line-height:1.18;margin:10px 0 12px;overflow-wrap:anywhere}
+.news-copy06811 p{margin:10px 0;line-height:1.5}
+.news-summary06811{font-size:16px}
+.news-date06811{font-size:13px}
+.news-actions06811{display:flex;align-items:center;gap:12px;margin-top:12px}
+.home-read06811,.home-more06811 a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border:1px solid var(--line);border-radius:10px;color:var(--accent);text-decoration:none;background:var(--bg)}
+.news-actions06811 .home-heart06811{border:0;background:transparent!important}
+.home-more06811{display:flex;justify-content:flex-start;gap:8px;margin:26px 0}
+.rubric-placeholder06811{aspect-ratio:16/9;background:var(--panel);border:1px dashed var(--line);border-radius:12px;display:grid;place-items:center;margin-bottom:12px}
+.rubric-placeholder06811 span{display:block;width:36%;height:28%;border-top:3px solid var(--line);border-bottom:3px solid var(--line)}
+.rubric-empty06811 .rubric-title06811{color:var(--muted);font-weight:500;margin-top:6px}
+.home-rubrics06811 #heading{font-size:clamp(21px,2.2vw,28px);margin:0 0 20px}
+.rubric-card06811 a:focus-visible,.news-feature06811 a:focus-visible,.home-more06811 a:focus-visible,.home-heart06811:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(min-width:1000px){#cards.rubric-grid06811{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px}.rubric-title06811{font-size:20px}.rubric-name06811{font-size:15px}.news-feature06811{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px}.news-summary06811{font-size:18px}}
+@media(max-width:360px){#cards.rubric-grid06811{column-gap:10px}.rubric-title06811{font-size:14px}.rubric-name06811{font-size:12px}}

@@ -1,0 +1,136 @@
+{
+  "mode": "generation with style reference",
+  "reference": "assets/editorial06810/30.webp",
+  "images": [
+    {
+      "id": 34,
+      "rubric": "Новости EXPO",
+      "headline": "Выставки — 2027",
+      "subtitle": "Пять ориентиров UFI",
+      "scene": "An abstract contemporary exhibition venue with real human conversations, a clean tablet with abstract AI nodes, a planning notebook and navigation, editorial future outlook; no real brand logos or statistics",
+      "style": "navy and blue, luminous hall on right, white left headline",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-453e7911-6272-4e09-a4ef-fb20d715945a.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: An abstract contemporary exhibition venue with real human conversations, a clean tablet with abstract AI nodes, a planning notebook and navigation, editorial future outlook; no real brand logos or statistics. Style: navy and blue, luminous hall on right, white left headline. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"Новости EXPO\"; large headline \"Выставки — 2027\"; readable subtitle \"Пять ориентиров UFI\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 35,
+      "rubric": "Практика выставок",
+      "headline": "До бронирования стенда",
+      "subtitle": "Вопросы организатору",
+      "scene": "A white desk with an unbranded exhibition floor plan, checklist, pen and neutral meeting brochure; no price figures, no company names",
+      "style": "bright white and cobalt geometric layout, objects right",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-ece05727-8287-4948-b295-ed58c8125395.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: A white desk with an unbranded exhibition floor plan, checklist, pen and neutral meeting brochure; no price figures, no company names. Style: bright white and cobalt geometric layout, objects right. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"Практика выставок\"; large headline \"До бронирования стенда\"; readable subtitle \"Вопросы организатору\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 36,
+      "rubric": "Бюро идей",
+      "headline": "Два сценария общения",
+      "subtitle": "Для тех, кто спешит и готов обсудить",
+      "scene": "An open compact blue white exhibition stand with a visible product display and a separate small conversation table; visitors in natural business casual, one looking at a sample, two conversing",
+      "style": "warm gray white and cobalt, isometric editorial illustration",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-a82e918b-15bb-4504-b3e2-4ae924ae41d3.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: An open compact blue white exhibition stand with a visible product display and a separate small conversation table; visitors in natural business casual, one looking at a sample, two conversing. Style: warm gray white and cobalt, isometric editorial illustration. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"Бюро идей\"; large headline \"Два сценария общения\"; readable subtitle \"Для тех, кто спешит и готов обсудить\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 37,
+      "rubric": "Стенд под микроскопом",
+      "headline": "Где возникает очередь",
+      "subtitle": "Проверяем маршрут посетителя",
+      "scene": "A conceptual exhibition booth with demonstration counter slightly set back from entrance, a small orderly group watching the sample, clear open passage foreground; not a precise engineering diagram",
+      "style": "navy text on white, editorial architectural scene right",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-c0993990-9204-4c31-8fa8-f50868b84d97.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: A conceptual exhibition booth with demonstration counter slightly set back from entrance, a small orderly group watching the sample, clear open passage foreground; not a precise engineering diagram. Style: navy text on white, editorial architectural scene right. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"Стенд под микроскопом\"; large headline \"Где возникает очередь\"; readable subtitle \"Проверяем маршрут посетителя\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 38,
+      "rubric": "Люди EXPO",
+      "headline": "Сигэру Бан",
+      "subtitle": "Павильон Японии · 2000",
+      "scene": "An editorial tabletop architectural model suggesting an elongated paper-tube lattice pavilion with three shallow wave humps under a translucent membrane, paper tubes and an architect notebook beside it; absolutely no portrait and no claim of archival photo",
+      "style": "white navy cobalt, paper texture, restrained architectural editorial illustration",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-a95deab3-834c-496c-8d48-e7dc83307136.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: An editorial tabletop architectural model suggesting an elongated paper-tube lattice pavilion with three shallow wave humps under a translucent membrane, paper tubes and an architect notebook beside it; absolutely no portrait and no claim of archival photo. Style: white navy cobalt, paper texture, restrained architectural editorial illustration. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"Люди EXPO\"; large headline \"Сигэру Бан\"; readable subtitle \"Павильон Японии · 2000\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 39,
+      "rubric": "Профессии EXPO",
+      "headline": "Технический менеджер",
+      "subtitle": "Между проектом и площадкой",
+      "scene": "An anonymous adult technical project coordinator in exhibition hall holding a plan and tablet, looking at completed booth with installation team in soft background; no dangerous electrical work, no recognizable real person",
+      "style": "dark navy left panel, bright hall on right, blue accents",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-b009ea37-bd33-4183-a3fc-720a5f2b0ae9.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: An anonymous adult technical project coordinator in exhibition hall holding a plan and tablet, looking at completed booth with installation team in soft background; no dangerous electrical work, no recognizable real person. Style: dark navy left panel, bright hall on right, blue accents. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"Профессии EXPO\"; large headline \"Технический менеджер\"; readable subtitle \"Между проектом и площадкой\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 40,
+      "rubric": "Кейс без прикрас",
+      "headline": "Павильон как система",
+      "subtitle": "Нидерланды · Expo 2020 Dubai",
+      "scene": "Conceptual editorial still life connecting a green planted cone, water droplets, solar glass sample and reusable steel components; visual metaphor for water energy food, not a reconstruction of actual pavilion",
+      "style": "bright white cobalt and natural green, sophisticated editorial 3D composition",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-a53a99a0-58d4-454d-aec0-c04a3eb31800.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: Conceptual editorial still life connecting a green planted cone, water droplets, solar glass sample and reusable steel components; visual metaphor for water energy food, not a reconstruction of actual pavilion. Style: bright white cobalt and natural green, sophisticated editorial 3D composition. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"Кейс без прикрас\"; large headline \"Павильон как система\"; readable subtitle \"Нидерланды · Expo 2020 Dubai\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 41,
+      "rubric": "Архитектура EXPO",
+      "headline": "Барселонский павильон",
+      "subtitle": "Как пространство становится экспозицией",
+      "scene": "Architectural editorial illustration inspired by a low flat-roof modernist pavilion with slim chrome columns, glass partitions, travertine plinth, golden marble plane and reflecting pond; no claimed exact historical reconstruction",
+      "style": "white background, monochrome stone and small blue brand accents, wide composition",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-fef7f83f-98fa-4073-ad88-4b053908301b.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: Architectural editorial illustration inspired by a low flat-roof modernist pavilion with slim chrome columns, glass partitions, travertine plinth, golden marble plane and reflecting pond; no claimed exact historical reconstruction. Style: white background, monochrome stone and small blue brand accents, wide composition. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"Архитектура EXPO\"; large headline \"Барселонский павильон\"; readable subtitle \"Как пространство становится экспозицией\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 42,
+      "rubric": "EXPO будущего",
+      "headline": "3D до застройки",
+      "subtitle": "Проверяем сценарии, а не только фасад",
+      "scene": "Laptop with a simplified interactive blue-white booth model, a small physical scale model and notes about viewpoints; no fake software logo, no tiny readable UI, no precise technical diagram",
+      "style": "deep navy and electric cobalt, warm white physical model",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-4ae7fe4b-ffb9-4b10-8a09-ca7dababdede.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: Laptop with a simplified interactive blue-white booth model, a small physical scale model and notes about viewpoints; no fake software logo, no tiny readable UI, no precise technical diagram. Style: deep navy and electric cobalt, warm white physical model. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"EXPO будущего\"; large headline \"3D до застройки\"; readable subtitle \"Проверяем сценарии, а не только фасад\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 43,
+      "rubric": "EXPO в цифрах",
+      "headline": "Посетители и посещения",
+      "subtitle": "Два разных показателя",
+      "scene": "An editorial visual metaphor: people entering exhibition hall, a badge and an abstract counter panel with no numerals, two distinct simple outlined symbols for a person and repeat visit; no literal chart data",
+      "style": "bright white navy cobalt, uncluttered composition",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-fa7bdf95-9986-41cb-9ee4-3d57ba7a38ae.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: An editorial visual metaphor: people entering exhibition hall, a badge and an abstract counter panel with no numerals, two distinct simple outlined symbols for a person and repeat visit; no literal chart data. Style: bright white navy cobalt, uncluttered composition. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"EXPO в цифрах\"; large headline \"Посетители и посещения\"; readable subtitle \"Два разных показателя\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 44,
+      "rubric": "История EXPO",
+      "headline": "Атомиум · 1958",
+      "subtitle": "Выставочный символ Брюсселя",
+      "scene": "An artistic architectural study of the Atomium in Brussels: nine shiny steel spheres, eight at cube vertices and one at its center, connecting cylindrical tubes, dramatic triangular orientation rising from ground; no futuristic extra towers, no fake crowd photograph; do not copy a source photo",
+      "style": "white background, monochrome steel with cobalt editorial brand ribbons, museum illustration",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-4cb3a693-e441-4cf3-bfb7-03930bd15601.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: An artistic architectural study of the Atomium in Brussels: nine shiny steel spheres, eight at cube vertices and one at its center, connecting cylindrical tubes, dramatic triangular orientation rising from ground; no futuristic extra towers, no fake crowd photograph; do not copy a source photo. Style: white background, monochrome steel with cobalt editorial brand ribbons, museum illustration. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"История EXPO\"; large headline \"Атомиум · 1958\"; readable subtitle \"Выставочный символ Брюсселя\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 45,
+      "rubric": "За кулисами EXPO",
+      "headline": "Технический прогон",
+      "subtitle": "До первого посетителя",
+      "scene": "Two anonymous adult exhibition staff checking a presentation screen and product sample at an orderly blue white booth before opening, neat checklist, cables safely concealed, hall empty in background",
+      "style": "warm daylight, dark blue title panel, candid editorial scene",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-1e31314b-d1f2-4ea3-b48e-094df956cf72.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: Two anonymous adult exhibition staff checking a presentation screen and product sample at an orderly blue white booth before opening, neat checklist, cables safely concealed, hall empty in background. Style: warm daylight, dark blue title panel, candid editorial scene. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"За кулисами EXPO\"; large headline \"Технический прогон\"; readable subtitle \"До первого посетителя\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    },
+    {
+      "id": 46,
+      "rubric": "EXPO-батл",
+      "headline": "Свой или арендный?",
+      "subtitle": "Два сценария участия",
+      "scene": "Two exhibition booth concept models side by side on a desk: modular repeatable owned blue components and a restrained rental white system stand; equally attractive, no winner badge, no price figures",
+      "style": "white navy cobalt with two balanced conceptual models",
+      "path": "/workspace/scratch/4f29602872da/generated_images/exec-3d747d59-9449-4572-af4e-36a7aeacdfa5.png",
+      "prompt": "Use case: ads-marketing. Create a final landscape 16:9 Russian editorial article cover for ЭКСПОСРЕДА, intended for 1920 x 1080 WebP. Reference image is ONLY a brand/layout reference. Use its black/navy and selective blue #1455ed wordmark and clean white-blue palette, but change the composition to this scene: Two exhibition booth concept models side by side on a desk: modular repeatable owned blue components and a restrained rental white system stand; equally attractive, no winner badge, no price figures. Style: white navy cobalt with two balanced conceptual models. Exact text: top brand \"ЭКСПОСРЕДА\"; tagline \"Выставки. Люди. Идеи. Опыт.\"; small blue rubric \"EXPO-батл\"; large headline \"Свой или арендный?\"; readable subtitle \"Два сценария участия\"; small discreet bottom note \"Редакционная иллюстрация\". No other text, no statistics, no advertising claims, no fabricated company logos, no mascot. Do not depict an actual project photo or real person portrait. Text is professionally typeset Cyrillic with generous margins and strong readable hierarchy. Different light/dark/editorial scenes across the series, not one repeated booth scene."
+    }
+  ]
+}
