@@ -1,0 +1,30 @@
+[
+  {
+    "id": 26,
+    "prompt": "Use case: ads-marketing. Create a final Russian editorial article cover for ЭКСПОСРЕДА website. Landscape 16:9 intended for 1920x1080 WebP. Reference image is style and brand reference only, do not copy subject or headline. Brand colors selective blue #1455ed, navy, white, cyan small accents. white background, large left aligned navy headline, imagery on right, restrained geometric cobalt ribbon. Scene: A thoughtful light editorial composition, table with two unbranded exhibition floorplan brochures, wall calendar without readable dates, organizer dossier and blue pencil; exhibition hall blurred in background; no square charts or invented numbers. Exact text: top left brand \"ЭКСПОСРЕДА\"; underneath \"Выставки. Люди. Идеи. Опыт.\"; small tasteful rubric \"ВЫСТАВКИ\"; primary very readable headline \"Как выбрать выставку\". No extra text, no dates, no arrows, no stats, no logos of external companies, no mascot, no square composition, no promotional promises. An editorial illustration, not an actual named project. Maintain clean Russian typography and generous margins.",
+    "mode": "built-in image_gen",
+    "reference": "assets/samples/18.webp",
+    "output": "assets/editorial0689/26.webp"
+  },
+  {
+    "id": 27,
+    "prompt": "Use case: ads-marketing. Create a final Russian editorial article cover for ЭКСПОСРЕДА website. Landscape 16:9 intended for 1920x1080 WebP. Reference image is style and brand reference only, do not copy subject or headline. Brand colors selective blue #1455ed, navy, white, cyan small accents. dark navy backdrop, white and cobalt title large at left; people in a luminous modern blue white booth on right; not the same composition as the reference. Scene: Editorial illustration of four adult professionals at an exhibition booth, a greeter, a technical specialist showing a sample, a colleague taking notes and a coordinator; diverse natural adults in business casual, no real people likenesses. Exact text: top left brand \"ЭКСПОСРЕДА\"; underneath \"Выставки. Люди. Идеи. Опыт.\"; small tasteful rubric \"ЛЮДИ EXPO\"; primary very readable headline \"Кто нужен на стенде\". No extra text, no dates, no arrows, no stats, no logos of external companies, no mascot, no square composition, no promotional promises. An editorial illustration, not an actual named project. Maintain clean Russian typography and generous margins.",
+    "mode": "built-in image_gen",
+    "reference": "assets/samples/18.webp",
+    "output": "assets/editorial0689/27.webp"
+  },
+  {
+    "id": 28,
+    "prompt": "Use case: ads-marketing. Create a final Russian editorial article cover for ЭКСПОСРЕДА website. Landscape 16:9 intended for 1920x1080 WebP. Reference image is style and brand reference only, do not copy subject or headline. Brand colors selective blue #1455ed, navy, white, cyan small accents. airy white and warm gray, architectural editorial render with generous readable title on left and space on right; cobalt accent bands. Scene: Small elegant open trade fair booth with a compact round table and two chairs tucked at side, an open clear passage, demonstration counter in foreground, cobalt fabric panels and warm wood; no one blocking entrance. Exact text: top left brand \"ЭКСПОСРЕДА\"; underneath \"Выставки. Люди. Идеи. Опыт.\"; small tasteful rubric \"БЮРО ИДЕЙ\"; primary very readable headline \"Место для переговоров\". No extra text, no dates, no arrows, no stats, no logos of external companies, no mascot, no square composition, no promotional promises. An editorial illustration, not an actual named project. Maintain clean Russian typography and generous margins.",
+    "mode": "built-in image_gen",
+    "reference": "assets/samples/18.webp",
+    "output": "assets/editorial0689/28.webp"
+  },
+  {
+    "id": 29,
+    "prompt": "Use case: ads-marketing. Create a final Russian editorial article cover for ЭКСПОСРЕДА website. Landscape 16:9 intended for 1920x1080 WebP. Reference image is style and brand reference only, do not copy subject or headline. Brand colors selective blue #1455ed, navy, white, cyan small accents. bright white desk, bold navy large headline at left, diagonal selective blue accents; distinct overhead composition. Scene: Top down editorial still life of exhibition booth sketch, material swatches, tape measure, blue pencil, neat blank checklist and tablet with abstract floor plan; no tiny paragraphs or statistics. Exact text: top left brand \"ЭКСПОСРЕДА\"; underneath \"Выставки. Люди. Идеи. Опыт.\"; small tasteful rubric \"ИДЕИ И ОПЫТ\"; primary very readable headline \"Бриф для застройщика\". No extra text, no dates, no arrows, no stats, no logos of external companies, no mascot, no square composition, no promotional promises. An editorial illustration, not an actual named project. Maintain clean Russian typography and generous margins.",
+    "mode": "built-in image_gen",
+    "reference": "assets/samples/18.webp",
+    "output": "assets/editorial0689/29.webp"
+  }
+]
