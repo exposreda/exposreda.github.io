@@ -21,3 +21,12 @@ html[data-theme=dark] .expik06815{background:linear-gradient(120deg,#182c49,#203
  .expik-links06815>a:nth-child(3):last-child{grid-column:1 / -1}
  .expik06815 .expik-links06815>a{height:auto;min-width:0}
 }
+/* 0.6.8.18: Expik stands outside a compact speech bubble. */
+.expik06815,html[data-theme=dark] .expik06815{display:grid;grid-template-columns:180px minmax(0,680px);justify-content:start;align-items:center;gap:18px;background:transparent;border:0;border-radius:0;padding:0;margin:22px 0;max-width:900px}
+.expik06815>img{width:180px;height:180px;object-fit:contain;grid-column:auto;grid-row:auto}
+.expik-copy06815{display:block;position:relative;box-sizing:border-box;min-width:0;padding:14px 18px;border:1px solid #c5dcf8;border-radius:22px;background:linear-gradient(120deg,#eef6ff,#dfeeff)}
+.expik-copy06815:before{content:'';position:absolute;left:-9px;top:50%;width:16px;height:16px;background:#eef6ff;border-left:1px solid #c5dcf8;border-bottom:1px solid #c5dcf8;transform:translateY(-50%) rotate(45deg)}
+.expik-copy06815>strong{font-size:17px}.expik-copy06815>p{font-size:15px;line-height:1.45;margin:5px 0 0}.expik-links06815{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.expik06815 .expik-links06815>a{width:auto;min-width:0;min-height:44px;padding:8px 10px;font-size:14px}
+html[data-theme=dark] .expik-copy06815{background:linear-gradient(120deg,#182c49,#203e62);border-color:#375d85}
+html[data-theme=dark] .expik-copy06815:before{background:#182c49;border-color:#375d85}
+@media(max-width:650px){.expik06815,html[data-theme=dark] .expik06815{grid-template-columns:120px minmax(0,1fr);gap:10px;margin:18px 0}.expik06815>img{width:120px;height:120px;align-self:center;grid-column:auto;grid-row:auto}.expik-copy06815{padding:12px;border-radius:18px}.expik-copy06815>strong{font-size:15px}.expik-copy06815>p{font-size:14px;grid-column:auto}.expik-links06815{display:flex;grid-column:auto;gap:6px}.expik06815 .expik-links06815>a{font-size:13px;width:auto;max-width:100%;text-align:left;justify-content:flex-start}}

@@ -1,0 +1,11 @@
+/* Only controls change palette; content panels and semantic event statuses keep theirs. */
+html{--control-bg:#e9f3ff;--control-hover:#dcecff;--control-line:#c5dcf8;--control-placeholder:#52677f}
+html[data-theme=dark]{--control-bg:#203e62;--control-hover:#284d78;--control-line:#42658d;--control-placeholder:#c0d0e3}
+html body :is(button,input[type=search],select):not(:where(.logo,.menu,.detail-menu-button,.search-submit064,.heart052,.home-heart06811,.card,.hero-link,.dog-launch,.active,.chosen,.range54,.primary,.primary064,[aria-selected=true],[aria-pressed=true],[aria-current=page],.bottom button,.site-bottom064 button)){
+ background-color:var(--control-bg)!important;color:var(--fg);border-color:var(--control-line)
+}
+html body :is(button,select):not(:where(.logo,.menu,.detail-menu-button,.search-submit064,.heart052,.home-heart06811,.card,.hero-link,.dog-launch,.active,.chosen,.range54,.primary,.primary064,[aria-selected=true],[aria-pressed=true],.bottom button,.site-bottom064 button)):hover:not(:disabled){background-color:var(--control-hover)!important}
+html body :is(.sections064 a,.detail-sections a,.button064,.event-actions055>a,.home-read06811,.home-more06811 a,.expik-links06815>a,.about-toc06815 a):not(:where(.primary064,.primary,.active,[aria-current=page])){background-color:var(--control-bg)!important;border-color:var(--control-line)}
+html body header.search-header064 .search-wrap:not(form),html body .dictionary-search0682 input,html body header.unified-header064 input[type=search]{background-color:var(--control-bg)!important}
+html body input[type=search]::placeholder{color:var(--control-placeholder);opacity:1}
+html body :is(button,select,input[type=search],.button064):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
