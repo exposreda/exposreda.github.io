@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T080333Z
+SEQUENCE:0
+UID:artdom-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:ARTDOM 2027
+LOCATION:Красногорск\, ул. Международная\, 16\, 1
+ 8\, 20\, МВЦ «Крокус Экспо»
+DESCRIPTION:Международная выставка мебели\, ин
+ терьерных решений и искусства. 18–20 февр
+ аля 2027 года в «Крокус Экспо».
+URL:https://exposreda.ru/exhibitions/artdom-2027/
+END:VEVENT
+END:VCALENDAR

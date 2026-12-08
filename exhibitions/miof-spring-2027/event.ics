@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T080333Z
+SEQUENCE:0
+UID:miof-spring-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:MIOF 2027 — весенняя оптическая выставк
+ а
+LOCATION:Красногорск\, ул. Международная\, 16\, 1
+ 8\, 20\, МВЦ «Крокус Экспо»
+DESCRIPTION:Весенняя Московская международна
+ я оптическая выставка: оправы\, линзы\, ди
+ агностическое оборудование и решения дл
+ я оптического бизнеса. 16–18 февраля.
+URL:https://exposreda.ru/exhibitions/miof-spring-2027/
+END:VEVENT
+END:VCALENDAR
