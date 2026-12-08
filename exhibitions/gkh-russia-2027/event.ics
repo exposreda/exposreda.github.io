@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T114607Z
+SEQUENCE:0
+UID:gkh-russia-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:ЖКХ России 2027
+LOCATION:Санкт-Петербург\, Петербургское шос
+ се\, 64/1\, лит. А
+DESCRIPTION:Международная отраслевая выставк
+ а оборудования и решений для жилищно-ком
+ мунального хозяйства. 17–19 марта в «Эксп
+ офоруме».
+URL:https://exposreda.ru/exhibitions/gkh-russia-2027/
+END:VEVENT
+END:VCALENDAR

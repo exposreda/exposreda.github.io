@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T114607Z
+SEQUENCE:0
+UID:ecology-big-city-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Экология большого города 2027
+LOCATION:Санкт-Петербург\, Петербургское шос
+ се\, 64/1\, лит. А
+DESCRIPTION:Санкт-Петербургский международны
+ й экологический форум с выставочной про
+ граммой. 17–19 марта в «Экспофоруме».
+URL:https://exposreda.ru/exhibitions/ecology-big-city-2027/
+END:VEVENT
+END:VCALENDAR

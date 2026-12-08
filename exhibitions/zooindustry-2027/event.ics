@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T114607Z
+SEQUENCE:0
+UID:zooindustry-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:ЗООИНДУСТРИЯ 2027
+LOCATION:Санкт-Петербург\, Петербургское шос
+ се\, 64/1\, лит. А
+DESCRIPTION:Международный бизнес-форум с выст
+ авочной экспозицией товаров и услуг для 
+ домашних животных. 3–5 марта в «Экспофор
+ уме».
+URL:https://exposreda.ru/exhibitions/zooindustry-2027/
+END:VEVENT
+END:VCALENDAR
