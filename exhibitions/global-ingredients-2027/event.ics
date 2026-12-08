@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T141525Z
+SEQUENCE:0
+UID:global-ingredients-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Global Ingredients Show 2027
+LOCATION:Красногорск\, ул. Международная\, 16\, 1
+ 8\, 20\, МВЦ «Крокус Экспо»
+DESCRIPTION:Международная выставка ингредиен
+ тов\, сырья и оборудования для их произво
+ дства. 13–15 апреля в «Крокус Экспо».
+URL:https://exposreda.ru/exhibitions/global-ingredients-2027/
+END:VEVENT
+END:VCALENDAR

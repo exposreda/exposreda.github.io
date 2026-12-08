@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T141525Z
+SEQUENCE:0
+UID:christmasbox-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:ChristmasBox. Podarki 2027
+LOCATION:Красногорск\, ул. Международная\, 16\, 1
+ 8\, 20\, МВЦ «Крокус Экспо»
+DESCRIPTION:Международная B2B-выставка новогод
+ ней и праздничной индустрии\, подарков и 
+ декора. 16–18 марта в «Крокус Экспо».
+URL:https://exposreda.ru/exhibitions/christmasbox-2027/
+END:VEVENT
+END:VCALENDAR

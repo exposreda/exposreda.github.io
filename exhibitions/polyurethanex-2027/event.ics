@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T141525Z
+SEQUENCE:0
+UID:polyurethanex-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Полиуретанэкс 2027
+LOCATION:Красногорск\, ул. Международная\, 16\, 1
+ 8\, 20\, МВЦ «Крокус Экспо»
+DESCRIPTION:Международная выставка полиурета
+ нов\, материалов\, технологий производст
+ ва и применения. 16–18 марта в «Крокус Экс
+ по».
+URL:https://exposreda.ru/exhibitions/polyurethanex-2027/
+END:VEVENT
+END:VCALENDAR

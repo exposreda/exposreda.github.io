@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T141525Z
+SEQUENCE:0
+UID:promediatech-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:ProMediaTech 2027
+LOCATION:Красногорск\, ул. Международная\, 16\, 1
+ 8\, 20\, МВЦ «Крокус Экспо»
+DESCRIPTION:Международная выставка выставочн
+ ого и ивент-сервиса\, маркетинга и реклам
+ ы. 27–28 января в «Крокус Экспо».
+URL:https://exposreda.ru/exhibitions/promediatech-2027/
+END:VEVENT
+END:VCALENDAR
