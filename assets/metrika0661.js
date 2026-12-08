@@ -1,4 +1,4 @@
-/* One pageview per SPA route; no session replay, user identifiers or search text. */
+/* One pageview per route. Webvisor enabled as selected by the site owner. */
 (() => {
   const id = Number(window.ExpoMetrika0661?.counterId);
   if (!Number.isSafeInteger(id) || id <= 0 || !['exposreda.ru','www.exposreda.ru'].includes(location.hostname)) return;
@@ -8,8 +8,8 @@
   window.ym.l = Date.now();
   const script = document.createElement('script');script.async = true;
   script.src = 'https://mc.yandex.ru/metrika/tag.js';document.head.append(script);
-  ym(id,'init',{defer:true,clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false,trackHash:false});
-  const allowed = new Set(['section','article','tool','rubric','archive','period','month','day','country','city','topic','venue','organizer','rec']);
+  ym(id,'init',{defer:true,clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true,trackHash:false});
+  const allowed = new Set(['section','article','tool','rubric','archive','period','month','day','country','city','topic','venue','organizer','rec','page']);
   function urlForView() {
     const u = new URL(location.href), h = new URLSearchParams(u.hash.slice(1));
     const article = h.get('article');
