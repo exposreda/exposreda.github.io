@@ -6,7 +6,7 @@
  const calendar=['Календарь выставок',{section:'Афиша'}], materials=['Все материалы',{section:'Материалы'}], dictionary=['EXPO-словарь',{section:'Пропуск',tool:'dictionary'}];
  function helper(title,copy,links,laptop=false){
   const box=make('aside','expik06815');box.setAttribute('aria-label','Подсказка Экспика');
-  const img=make('img');img.src='assets/expik/'+(laptop?'laptop':'hello')+'.webp?v=06815expik1';img.alt='Экспик';img.width=112;img.height=112;img.loading='lazy';
+  const img=make('img');img.src='assets/expik/'+(laptop?'laptop':'hello')+'.webp?v=06815expik1';img.alt='Экспик';img.width=180;img.height=180;img.loading='lazy';
   const text=make('div','expik-copy06815');text.append(make('strong','',title),make('p','',copy));const actions=make('div','expik-links06815');
   for(const [label,params] of links){const a=make('a','',label);a.href=href(params);if(typeof go==='function')a.addEventListener('click',e=>{if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();go(params);window.scrollTo(0,0);});actions.append(a);}
   text.append(actions);box.append(img,text);return box;
@@ -27,7 +27,11 @@
   else if(cat==='Пропуск'){title='Разберёмся в терминах';copy='Словарь уже доступен. Остальные инструменты готовим — их статус указан во вкладках.';links=[dictionary,calendar];laptop=true;if(new URLSearchParams(location.hash.slice(1)).get('tool')==='dictionary'){title='От термина — к практике';copy='Посмотри, как выставочные решения работают на практике, или выбери событие в афише.';links=[materials,calendar];}}
   else if(cat==='О проекте'){title='Давай знакомиться с ЭКСПОСРЕДОЙ';copy='Начни с афиши, материалов или словаря — все переходы остаются внутри сайта.';}
   else if(cat==='Сохранённое'){title='Всё нужное под рукой';copy='Сохраняй выставки и материалы сердечком, чтобы вернуться к ним позже.';links=[calendar,materials];}
-  root.append(helper(title,copy,links,laptop));metadata();
+  const block=helper(title,copy,links,laptop);
+  const page=Number(new URLSearchParams(location.hash.slice(1)).get('page')||1);
+  const home=!cat&&!$('search').value.trim()&&(!Number.isFinite(page)||page<=1);
+  if(home){block.classList.add('expik-home06817');block.querySelector('img').loading='eager';$('hero').before(block);}else root.append(block);
+  metadata();
  }
  function article(){cleanup();if(!enabled())return;const related=document.querySelector('#article .related');if(related){if(!related.querySelector('h2'))related.prepend(make('h2','','Тебе может пригодиться'));related.append(helper('Продолжим разбираться?','Другие материалы, даты выставок и термины — рядом.',[materials,calendar,dictionary],true));}}
  if(typeof render==='function'){
