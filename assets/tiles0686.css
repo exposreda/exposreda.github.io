@@ -1,0 +1,11 @@
+/* Large archive cards match the home tiles; category/search compact lists stay unchanged. */
+@media(min-width:1000px){
+ body.material-tiles0686 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+ body.material-tiles0686 .cardwrap052{min-width:0;margin:0}
+ body.material-tiles0686 .cardwrap052>.card{display:flex;flex-direction:column;align-items:stretch;width:100%;height:auto;padding:0;border:0;gap:8px;text-align:left;background:transparent}
+ body.material-tiles0686 .card .thumb{display:block;width:100%!important;height:auto!important;flex:0 0 auto!important;aspect-ratio:16/9!important;object-fit:cover!important;max-height:none!important;border-radius:12px}
+ body.material-tiles0686 .card-copy{width:100%;min-width:0;padding:0}
+ body.material-tiles0686 .card-copy h2{font-size:20px;line-height:1.35;overflow-wrap:anywhere;margin:6px 0}
+ body.material-tiles0686 .cardwrap052>.heart052{position:static;border:0;padding:4px;justify-content:flex-start}
+}
+body.material-continuation0686 #hero{display:none!important}
