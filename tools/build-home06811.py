@@ -19,7 +19,7 @@ def tag(name):
 stamp=datetime.fromisoformat(news['publishedAt']).astimezone(__import__('zoneinfo').ZoneInfo('Europe/Moscow'))
 months=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря']
 date=f'{stamp.day} {months[stamp.month-1]} {stamp.year} г.'
-hero=f'<div class="news-feature06811" data-rubric="Новости EXPO" data-article-id="{news["id"]}">'+link(news,'news-picture06811',cover(news,True))+'<div class="news-copy06811">'+tag('Новости EXPO')+'<h1>'+link(news,'',E(news['title']))+'</h1><p class="muted news-date06811">{E(date)}</p><p class="news-summary06811">'+E(news['summary'])+'</p>'+link(news,'home-read06811','Читать новость')+'</div></div>'
+hero=f'<div class="news-feature06811" data-rubric="Новости EXPO" data-article-id="{news["id"]}">'+link(news,'news-picture06811',cover(news,True))+'<div class="news-copy06811">'+tag('Новости EXPO')+'<h1>'+link(news,'',E(news['title']))+'</h1><p class="muted news-date06811">'+E(date)+'</p><p class="news-summary06811">'+E(news['summary'])+'</p>'+link(news,'home-read06811','Читать новость')+'</div></div>'
 cards=''
 for slot in slots:
  x=next(x for x in items if x['rubric'] in slot['aliases'])
