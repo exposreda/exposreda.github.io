@@ -641,7 +641,7 @@ const published055 = () => editorial055.publications.filter(x => x && Number.isI
 const focus055 = () => {const rows=published055();return rows.find(x=>x.id===editorial055.pinnedId)||rows[0]||null};
 const item055 = i => published055().find(x=>x.id===i);
 const esc055 = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const date055 = x => x.status==='preview'?'Тестовый материал':new Date(x.publishedAt).toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Moscow'});
+const date055 = x => x.status==='preview'?'Тестовый материал':x.kind!=='news'?'':new Date(x.publishedAt).toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Moscow'});
 
 const credits065 = x => {const rows=(x.sources||[]).filter(s=>/^https:\/\//.test(s.url||''));return `<p class="muted">${x.sourceType==='original'?'Практический материал редакции ЭКСПОСРЕДЫ. Примеры условные.':'Исторические сведения проверены по источникам; профессиональный разбор — мнение редакции.'}</p>`+(rows.length?`<section class="article-sources065"><h2>${x.sourceType==='original'?'Дополнительные материалы':'Источники'}</h2><ul>${rows.map(s=>`<li><a href="${esc055(s.url)}" target="_blank" rel="noopener noreferrer">${esc055(s.title)}</a></li>`).join('')}</ul></section>`:'');};
 const caption065 = x => x.coverCaption?`<p class="cover-credit065">${esc055(x.coverCaption)}${/^https:\/\//.test(x.coverSource||'')?` <a href="${esc055(x.coverSource)}" target="_blank" rel="noopener noreferrer">Источник фотографии</a>`:''}</p>`:'';

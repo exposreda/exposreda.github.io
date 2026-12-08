@@ -1,5 +1,7 @@
 from pathlib import Path
 import json,re,html
+from datetime import datetime
+from zoneinfo import ZoneInfo
 R=Path(__file__).resolve().parents[1]
 E=lambda x:html.escape(str(x),quote=True)
 s=(R/'assets/editorial055.js').read_text();cfg=json.loads(re.search(r'const editorial055 = (.*);\nconst published055',s,re.S).group(1))
@@ -15,7 +17,10 @@ for x in cfg['publications']:
  page=page.replace('property="og:image:width" content="1200"','property="og:image:width" content="1920"',1).replace('property="og:image:height" content="630"','property="og:image:height" content="1080"',1)
  meta=f'<meta property="og:type" content="article"><meta property="og:title" content="{E(x["title"])}"><meta property="og:description" content="{E(x["summary"])}"><meta property="og:url" content="{url}">'
  page=page.replace('</head>',meta+'</head>',1)
- body=f'<a class="back" href="./">К материалам</a><p class="tag">{E(x["rubric"])}</p><h1>{E(x["title"])}</h1><p class="muted">Редакция ЭКСПОСРЕДЫ · 7 декабря 2026 г.</p><img class="article-cover" width="1920" height="1080" src="{E(x["cover"])}" alt="{E(x["title"])}"><p class="cover-credit065">{E(x["coverCaption"])}'
+ stamp=datetime.fromisoformat(x['publishedAt']).astimezone(ZoneInfo('Europe/Moscow'))
+ months=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря']
+ byline='Редакция ЭКСПОСРЕДЫ'+(f' · {stamp.day} {months[stamp.month-1]} {stamp.year} г.' if x['kind']=='news' else '')
+ body=f'<a class="back" href="./">К материалам</a><p class="tag">{E(x["rubric"])}</p><h1>{E(x["title"])}</h1><p class="muted">{E(byline)}</p><img class="article-cover" width="1920" height="1080" src="{E(x["cover"])}" alt="{E(x["title"])}"><p class="cover-credit065">{E(x["coverCaption"])}'
  if x.get('coverSource'):body+=f' <a href="{E(x["coverSource"])}" target="_blank" rel="noopener noreferrer">Источник фотографии</a>'
  body+='</p><div class="article-body"><p><strong>'+E(x['summary'])+'</strong></p>'
  for h,t in x['body']:body+='<h2>'+E(h)+'</h2>'+''.join('<p>'+E(v)+'</p>' for v in re.split(r'\n\s*\n',t))

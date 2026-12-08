@@ -55,7 +55,6 @@
           for(const id of term.related){const entry=byId.get(id);const link=make('a','',entry.term);link.href='./#'+new URLSearchParams({section:'Пропуск',tool:'dictionary',term:id});link.onclick=event=>{event.preventDefault();go({section:'Пропуск',tool:'dictionary',term:id})};related.append(link)}
           body.append(related);
         }
-        if(term.source){const source=data.sources[term.source];const p=make('p','dictionary-source0682','Подробнее: ');const link=make('a','',source.name);link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';p.append(link);body.append(p)}
         card.append(summary,body);list.append(card);
       }
     }

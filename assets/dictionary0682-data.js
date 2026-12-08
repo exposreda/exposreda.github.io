@@ -1,32 +1,6 @@
-/* Original editorial explanations; examples are illustrative, not event regulations. */
+/* Original editorial definitions. */
 window.ExpoDictionaryData0682 = {
-  "checkedAt": "2026-12-07",
-  "sources": {
-    "jmic": {
-      "name": "JMIC — словарь индустрии встреч",
-      "url": "https://www.themeetingsindustry.org/tools/glossary/"
-    },
-    "fkm": {
-      "name": "FKM — определения выставочных показателей",
-      "url": "https://www.fkm.de/en/objective-exhibition-data/definition-of-exhibition-terms/"
-    },
-    "ges": {
-      "name": "GES — руководство по форматам стенда",
-      "url": "https://insights.ges.com/emea-exhibitor-faq-ges"
-    },
-    "akros": {
-      "name": "AKROS — руководство по типам стендов",
-      "url": "https://akrosmimarlik.com/en/exhibitor-guide/trade-fair-glossary"
-    },
-    "miof": {
-      "name": "MIOF — руководство экспонента 2024 (пример терминологии)",
-      "url": "https://www.optica-expo.ru/optica/content/files/2024/MIOF_manual_September_2024.pdf"
-    },
-    "crm": {
-      "name": "Salesforce — что такое CRM",
-      "url": "https://www.salesforce.com/crm/what-is-crm/"
-    }
-  },
+  "checkedAt": "2026-12-08",
   "terms": [
     {
       "id": "exhibitor",
@@ -41,8 +15,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "organizer",
         "stand"
-      ],
-      "source": "fkm"
+      ]
     },
     {
       "id": "organizer",
@@ -57,8 +30,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "exhibitor",
         "manual"
-      ],
-      "source": "jmic"
+      ]
     },
     {
       "id": "visitor",
@@ -72,8 +44,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "trade-visitor",
         "exhibitor"
-      ],
-      "source": "fkm"
+      ]
     },
     {
       "id": "trade-visitor",
@@ -88,8 +59,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "visitor",
         "b2b"
-      ],
-      "source": "jmic"
+      ]
     },
     {
       "id": "coexhibitor",
@@ -104,8 +74,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "exhibitor",
         "collective"
-      ],
-      "source": "fkm"
+      ]
     },
     {
       "id": "collective",
@@ -120,8 +89,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "coexhibitor",
         "stand"
-      ],
-      "source": "fkm"
+      ]
     },
     {
       "id": "venue",
@@ -136,8 +104,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "pavilion",
         "floorplan"
-      ],
-      "source": "jmic"
+      ]
     },
     {
       "id": "pavilion",
@@ -152,8 +119,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "venue",
         "floorplan"
-      ],
-      "source": null
+      ]
     },
     {
       "id": "stand",
@@ -168,8 +134,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "exhibitor",
         "builder"
-      ],
-      "source": "jmic"
+      ]
     },
     {
       "id": "builder",
@@ -184,8 +149,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "brief",
         "technical-task"
-      ],
-      "source": "jmic"
+      ]
     },
     {
       "id": "shell",
@@ -200,8 +164,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "space-only",
         "specification"
-      ],
-      "source": "ges"
+      ]
     },
     {
       "id": "space-only",
@@ -216,8 +179,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "shell",
         "builder"
-      ],
-      "source": "ges"
+      ]
     },
     {
       "id": "custom",
@@ -232,8 +194,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "brief",
         "builder"
-      ],
-      "source": "ges"
+      ]
     },
     {
       "id": "row",
@@ -247,8 +208,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "corner",
         "island"
-      ],
-      "source": "akros"
+      ]
     },
     {
       "id": "corner",
@@ -262,8 +222,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "row",
         "peninsula"
-      ],
-      "source": "akros"
+      ]
     },
     {
       "id": "peninsula",
@@ -278,8 +237,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "island",
         "corner"
-      ],
-      "source": "akros"
+      ]
     },
     {
       "id": "island",
@@ -294,8 +252,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "peninsula",
         "floorplan"
-      ],
-      "source": "akros"
+      ]
     },
     {
       "id": "fascia",
@@ -310,8 +267,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "shell",
         "stand"
-      ],
-      "source": "miof"
+      ]
     },
     {
       "id": "installation",
@@ -326,8 +282,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "dismantling",
         "manual"
-      ],
-      "source": "miof"
+      ]
     },
     {
       "id": "dismantling",
@@ -342,8 +297,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "installation",
         "manual"
-      ],
-      "source": "miof"
+      ]
     },
     {
       "id": "brief",
@@ -357,8 +311,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "technical-task",
         "budget"
-      ],
-      "source": null
+      ]
     },
     {
       "id": "technical-task",
@@ -373,8 +326,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "brief",
         "specification"
-      ],
-      "source": null
+      ]
     },
     {
       "id": "specification",
@@ -388,8 +340,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "technical-task",
         "budget"
-      ],
-      "source": null
+      ]
     },
     {
       "id": "manual",
@@ -404,8 +355,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "installation",
         "dismantling"
-      ],
-      "source": "miof"
+      ]
     },
     {
       "id": "floorplan",
@@ -420,8 +370,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "stand",
         "pavilion"
-      ],
-      "source": "akros"
+      ]
     },
     {
       "id": "badge",
@@ -436,8 +385,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "registration",
         "visitor"
-      ],
-      "source": "jmic"
+      ]
     },
     {
       "id": "registration",
@@ -452,8 +400,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "badge",
         "visitor"
-      ],
-      "source": "jmic"
+      ]
     },
     {
       "id": "business-program",
@@ -468,8 +415,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "speaker",
         "b2b"
-      ],
-      "source": null
+      ]
     },
     {
       "id": "speaker",
@@ -483,8 +429,7 @@ window.ExpoDictionaryData0682 = {
       ],
       "related": [
         "business-program"
-      ],
-      "source": "jmic"
+      ]
     },
     {
       "id": "b2b",
@@ -499,8 +444,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "trade-visitor",
         "lead"
-      ],
-      "source": null
+      ]
     },
     {
       "id": "lead",
@@ -515,8 +459,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "qualification",
         "crm"
-      ],
-      "source": null
+      ]
     },
     {
       "id": "qualification",
@@ -531,8 +474,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "lead",
         "follow-up"
-      ],
-      "source": null
+      ]
     },
     {
       "id": "crm",
@@ -547,8 +489,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "lead",
         "follow-up"
-      ],
-      "source": "crm"
+      ]
     },
     {
       "id": "follow-up",
@@ -564,8 +505,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "lead",
         "crm"
-      ],
-      "source": null
+      ]
     },
     {
       "id": "kpi",
@@ -580,8 +520,7 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "budget",
         "lead"
-      ],
-      "source": null
+      ]
     },
     {
       "id": "budget",
@@ -596,8 +535,382 @@ window.ExpoDictionaryData0682 = {
       "related": [
         "specification",
         "kpi"
+      ]
+    },
+    {
+      "id": "accreditation",
+      "term": "Аккредитация",
+      "category": "Участие",
+      "definition": "Подтверждение права человека или организации работать на мероприятии в определённой роли.",
+      "example": "Для журналиста и застройщика могут действовать разные процедуры. Уточняйте требования к своей роли у организатора.",
+      "aliases": [
+        "accreditation",
+        "аккредитация застройщика"
       ],
-      "source": null
+      "related": [
+        "registration",
+        "general-builder"
+      ]
+    },
+    {
+      "id": "exhibit",
+      "term": "Экспонат",
+      "category": "Участие",
+      "definition": "Предмет или образец, представленный в экспозиции для показа посетителям.",
+      "example": "На стенде демонстрируют насос в разрезе. Сам насос — экспонат, а компания, которая его показывает, — экспонент.",
+      "aliases": [
+        "exhibit",
+        "образец продукции"
+      ],
+      "related": [
+        "exhibitor",
+        "demo-zone"
+      ]
+    },
+    {
+      "id": "catalog",
+      "term": "Каталог выставки",
+      "category": "Документы",
+      "definition": "Перечень участников и сведений о них, подготовленный для конкретной выставки в печатном или электронном виде.",
+      "example": "Посетитель ищет поставщика по тематике и проверяет номер стенда. Для маршрута лучше сверить актуальную версию каталога.",
+      "aliases": [
+        "exhibition catalogue",
+        "список участников"
+      ],
+      "related": [
+        "floorplan",
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "exhibitor-portal",
+      "term": "Личный кабинет экспонента",
+      "category": "Участие",
+      "definition": "Онлайн-раздел организатора, в котором участник управляет данными и заявками по своей выставке.",
+      "example": "Ответственный сотрудник заполняет профиль компании и проверяет доступные формы заказов. Набор функций зависит от мероприятия.",
+      "aliases": [
+        "exhibitor portal",
+        "ЛК участника",
+        "online manual"
+      ],
+      "related": [
+        "manual",
+        "registration"
+      ]
+    },
+    {
+      "id": "general-builder",
+      "term": "Генеральный застройщик",
+      "category": "Стенд",
+      "definition": "Компания, которой организатор или площадка поручили определённые общие строительные, технические или сервисные работы на мероприятии.",
+      "example": "Подключение к инженерным сетям может оформляться через генерального застройщика. Перечень его полномочий проверяют в документах конкретной выставки.",
+      "aliases": [
+        "general contractor",
+        "гензастройщик"
+      ],
+      "related": [
+        "builder",
+        "power"
+      ]
+    },
+    {
+      "id": "stand-layout",
+      "term": "Планировка стенда",
+      "category": "Документы",
+      "definition": "Схема расположения оборудования, зон общения, входов и проходов внутри стенда.",
+      "example": "На плане проверяют, смогут ли посетители осмотреть образец, не перекрывая доступ к переговорной зоне.",
+      "aliases": [
+        "stand layout",
+        "план стенда",
+        "зонирование"
+      ],
+      "related": [
+        "floorplan",
+        "meeting-zone"
+      ]
+    },
+    {
+      "id": "render",
+      "term": "Визуализация стенда",
+      "category": "Документы",
+      "definition": "Изображение будущего стенда, которое показывает его предполагаемый внешний вид и пространственное решение.",
+      "example": "На визуализации можно обсудить цвета и расположение зон. Комплектацию и технические требования затем сверяют с проектом и спецификацией.",
+      "aliases": [
+        "render",
+        "рендер",
+        "3D-визуализация"
+      ],
+      "related": [
+        "stand-layout",
+        "specification"
+      ]
+    },
+    {
+      "id": "demo-zone",
+      "term": "Демонстрационная зона",
+      "category": "Стенд",
+      "definition": "Часть стенда, предназначенная для показа продукта, процесса или сценария использования.",
+      "example": "Сотрудник показывает работу прибора так, чтобы посетители видели результат и не заходили в рабочую зону оборудования.",
+      "aliases": [
+        "demo area",
+        "демозона"
+      ],
+      "related": [
+        "exhibit",
+        "stand-layout"
+      ]
+    },
+    {
+      "id": "meeting-zone",
+      "term": "Переговорная зона",
+      "category": "Стенд",
+      "definition": "Место на стенде, выделенное для более подробного делового разговора.",
+      "example": "Короткое знакомство проходит у входа, а обсуждение проекта продолжается за столом, где можно открыть документы.",
+      "aliases": [
+        "meeting area",
+        "переговорная"
+      ],
+      "related": [
+        "reception",
+        "stand-layout"
+      ]
+    },
+    {
+      "id": "reception",
+      "term": "Ресепшен стенда",
+      "category": "Стенд",
+      "definition": "Точка встречи и первичной ориентации посетителей на стенде.",
+      "example": "Сотрудник выясняет тему обращения и помогает найти нужного специалиста, не задерживая человека в очереди без объяснения.",
+      "aliases": [
+        "reception",
+        "стойка встречи",
+        "ресепшн"
+      ],
+      "related": [
+        "meeting-zone",
+        "wayfinding"
+      ]
+    },
+    {
+      "id": "wayfinding",
+      "term": "Навигация на стенде",
+      "category": "Стенд",
+      "definition": "Система понятных обозначений, помогающая посетителю найти нужную зону, продукт или сотрудника.",
+      "example": "Короткие подписи «Демонстрация» и «Переговоры» помогают сориентироваться без отдельного объяснения команды.",
+      "aliases": [
+        "wayfinding",
+        "указатели",
+        "навигация"
+      ],
+      "related": [
+        "stand-layout",
+        "demo-zone"
+      ]
+    },
+    {
+      "id": "rigging",
+      "term": "Подвесная конструкция",
+      "category": "Стенд",
+      "definition": "Элемент оформления или оборудования, который закрепляют над экспозицией с использованием согласованных точек подвеса.",
+      "example": "Подвес с названием компании помогает найти стенд. Его установку согласуют и выполняют специалисты по правилам площадки.",
+      "aliases": [
+        "rigging",
+        "подвес",
+        "подвесная ферма"
+      ],
+      "related": [
+        "general-builder",
+        "technical-task"
+      ]
+    },
+    {
+      "id": "power",
+      "term": "Электроподключение стенда",
+      "category": "Стенд",
+      "definition": "Подключение стенда или его оборудования к электроснабжению по согласованным параметрам.",
+      "example": "Команда передаёт перечень оборудования и необходимые характеристики подключения. Заявку и работы согласуют с уполномоченными специалистами.",
+      "aliases": [
+        "power connection",
+        "электричество",
+        "электропитание"
+      ],
+      "related": [
+        "general-builder",
+        "specification"
+      ]
+    },
+    {
+      "id": "handling",
+      "term": "Погрузочно-разгрузочные работы",
+      "category": "Стенд",
+      "definition": "Работы по перемещению груза при его погрузке, разгрузке и доставке к месту размещения.",
+      "example": "Для тяжёлого экспоната заранее уточняют порядок заказа техники, время подачи и маршрут до стенда.",
+      "aliases": [
+        "ПРР",
+        "handling",
+        "разгрузка"
+      ],
+      "related": [
+        "exhibit",
+        "installation"
+      ]
+    },
+    {
+      "id": "reusable",
+      "term": "Многоразовый стенд",
+      "category": "Стенд",
+      "definition": "Стенд или набор его элементов, рассчитанный на использование в нескольких выставочных проектах.",
+      "example": "Компания сохраняет пригодные модули и графику, а перед следующим монтажом проверяет их состояние и соответствие новой площадке.",
+      "aliases": [
+        "reusable stand",
+        "повторное использование",
+        "многоразовая застройка"
+      ],
+      "related": [
+        "builder",
+        "dismantling"
+      ]
+    },
+    {
+      "id": "media-kit",
+      "term": "Медиакит",
+      "category": "Документы",
+      "definition": "Краткий набор сведений о медиа или проекте, его аудитории, форматах и возможностях сотрудничества.",
+      "example": "При обсуждении информационного партнёрства организатор знакомится с описанием площадки и условиями предлагаемых форматов.",
+      "aliases": [
+        "media kit",
+        "медиа-кит"
+      ],
+      "related": [
+        "audience",
+        "press-release"
+      ]
+    },
+    {
+      "id": "press-release",
+      "term": "Пресс-релиз",
+      "category": "Документы",
+      "definition": "Информационный текст о событии или изменении, подготовленный для редакций и других получателей новостей.",
+      "example": "В сообщении о выставке выделяют проверенные даты, место, содержание события и контакт для уточнений.",
+      "aliases": [
+        "press release",
+        "прессрелиз"
+      ],
+      "related": [
+        "media-kit",
+        "catalog"
+      ]
+    },
+    {
+      "id": "brandbook",
+      "term": "Брендбук",
+      "category": "Документы",
+      "definition": "Документ с принципами бренда и правилами его визуального и текстового представления.",
+      "example": "Застройщик получает правила использования логотипа и цветов, чтобы оформление стенда соответствовало бренду компании.",
+      "aliases": [
+        "brand book",
+        "brandbook",
+        "гайдлайн"
+      ],
+      "related": [
+        "brief",
+        "render"
+      ]
+    },
+    {
+      "id": "audience",
+      "term": "Целевая аудитория",
+      "category": "Маркетинг",
+      "definition": "Группа людей или организаций, для которых компания готовит предложение и коммуникацию.",
+      "example": "Для стенда выделяют посетителей с разными рабочими задачами: подбор решения, техническая проверка или закупка.",
+      "aliases": [
+        "target audience",
+        "ЦА"
+      ],
+      "related": [
+        "value-proposition",
+        "trade-visitor"
+      ]
+    },
+    {
+      "id": "value-proposition",
+      "term": "Ценностное предложение",
+      "category": "Маркетинг",
+      "definition": "Понятное объяснение того, какую задачу клиента решает предложение и почему оно может быть ему полезно.",
+      "example": "Вместо общего лозунга сотрудник объясняет, для какого процесса подходит устройство и какой результат можно проверить.",
+      "aliases": [
+        "value proposition",
+        "предложение ценности"
+      ],
+      "related": [
+        "audience",
+        "demo-zone"
+      ]
+    },
+    {
+      "id": "lead-capture",
+      "term": "Сбор контактов",
+      "category": "Маркетинг",
+      "definition": "Фиксация данных и контекста общения для согласованного продолжения делового разговора.",
+      "example": "После демонстрации сотрудник сохраняет рабочий контакт, задачу посетителя и обещанный следующий шаг. Сканирование бейджа само по себе не подтверждает интерес.",
+      "aliases": [
+        "lead capture",
+        "сканирование контактов",
+        "лидсканер"
+      ],
+      "related": [
+        "badge",
+        "lead",
+        "meeting-card"
+      ]
+    },
+    {
+      "id": "meeting-card",
+      "term": "Карточка встречи",
+      "category": "Маркетинг",
+      "definition": "Структурированная запись о разговоре: задача, важные условия, договорённости и дальнейшие действия.",
+      "example": "Коллега открывает карточку и понимает, какие параметры нужно уточнить перед подготовкой предложения.",
+      "aliases": [
+        "meeting notes",
+        "карточка контакта",
+        "заметка переговоров"
+      ],
+      "related": [
+        "lead-capture",
+        "crm",
+        "follow-up"
+      ]
+    },
+    {
+      "id": "conversion",
+      "term": "Конверсия",
+      "category": "Маркетинг",
+      "definition": "Доля выбранной группы, которая совершила заранее определённое действие за указанный период.",
+      "example": "Если из 20 согласованных встреч состоялись 15, доля состоявшихся встреч равна 75%. В отчёте нужно назвать и исходную группу, и действие; такой показатель не равен доле продаж.",
+      "aliases": [
+        "conversion rate",
+        "коэффициент конверсии"
+      ],
+      "related": [
+        "kpi",
+        "sales-funnel"
+      ]
+    },
+    {
+      "id": "sales-funnel",
+      "term": "Воронка продаж",
+      "category": "Маркетинг",
+      "definition": "Последовательность согласованных этапов, через которые команда ведёт потенциальную сделку.",
+      "example": "После выставки запрос может пройти уточнение задачи, техническое обсуждение и согласование предложения. Сам факт попадания в воронку не означает продажу.",
+      "aliases": [
+        "sales funnel",
+        "воронка"
+      ],
+      "related": [
+        "qualification",
+        "crm",
+        "conversion"
+      ]
     }
   ]
 };
