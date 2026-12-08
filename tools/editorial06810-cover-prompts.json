@@ -1,0 +1,30 @@
+[
+  {
+    "id": 30,
+    "prompt": "Use case: ads-marketing. Asset type: Russian editorial website article cover for ЭКСПОСРЕДА. Create landscape 16:9, intended 1920x1080. Reference image is ONLY a brand/style reference; do not copy old headline or subject. Keep brand palette selective blue #1455ed, navy, white, small cyan accents. Elegant overhead objects on the right, clean white text field on left with a broad cobalt vertical tab; minimal cyan accents. Scene: A professional flat-lay editorial still life: opened unbranded exhibition catalogue with abstract short rows, two blank company cards, a simple exhibition floor plan, blue pen, tablet showing abstract appointment blocks. No readable invented company names. Bright white and cool pale gray with cobalt tabs. Different from the reference booth. Exact readable text: brand \"ЭКСПОСРЕДА\", brand tagline \"Выставки. Люди. Идеи. Опыт.\", rubric \"ВЫСТАВКИ\", primary headline \"Каталог участников\", smaller subtitle \"От списка к плану встреч\". Clear professionally typeset Cyrillic, generous margins. This is a polished editorial illustration, not a photograph of a real named event or company. No dates, no statistics, no external company logos, no mascot, no square composition, no small paragraphs, no additional text. Brand is bold black/navy or white first part with cobalt \"СРЕДА\".",
+    "mode": "built-in image_gen",
+    "reference": "assets/editorial0689/28.webp",
+    "output": "assets/editorial06810/30.webp"
+  },
+  {
+    "id": 31,
+    "prompt": "Use case: ads-marketing. Asset type: Russian editorial website article cover for ЭКСПОСРЕДА. Create landscape 16:9, intended 1920x1080. Reference image is ONLY a brand/style reference; do not copy old headline or subject. Keep brand palette selective blue #1455ed, navy, white, small cyan accents. Dark navy left text panel and realistic editorial people scene on right; cobalt subtitle ribbon, no duplicate person limbs. Scene: Editorial scene of two adult exhibition staff members handing a clipboard and exchanging a brief update beside a blue-white booth, a third colleague serving a visitor in soft background; natural business casual, diverse faces, no real person likeness. A neat tablet and small product sample on counter. Warm daylight, navy background accents. Exact readable text: brand \"ЭКСПОСРЕДА\", brand tagline \"Выставки. Люди. Идеи. Опыт.\", rubric \"ЛЮДИ EXPO\", primary headline \"Передача смены\", smaller subtitle \"Договорённости остаются с командой\". Clear professionally typeset Cyrillic, generous margins. This is a polished editorial illustration, not a photograph of a real named event or company. No dates, no statistics, no external company logos, no mascot, no square composition, no small paragraphs, no additional text. Brand is bold black/navy or white first part with cobalt \"СРЕДА\".",
+    "mode": "built-in image_gen",
+    "reference": "assets/editorial0689/28.webp",
+    "output": "assets/editorial06810/31.webp"
+  },
+  {
+    "id": 32,
+    "prompt": "Use case: ads-marketing. Asset type: Russian editorial website article cover for ЭКСПОСРЕДА. Create landscape 16:9, intended 1920x1080. Reference image is ONLY a brand/style reference; do not copy old headline or subject. Keep brand palette selective blue #1455ed, navy, white, small cyan accents. Very light white/pale gray setting with cyan shadow accents; large navy headline upper-left, sculptural product scene right and lower-right, a different composition from prior reference. Scene: Stylized architectural/product editorial illustration of a machined metal component and material cross-section on a clean white pedestal, one small angled blank information placard beside it, subtle spotlight, modern blue trade show booth in background. Placard uses abstract lines only, no tiny fake text, no charts or technical dimensions. Exact readable text: brand \"ЭКСПОСРЕДА\", brand tagline \"Выставки. Люди. Идеи. Опыт.\", rubric \"БЮРО ИДЕЙ\", primary headline \"Экспонат без загадок\", smaller subtitle \"Пояснение, которое помогает понять продукт\". Clear professionally typeset Cyrillic, generous margins. This is a polished editorial illustration, not a photograph of a real named event or company. No dates, no statistics, no external company logos, no mascot, no square composition, no small paragraphs, no additional text. Brand is bold black/navy or white first part with cobalt \"СРЕДА\".",
+    "mode": "built-in image_gen",
+    "reference": "assets/editorial0689/28.webp",
+    "output": "assets/editorial06810/32.webp"
+  },
+  {
+    "id": 33,
+    "prompt": "Use case: ads-marketing. Asset type: Russian editorial website article cover for ЭКСПОСРЕДА. Create landscape 16:9, intended 1920x1080. Reference image is ONLY a brand/style reference; do not copy old headline or subject. Keep brand palette selective blue #1455ed, navy, white, small cyan accents. Balanced navy/cobalt editorial illustration with bright white headline field on left, neat transport scene on right, restrained cyan accents and clear visual hierarchy. Scene: Orderly trade fair booth after closure, closed reusable navy transport cases, a labeled-by-color inventory clipboard with abstract blank rows, foam-protected product sample being packed by an adult worker in appropriate ordinary workwear, hand truck, packed materials; booth still structurally intact, no demolition action, no exposed wiring, no unsafe work. Exact readable text: brand \"ЭКСПОСРЕДА\", brand tagline \"Выставки. Люди. Идеи. Опыт.\", rubric \"ИДЕИ И ОПЫТ\", primary headline \"Готовимся к демонтажу\", smaller subtitle \"Упаковка, учёт, передача\". Clear professionally typeset Cyrillic, generous margins. This is a polished editorial illustration, not a photograph of a real named event or company. No dates, no statistics, no external company logos, no mascot, no square composition, no small paragraphs, no additional text. Brand is bold black/navy or white first part with cobalt \"СРЕДА\".",
+    "mode": "built-in image_gen",
+    "reference": "assets/editorial0689/28.webp",
+    "output": "assets/editorial06810/33.webp"
+  }
+]
