@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T125613Z
+SEQUENCE:0
+UID:agrorus-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:АГРОРУСЬ 2027
+LOCATION:Санкт-Петербург\, Петербургское шос
+ се\, 64/1\, лит. А
+DESCRIPTION:Международная агропромышленная в
+ ыставка. 8–10 сентября в КВЦ «Экспофорум»
+ \, Санкт-Петербург.
+URL:https://exposreda.ru/exhibitions/agrorus-2027/
+END:VEVENT
+END:VCALENDAR

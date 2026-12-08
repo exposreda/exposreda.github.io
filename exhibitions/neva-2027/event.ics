@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTAMP:20261208T125613Z
+SEQUENCE:0
+UID:neva-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:НЕВА 2027
+LOCATION:Санкт-Петербург\, Петербургское шос
+ се\, 64/1\, лит. А
+DESCRIPTION:Международная выставка и конферен
+ ция по гражданскому судостроению\, судох
+ одству\, портам\, освоению океана и шельф
+ а. 21–24 сентября в «Экспофоруме».
+URL:https://exposreda.ru/exhibitions/neva-2027/
+END:VEVENT
+END:VCALENDAR
