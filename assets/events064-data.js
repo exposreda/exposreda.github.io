@@ -3437,7 +3437,7 @@ window.Expo064 = {
       "timezone": "America/Los_Angeles",
       "address": "Лас-Вегас, США",
       "venueUrl": "https://www.ces.tech/",
-      "cover": "assets/events/ces-2027.svg",
+      "cover": "assets/events/ces-2027.png",
       "poster": "",
       "ics": "exhibitions/ces-2027/event.ics",
       "sources": [
