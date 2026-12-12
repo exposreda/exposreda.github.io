@@ -3465,6 +3465,57 @@ window.Expo064 = {
       "organizerSearch": "Consumer Technology Association (CTA)",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ.",
       "closingTime": ""
+    },
+    {
+      "id": "miami-boat-show-2027",
+      "title": "Miami International Boat Show 2027",
+      "start": "2027-02-10",
+      "end": "2027-02-14",
+      "country": "США",
+      "city": "Майами-Бич",
+      "venue": "Miami Beach Convention Center и другие площадки",
+      "topic": "Яхты и морские технологии",
+      "url": "https://www.miamiboatshow.com/",
+      "desc": "Международная выставка яхт, катеров и морского оборудования в Майами и Майами-Бич.",
+      "venueId": "miami-convention",
+      "organizerIds": [
+        "informa-markets"
+      ],
+      "timezone": "America/New_York",
+      "address": "1901 Convention Center Drive, Miami Beach, USA",
+      "venueUrl": "https://www.miamiboatshow.com/",
+      "cover": "assets/events/miami-boat-show-2027.png",
+      "poster": "",
+      "ics": "exhibitions/miami-boat-show-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.miamiboatshow.com/"
+        },
+        {
+          "name": "Программа и площадки",
+          "url": "https://www.miamiboatshow.com/attend/show-overview/"
+        }
+      ],
+      "checkedAt": "2026-12-12",
+      "summary": "Международная выставка яхт, катеров и морского оборудования в Майами и Майами-Бич.",
+      "description": [
+        "Международная выставка яхт, катеров и морского оборудования в Майами и Майами-Бич.",
+        "Экспозиция проходит на четырёх площадках, включая выставочный центр и марины."
+      ],
+      "themes": [],
+      "audience": "",
+      "focus": "",
+      "registration": "https://www.miamiboatshow.com/",
+      "registrationNote": "Условия участия уточняйте у организатора.",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "miami-boat-show",
+      "organizerSearch": "Informa Markets",
+      "coverCaption": "Иллюстрация создана с помощью ИИ, не фотография мероприятия.",
+      "closingTime": ""
     }
   ],
   "organizers": [
@@ -3771,6 +3822,16 @@ window.Expo064 = {
       "description": "Организатор Canada Gateway Expo 2027.",
       "sources": [
         "https://canadagatewayexpo.ca/"
+      ],
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "informa-markets",
+      "name": "Informa Markets",
+      "website": "https://www.informamarkets.com/",
+      "description": "Международный оператор выставок.",
+      "sources": [
+        "https://www.miamiboatshow.com/"
       ],
       "checkedAt": "2026-12-12"
     }
