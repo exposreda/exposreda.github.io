@@ -434,3 +434,21 @@
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
 })();
+
+
+/* Exhibition series: previous editions, without duplicate current event. */
+(() => {
+ const app=window.Expo064,id=document.body.dataset.eventId;
+ const current=app?.events?.find(e=>e.id===id),anchor=document.querySelector('#related-section064');
+ if(!current?.seriesId||!anchor||document.querySelector('.expo-series-history'))return;
+ const editions=app.events.filter(e=>e.id!==id&&e.seriesId===current.seriesId&&e.end<current.start).sort((a,b)=>b.start.localeCompare(a.start));
+ if(!editions.length)return;
+ const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
+ const root=el('section');root.className='event-section064 expo-series-history';
+ root.append(el('h2','Предыдущие выставки'));
+ const base=new URL('./',document.baseURI);
+ function entry(e){const row=el('p'),a=el('a',e.title);a.href=new URL('exhibitions/'+encodeURIComponent(e.id)+'/',base).href;row.append(a,el('span',' · '+app.dateRange(e.start,e.end)+' · '+e.city));return row;}
+ editions.slice(0,3).forEach(e=>root.append(entry(e)));
+ if(editions.length>3){const more=el('details');more.append(el('summary','Все предыдущие выставки'));editions.slice(3).forEach(e=>more.append(entry(e)));root.append(more);}
+ anchor.before(root);
+})();
