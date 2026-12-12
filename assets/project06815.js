@@ -168,3 +168,30 @@
  const old=showArticle;showArticle=function(...args){const result=old.apply(this,args);controls();return result;};
  if(typeof currentArticle!=='undefined'&&currentArticle!==null)controls();
 })();
+
+
+/* Recently viewed exhibitions, local device only. */
+(() => {
+ const app=window.Expo064;if(!app||!Array.isArray(app.events))return;
+ const key='expoRecentEvents1',base=new URL('./',document.baseURI);
+ function read(){try{const a=JSON.parse(localStorage.getItem(key)||'[]');return Array.isArray(a)?a.filter(x=>typeof x==='string'):[];}catch(e){return [];}}
+ function write(a){try{localStorage.setItem(key,JSON.stringify(a));}catch(e){}}
+ const id=document.body.dataset.eventId;
+ if(id&&app.events.some(e=>e.id===id))write([id,...read().filter(x=>x!==id)].slice(0,10));
+ function display(){
+  document.querySelectorAll('.expo-recent-events').forEach(n=>n.remove());
+  const rows=read().filter(x=>x!==id).map(x=>app.events.find(e=>e.id===x)).filter(Boolean).slice(0,5);
+  if(!rows.length)return;
+  const host=id?document.querySelector('main'):document.getElementById('cards');
+  if(!host||(!id&&(typeof cat==='undefined'||cat!=='Афиша')))return;
+  const section=document.createElement('section');section.className='expo-recent-events';section.style.cssText='grid-column:1/-1;margin:20px 0;padding:16px;border:1px solid currentColor;border-radius:12px';
+  const h=document.createElement('h2');h.textContent='Недавно просмотренные выставки';section.append(h);
+  const ul=document.createElement('ul');
+  for(const e of rows){const li=document.createElement('li'),a=document.createElement('a');a.href=new URL('exhibitions/'+e.id+'/',base).href;a.textContent=e.title;li.style.margin='8px 0';li.append(a);ul.append(li);}
+  section.append(ul);
+  const clear=document.createElement('button');clear.type='button';clear.textContent='Очистить историю';clear.addEventListener('click',()=>{write([]);section.remove();});section.append(clear);
+  if(id)host.append(section);else host.prepend(section);
+ }
+ if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);display();return result;};}
+ display();
+})();
