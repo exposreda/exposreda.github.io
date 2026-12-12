@@ -139,16 +139,16 @@
   const headings=[...body.querySelectorAll('h2,h3')].filter(h=>h.textContent.trim());
   if(headings.length<4||body.textContent.trim().split(/\s+/).length<350)return;
   const nav=document.createElement('nav');nav.className='expo-toc';nav.setAttribute('aria-label','Оглавление статьи');
-  nav.style.cssText='margin:20px 0;padding:16px;border:1px solid currentColor;border-radius:12px;overflow-wrap:anywhere';
-  const details=document.createElement('details');details.open=true;
+  nav.style.cssText='display:block;width:100%;max-width:none;box-sizing:border-box;margin:16px 0;padding:14px;border:1px solid rgba(128,128,128,.3);border-radius:12px;overflow-wrap:anywhere';
+  const details=document.createElement('details');details.open=false;details.style.cssText='display:block;width:100%;max-width:none';
   const summary=document.createElement('summary');summary.textContent='Содержание статьи';summary.style.cursor='pointer';details.append(summary);
-  const list=document.createElement('ol');
+  const list=document.createElement('ol');list.style.cssText='display:block;width:100%;max-width:none;box-sizing:border-box;padding-inline-start:24px;margin:12px 0 0';
   headings.forEach((h,i)=>{
    const li=document.createElement('li'),a=document.createElement('a');
    if(!h.id)h.id='expo-heading-'+currentArticle+'-'+i;
    a.href='#'+encodeURIComponent(h.id);a.textContent=h.textContent.trim();
-   a.style.cssText='color:inherit;text-decoration:underline';
-   li.style.margin='8px 0';if(h.tagName==='H3')li.style.marginInlineStart='16px';
+   a.style.cssText='display:block;width:100%;max-width:none;color:inherit;text-decoration:none;line-height:1.45;font-size:inherit';
+   li.style.cssText='display:list-item;width:auto;max-width:none;margin:8px 0;padding:0';if(h.tagName==='H3')li.style.marginInlineStart='16px';
    a.addEventListener('click',e=>{e.preventDefault();h.setAttribute('tabindex','-1');h.style.scrollMarginTop='100px';h.focus({preventScroll:true});h.scrollIntoView({block:'start'});});
    li.append(a);list.append(li);
   });details.append(list);nav.append(details);body.before(nav);
@@ -165,16 +165,16 @@
  function controls(){
   const article=document.getElementById('article'),body=article?.querySelector('.article-body');
   if(!body)return;
-  article.querySelectorAll('.expo-font-controls').forEach(n=>n.remove());
+  article.querySelectorAll('.expo-font-controls,.reading-tools').forEach(n=>n.remove());article.classList.remove('large-reading');
   let level=0;try{level=Number(localStorage.getItem(key))||0;}catch(e){}
   if(![-1,0,1,2].includes(level))level=0;
   const base=[...body.querySelectorAll('p,li,h2,h3,blockquote')].map(n=>({n,size:parseFloat(getComputedStyle(n).fontSize),original:n.style.fontSize}));
-  const row=document.createElement('div');row.className='expo-font-controls';row.setAttribute('role','group');row.setAttribute('aria-label','Размер текста статьи');row.style.cssText='display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0';
-  const label=document.createElement('span');label.textContent='Размер текста';row.append(label);
-  const buttons=[];
-  function apply(){for(const {n,size,original} of base)n.style.fontSize=level===0?original:(size*[0.9,1,1.15,1.3][level+1])+'px';for(const [b,v] of buttons)b.setAttribute('aria-pressed',String(level===v));try{localStorage.setItem(key,String(level));}catch(e){}}
-  for(const [v,t,desc] of [[-1,'А−','Меньше'],[0,'А','Обычный'],[1,'А+','Крупнее'],[2,'А++','Очень крупный']]){const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-label',desc);b.style.cssText='min-height:44px;min-width:44px';b.addEventListener('click',()=>{level=v;apply();});buttons.push([b,v]);row.append(b);}
-  const style=document.createElement('style');style.textContent='.expo-font-controls button[aria-pressed="true"]{outline:2px solid currentColor;outline-offset:-3px;font-weight:700}';row.append(style);
+  const row=document.createElement('label');row.className='expo-font-controls';row.style.cssText='display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:12px 0;padding:10px 12px;border:1px solid rgba(128,128,128,.25);border-radius:12px;box-sizing:border-box';
+  const label=document.createElement('span');label.textContent='Размер текста';label.style.fontSize='14px';row.append(label);
+  const select=document.createElement('select');select.setAttribute('aria-label','Размер текста статьи');select.style.cssText='width:auto;max-width:100%;min-height:44px;padding:8px 12px;border:1px solid rgba(128,128,128,.3);border-radius:9px;background:transparent;color:inherit;font-size:16px';
+  for(const [v,t] of [[-1,'Мелкий'],[0,'Обычный'],[1,'Крупный'],[2,'Очень крупный']]){const o=document.createElement('option');o.value=String(v);o.textContent=t;select.append(o);}select.value=String(level);row.append(select);
+  function apply(){for(const {n,size,original} of base)n.style.fontSize=level===0?original:(size*[0.9,1,1.15,1.3][level+1])+'px';try{localStorage.setItem(key,String(level));}catch(e){}}
+  select.onchange=()=>{level=Number(select.value);apply();};
   const toc=article.querySelector('.expo-toc');(toc||body).before(row);apply();
  }
  const old=showArticle;showArticle=function(...args){const result=old.apply(this,args);controls();return result;};
