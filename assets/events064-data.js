@@ -3380,15 +3380,15 @@ window.Expo064 = {
       "venue": "Ontario Investment and Trade Centre",
       "topic": "Торговля и инвестиции",
       "url": "https://canadagatewayexpo.ca/",
-      "desc": "Международное мероприятие, посвящённое торговле и инвестициям.",
+      "desc": "Международная деловая конференция о выходе на канадский рынок, инвестициях и поиске зарубежных партнёров.",
       "venueId": "ontario-investment-trade-centre",
       "organizerIds": [
         "world-trade-developers"
       ],
       "timezone": "America/Toronto",
-      "address": "Торонто, Канада",
+      "address": "250 Yonge Street, 35-й этаж, Торонто, Канада",
       "venueUrl": "https://canadagatewayexpo.ca/",
-      "cover": "assets/events/canada-gateway-expo-2027.png",
+      "cover": "assets/events/canada-gateway-expo-2027.png?v=20261212",
       "poster": "",
       "ics": "exhibitions/canada-gateway-expo-2027/event.ics",
       "sources": [
@@ -3398,16 +3398,14 @@ window.Expo064 = {
         }
       ],
       "checkedAt": "2026-12-12",
-      "summary": "Международное мероприятие, посвящённое торговле и инвестициям.",
-      "description": [
-        "Международное мероприятие, посвящённое торговле и инвестициям."
-      ],
+      "summary": "Международная деловая конференция о выходе на канадский рынок, инвестициях и поиске зарубежных партнёров.",
+      "description": ["Международная деловая конференция о выходе на канадский рынок, инвестициях и поиске зарубежных партнёров.", "Программа включает дискуссии о международной торговле, презентации делегаций и B2B-встречи."],
       "themes": [],
       "audience": "",
       "focus": "",
       "registration": "https://canadagatewayexpo.ca/",
       "registrationNote": "Условия участия уточняйте у организатора.",
-      "hours": [],
+      "hours": ["09:00–17:00"] ,
       "age": "",
       "override": null,
       "materials": [],
