@@ -176,7 +176,6 @@
       country: '', city: '', topic: '', venue: '', organizer: '', rec: '', admission: '',
       month: app.dateInZone('Europe/Moscow').slice(0, 7), day: '', period: state.archive === '1' ? 'all' : ''
     }, personal));
-    tools.append(reset);
     root.append(tools);
 
     const periods = element('div', '', 'quick-period');
@@ -201,6 +200,23 @@
       month: today.slice(0, 7), day: '', period: ''
     }, personal));
     if (state.archive !== '1') periods.append(currentDate);
+    periods.append(reset);
+    if(state.archive !== '1'){
+      tools.classList.add('expo-aligned-filters');
+      periods.classList.add('expo-aligned-periods');
+      if(!document.getElementById('expo-calendar-alignment')){
+        const style=element('style');style.id='expo-calendar-alignment';
+        style.textContent=`
+        .calendar-tools.expo-aligned-filters,.quick-period.expo-aligned-periods{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px!important;width:100%;max-width:none;box-sizing:border-box;padding:0!important;margin:12px 0!important;align-items:end}
+        .expo-aligned-filters>label,.expo-aligned-periods>button{width:100%!important;min-width:0!important;max-width:none!important;box-sizing:border-box;margin:0!important}
+        .expo-aligned-filters>label>select{width:100%!important;min-width:0!important;box-sizing:border-box;height:44px}
+        .expo-aligned-filters>.rec-filter064{min-height:44px;align-self:end}
+        .expo-aligned-periods>button{min-height:44px;height:100%;white-space:normal;line-height:1.2;padding:8px 4px!important}
+        @media(max-width:1050px){.calendar-tools.expo-aligned-filters,.quick-period.expo-aligned-periods{grid-template-columns:repeat(4,minmax(0,1fr))}}
+        @media(max-width:600px){.calendar-tools.expo-aligned-filters,.quick-period.expo-aligned-periods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+        `;document.head.append(style);
+      }
+    }
     root.append(periods);
 
     const [year, month] = state.month.split('-').map(Number);
