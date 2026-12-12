@@ -296,25 +296,25 @@
  function mount(){
   document.querySelectorAll('.expo-compare').forEach(n=>n.remove());
   const id=document.body.dataset.eventId;
-  const host=id?(document.querySelector('.expo-passport')||document.querySelector('.event-cover064')):document.querySelector('.calendar064');
+  const host=id?document.querySelector('main'):((typeof cat!=='undefined'&&cat==='Афиша')?document.querySelector('#feed'):null);
   if(!host)return;
-  const section=el('section');section.className='expo-compare';section.style.cssText='margin:16px 0;padding:12px;border:1px solid currentColor;border-radius:12px';
-  section.append(el('h2','Сравнение выставок'));
+  const section=el('section');section.className='expo-compare';section.style.cssText='margin:20px 0;padding:16px;border:1px solid rgba(20,100,237,.3);border-radius:14px;text-align:left;min-width:0;box-sizing:border-box';
+  const heading=el('h2','Сравнение выставок');heading.style.cssText='margin:0 0 8px;font-size:1.25em';section.append(heading,el('p','Сопоставьте до трёх мероприятий по датам, площадке, тематике и условиям посещения.'));
   const select=el('select');select.setAttribute('aria-label','Выставка для сравнения');const placeholder=el('option','Выберите выставку');placeholder.value='';select.append(placeholder);
   for(const e of app.events.filter(e=>!ids.includes(e.id))){const o=el('option',e.title);o.value=e.id;select.append(o);}
   const add=el('button','Добавить');add.type='button';add.disabled=ids.length>=3;add.onclick=()=>{if(select.value&&ids.length<3){ids.push(select.value);persist();mount();}};
   if(id&&!ids.includes(id))select.value=id;
-  section.append(select,add);
-  const rows=ids.map(id=>app.events.find(e=>e.id===id)).filter(Boolean);
-  if(rows.length){const scroll=el('div');scroll.style.overflowX='auto';const table=el('table');table.style.cssText='border-collapse:collapse;width:100%;min-width:280px';
-   function row(label,values,header=false){const tr=el('tr');const th=el('th',label);th.scope='row';tr.append(th);values.forEach(v=>{const td=el(header?'th':'td');if(header)td.scope='col';if(typeof v==='string')td.textContent=v||'Нет данных';else td.append(v);td.style.cssText='padding:8px;border-bottom:1px solid currentColor;vertical-align:top;min-width:110px';tr.append(td);});table.append(tr);}
+  const controls=el('div');controls.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin:12px 0';select.style.cssText='flex:1 1 200px;min-width:0;max-width:100%;padding:10px';add.style.cssText='background:#1464ed;color:white;border:0;border-radius:8px;padding:10px 16px;min-height:44px';controls.append(select,add);section.append(controls);
+  const count=el('p','Выбрано '+ids.length+' из 3');count.className='muted';section.append(count);const rows=ids.map(id=>app.events.find(e=>e.id===id)).filter(Boolean);
+  if(rows.length){const scroll=el('div');scroll.style.cssText='overflow-x:auto;border:1px solid rgba(20,100,237,.2);border-radius:10px';scroll.tabIndex=0;scroll.setAttribute('aria-label','Таблица сравнения выставок');const table=el('table');table.style.cssText='border-collapse:collapse;width:100%;min-width:280px';
+   function row(label,values,header=false){const tr=el('tr');const th=el('th',label);th.scope='row';th.style.cssText='text-align:left;padding:10px;vertical-align:top;background:rgba(20,100,237,.07);min-width:95px;border-bottom:1px solid rgba(128,128,128,.2)';tr.append(th);values.forEach(v=>{const td=el(header?'th':'td');if(header)td.scope='col';if(typeof v==='string')td.textContent=v||'Нет данных';else td.append(v);td.style.cssText='padding:12px;border-bottom:1px solid rgba(128,128,128,.2);vertical-align:top;min-width:150px;overflow-wrap:anywhere;'+(header?'background:rgba(20,100,237,.09);text-align:left':'text-align:left');tr.append(td);});table.append(tr);}
    row('Выставка',rows.map(e=>{const a=el('a',e.title);a.href=new URL('exhibitions/'+e.id+'/',base).href;return a;}),true);
-   for(const [label,get] of [['Даты',e=>app.dateRange(e.start,e.end)],['Страна',e=>e.country],['Город',e=>e.city],['Площадка',e=>e.venue],['Тематика',e=>e.topic],['Аудитория',e=>e.audience],['Проверено',e=>e.checkedAt]])row(label,rows.map(get));
+   for(const [label,get] of [['Даты',e=>app.dateRange(e.start,e.end)],['Страна',e=>e.country],['Город',e=>e.city],['Площадка',e=>e.venue],['Тематика',e=>e.topic],['Организатор',e=>e.organizerSearch||''],['Аудитория',e=>e.audience],['Вход',e=>e.visitorAdmission?.source?e.visitorAdmission.text:''],['Проверено',e=>e.checkedAt]])row(label,rows.map(get));
    row('Управление',rows.map(e=>{const b=el('button','Убрать');b.type='button';b.setAttribute('aria-label','Убрать '+e.title);b.onclick=()=>{ids=ids.filter(x=>x!==e.id);persist();mount();};return b;}));scroll.append(table);section.append(scroll);
    const clear=el('button','Очистить сравнение');clear.type='button';clear.onclick=()=>{ids=[];persist();mount();};section.append(clear);
   }
   section.append(el('p','До трёх выставок. Выбор сохраняется на этом устройстве.'));
-  if(id)host.after(section);else host.prepend(section);
+  const tip=host.querySelector('.expik06815');if(tip)tip.after(section);else host.append(section);
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}
  mount();
