@@ -78,7 +78,16 @@
     const params = new URLSearchParams(location.hash.slice(1));
     const stateKey = personal ? 'personal' : 'public';
     const hasExplicitState = ['country', 'city', 'topic', 'venue', 'organizer', 'rec', 'month', 'day', 'period', 'archive'].some(key => params.has(key));
+    // Persist only stable facets, not expired calendar dates.
+    const memoryKey = 'expoCalendarFacets1:' + stateKey;
+    const facetKeys = ['country','city','topic','venue','organizer','rec'];
     app.calendarMemory ||= {};
+    if (!hasExplicitState && !app.calendarMemory[stateKey]) {
+      try {
+        const stored = JSON.parse(localStorage.getItem(memoryKey) || '{}');
+        for (const key of facetKeys) if (typeof stored?.[key] === 'string') state[key] = stored[key];
+      } catch (error) {}
+    }
     if (!hasExplicitState && app.calendarMemory[stateKey]) {
       state = { ...app.calendarMemory[stateKey] };
       const restored = { section: personal ? 'Сохранённое' : 'Афиша' };
@@ -90,6 +99,9 @@
     else if (personal && !['period', 'month', 'day'].some(key => params.has(key))) state.period = 'all';
     if (personal) state.archive = '';
     app.calendarMemory[stateKey] = { ...state };
+    try {
+      localStorage.setItem(memoryKey, JSON.stringify(Object.fromEntries(facetKeys.map(key => [key, state[key] || '']))));
+    } catch (error) {}
     const ids = app.savedEvents();
     // The existing application keeps favorite state in memory as well.
     eventSaved = ids;
