@@ -390,25 +390,28 @@
 })();
 
 
-/* EXPO knowledge library using existing editorial publications. */
+/* EXPO knowledge library: curated topics and searchable editorial cards. */
 (() => {
- const groups=[['Подготовка к выставке',[12,17,26,27,29,30,35,47]],['Работа на стенде',[8,10,11,13,20,28,31,32,36,37,45,49,50]],['Аналитика и эффективность',[9,15,18,19,21,22,43,46,48,51]],['Архитектура и история',[14,23,24,25,38,40,41,42,44,52,53,54,55]]];
+ const groups=[['Подготовка к выставке','calendar',[11,12,17,26,27,29,30,33,35,39,45,47]],['Работа на стенде','stand',[8,10,13,20,28,31,32,36,37,49,50]],['Переговоры и итоги','chart',[7,9,15,18,19,21,22,43,46,48,51]],['Архитектура и история','building',[14,23,24,25,38,40,41,42,44,52,53,54,55]]];
+ const paths={calendar:'M3 5h18v16H3z M7 2v6 M17 2v6 M3 10h18',stand:'M3 21V5h18v16 M3 9h18 M8 21v-7h8v7',chart:'M3 3v18h18 M7 16l5-5 4 3 5-7',building:'M3 9l9-6 9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M3 21h18'};
  function mount(){
- const host=document.querySelector('#cards');
- if(!host||typeof cat==='undefined'||cat!=='Пропуск'||typeof published055!=='function'||document.querySelector('.expo-library'))return;
- const root=document.createElement('section');root.className='expo-library';root.style.cssText='padding:16px;margin:16px 0;border:1px solid currentColor;border-radius:12px';
+ const host=document.querySelector('#cards');if(!host||typeof cat==='undefined'||cat!=='Пропуск'||typeof published055!=='function'||document.querySelector('.expo-library'))return;
  const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
- root.append(el('h2','Библиотека EXPO'),el('p','Бесплатные практические материалы ЭКСПОСРЕДЫ.'));
- const pubs=published055().filter(p=>p.status==='published');
- const base=new URL('./',document.baseURI);
- for(const [name,ids] of groups){const items=ids.map(id=>pubs.find(p=>Number(p.id)===id)).filter(Boolean);if(!items.length)continue;
- const d=el('details');d.style.margin='12px 0';d.append(el('summary',name+' · '+items.length));const ul=el('ul');
- for(const p of items){const li=el('li'),a=el('a',p.title);a.href=new URL('articles/'+p.id+'/',base).href;li.append(a);ul.append(li);}d.append(ul);root.append(d);}
- host.prepend(root);
+ const root=el('section');root.className='expo-library';root.style.cssText='width:100%;min-width:0;text-align:left;box-sizing:border-box';
+ const pubs=published055().filter(p=>p.status==='published'&&p.kind==='article'),base=new URL('./',document.baseURI);
+ const search=el('input');search.type='search';search.placeholder='Поиск по библиотеке';search.setAttribute('aria-label','Поиск по библиотеке');search.style.cssText='width:100%;box-sizing:border-box;margin:12px 0;padding:12px';
+ const count=el('p');count.setAttribute('aria-live','polite');count.className='muted';const grid=el('div');grid.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;align-items:start';
+ root.append(el('h2','Библиотека EXPO'),el('p','Практические знания для посетителей и участников выставок. Все материалы бесплатны.'),search,count,grid);
+ function draw(){grid.replaceChildren();let total=0;const q=search.value.trim().toLocaleLowerCase('ru');for(const [name,icon,ids] of groups){const items=ids.map(id=>pubs.find(p=>Number(p.id)===id)).filter(p=>p&&(!q||[name,p.title,p.summary].join(' ').toLocaleLowerCase('ru').includes(q)));if(!items.length)continue;total+=items.length;
+ const card=el('section');card.style.cssText='border:1px solid rgba(20,100,237,.25);border-radius:14px;padding:14px;min-width:0';
+ const head=el('div');head.style.cssText='display:flex;align-items:center;gap:12px;margin-bottom:12px';const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),path=document.createElementNS(ns,'path');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('width','26');svg.setAttribute('height','26');svg.setAttribute('aria-hidden','true');svg.style.cssText='color:#1464ed;flex:0 0 26px';path.setAttribute('d',paths[icon]);path.setAttribute('fill','none');path.setAttribute('stroke','currentColor');path.setAttribute('stroke-width','1.6');path.setAttribute('stroke-linejoin','round');svg.append(path);const heading=el('div'),h=el('h3',name);h.style.cssText='margin:0;font-size:1.05em';heading.append(h,el('small',items.length+' материалов'));head.append(svg,heading);card.append(head);
+ function link(p){const a=el('a',p.title);a.href=new URL('articles/'+p.id+'/',base).href;a.style.cssText='display:block;padding:10px 0;border-top:1px solid rgba(128,128,128,.2);line-height:1.45;text-align:left;overflow-wrap:anywhere;color:inherit;text-decoration:none';return a;}
+ const limit=q?items.length:3;items.slice(0,limit).forEach(p=>card.append(link(p)));if(items.length>limit){const more=el('details');const summary=el('summary','Все материалы ('+items.length+')');summary.style.cssText='cursor:pointer;color:#1464ed;padding:10px 0';more.append(summary);items.slice(limit).forEach(p=>more.append(link(p)));card.append(more);}grid.append(card);}
+ count.textContent=q?'Найдено: '+total:'В библиотеке: '+total+' материалов';if(!total)grid.append(el('p','Ничего не найдено. Попробуйте другое слово.'));}
+ search.addEventListener('input',draw);host.prepend(root);draw();
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
 })();
-
 
 /* Personal pass: local checklists for visitors and exhibitors. */
 (() => {
@@ -535,7 +538,7 @@
  if(typeof cat==='undefined'||cat!=='Пропуск'||document.body.dataset.eventId)return;
  const cards=document.querySelector('#cards'),panel=document.querySelector('#pass-panel066');if(!cards||!panel)return;
  const tab=new URLSearchParams(location.hash.slice(1)).get('tool')||'pass';
- if(['calculator','checklists'].includes(tab)){panel.style.cssText='width:100%;max-width:none;text-align:left;display:block';}
+ if(['calculator','checklists','library'].includes(tab)){panel.style.cssText='width:100%;max-width:none;text-align:left;display:block';}
  for(const [selector,tool] of [[".expo-budget","calculator"],[".expo-lead-cost","calculator"],[".expo-roi","calculator"],[".expo-library","library"],[".expo-pass-checklist","checklists"],[".expo-visit-plan","route"],[".expo-event-changes","pass"]]){
  for(const node of cards.querySelectorAll(selector)){if(tab!==tool)node.remove();else panel.append(node);}
  }
