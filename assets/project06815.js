@@ -644,3 +644,36 @@ window.addEventListener('expo-budget-change',()=>{document.querySelectorAll('.ex
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);organize();return result;};}organize();
 })();
+
+/* Unified calculator visual design, scoped to calculator cards. */
+(() => {
+ const style=document.createElement('style');
+ style.textContent=`
+ .expo-budget,.expo-lead-cost,.expo-roi{--calc-blue:#1464ed;--calc-line:rgba(128,128,128,.27);--calc-soft:rgba(20,100,237,.08);font-size:15px;text-align:left!important;padding:20px!important;border:1px solid var(--calc-line)!important;border-radius:16px!important;min-width:0;box-shadow:0 3px 14px rgba(0,0,0,.035)}
+ .expo-calculator-grid{align-items:start!important}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi)>summary{display:flex;align-items:center;gap:10px;list-style:none;line-height:1.35;font-size:17px!important}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi)>summary::-webkit-details-marker{display:none}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi)>summary:after{content:'⌄';margin-left:auto;color:var(--calc-blue)}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi)>summary svg{width:26px!important;height:26px!important;flex:0 0 26px;color:var(--calc-blue)}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi) p{font-size:13px;line-height:1.55;text-align:left!important;opacity:.8;margin:10px 0}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi) label{font-size:13px;line-height:1.4;text-align:left!important}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi) input:not([type=checkbox]),:is(.expo-budget,.expo-lead-cost,.expo-roi) select{width:100%;min-height:44px;padding:10px 12px!important;border:1px solid var(--calc-line)!important;border-radius:9px!important;background:transparent;color:inherit;font:inherit;box-sizing:border-box}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi) input:focus,:is(.expo-budget,.expo-lead-cost,.expo-roi) select:focus{outline:2px solid var(--calc-blue);outline-offset:1px}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi) input[readonly],:is(.expo-budget,.expo-lead-cost,.expo-roi) select:disabled{background:var(--calc-soft);opacity:.85}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi) output{background:var(--calc-soft)!important;border:0!important;border-radius:12px!important;padding:14px!important;font-weight:400!important;font-size:13px!important}
+ .expo-calc-result{display:grid;gap:3px;padding:9px 0;border-bottom:1px solid var(--calc-line)}
+ .expo-calc-result:last-child{border-bottom:0}
+ .expo-calc-result strong{font-size:clamp(18px,2vw,24px);font-variant-numeric:tabular-nums;line-height:1.25;overflow-wrap:anywhere}
+ :is(.expo-budget,.expo-lead-cost,.expo-roi) button{min-height:42px;border:1px solid var(--calc-line);border-radius:9px;background:transparent;color:inherit}
+ `;document.head.append(style);
+ const paths=['M3 6h17v14H3z M3 6V4h14v2 M15 12h5v4h-5z','M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8 M17 4a4 4 0 0 1 0 8 M22 21v-2a4 4 0 0 0-3-4','M3 3v18h18 M7 16l5-5 4 3 5-8'];
+ function decorate(){document.querySelectorAll('.expo-budget,.expo-lead-cost,.expo-roi').forEach(root=>{
+ if(root.dataset.calcStyled)return;root.dataset.calcStyled='1';
+ const index=root.classList.contains('expo-budget')?0:root.classList.contains('expo-lead-cost')?1:2;
+ const summary=root.querySelector('summary'),ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),path=document.createElementNS(ns,'path');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');path.setAttribute('d',paths[index]);path.setAttribute('fill','none');path.setAttribute('stroke','currentColor');path.setAttribute('stroke-width','1.6');path.setAttribute('stroke-linejoin','round');svg.append(path);summary?.prepend(svg);
+ const out=root.querySelector('output');if(!out)return;
+ function format(){if(out.querySelector('.expo-calc-result'))return;const lines=out.textContent.split('\n');if(!lines.every(x=>x.includes(': ')))return;const frag=document.createDocumentFragment();for(const line of lines){const i=line.indexOf(': '),row=document.createElement('div'),label=document.createElement('span'),value=document.createElement('strong');row.className='expo-calc-result';label.textContent=line.slice(0,i);value.textContent=line.slice(i+2);row.append(label,value);frag.append(row);}out.replaceChildren(frag);}
+ new MutationObserver(format).observe(out,{childList:true,characterData:true,subtree:true});format();
+ });}
+ if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);decorate();return result;};}decorate();
+})();
