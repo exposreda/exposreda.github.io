@@ -3388,7 +3388,7 @@ window.Expo064 = {
       "timezone": "America/Toronto",
       "address": "Торонто, Канада",
       "venueUrl": "https://canadagatewayexpo.ca/",
-      "cover": "assets/events/canada-gateway-expo-2027.svg",
+      "cover": "assets/events/canada-gateway-expo-2027.png",
       "poster": "",
       "ics": "exhibitions/canada-gateway-expo-2027/event.ics",
       "sources": [
