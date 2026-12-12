@@ -426,10 +426,25 @@
  root.append(el('h2','Мои чек-листы'));
  const select=el('select');select.setAttribute('aria-label','Роль на выставке');for(const [v,t] of [['visitor','Посетитель'],['exhibitor','Участник']]){const o=el('option',t);o.value=v;select.append(o);}select.value=state.role;root.append(select);
  const body=el('div');root.append(body);
- function draw(){body.replaceChildren();const groups=lists[state.role];const total=groups.reduce((n,g)=>n+g[1].length,0);const status=el('p');status.setAttribute('aria-live','polite');const bar=el('progress');bar.max=total;bar.style.width='100%';bar.setAttribute('aria-label','Прогресс подготовки');body.append(status,bar);
- function refresh(){let count=0;groups.forEach((g,i)=>g[1].forEach((_,j)=>{if(state.done[state.role+':'+i+':'+j]===true)count++;}));bar.value=count;status.textContent='Выполнено '+count+' из '+total+' · '+Math.round(count/total*100)+'%';}
- groups.forEach(([title,items],i)=>{const h=el('h3',title);body.append(h);items.forEach((t,j)=>{const k=state.role+':'+i+':'+j,l=el('label'),c=el('input');c.type='checkbox';c.checked=state.done[k]===true;l.style.cssText='display:flex;align-items:center;gap:10px;min-height:44px';l.append(c,document.createTextNode(t));c.onchange=()=>{state.done[k]=c.checked;save();refresh();};body.append(l);});});
- const reset=el('button','Сбросить этот чек-лист');reset.type='button';reset.onclick=()=>{if(!window.confirm('Сбросить отметки выбранного чек-листа?'))return;for(const k of Object.keys(state.done))if(k.startsWith(state.role+':'))delete state.done[k];save();draw();};body.append(reset);refresh();}
+ function draw(){
+ body.replaceChildren();state.custom ||= {};const groups=lists[state.role];const role=state.role;
+ const status=el('p');status.setAttribute('aria-live','polite');const bar=el('progress');bar.style.cssText='width:100%;accent-color:#1464ed';bar.setAttribute('aria-label','Прогресс подготовки');body.append(status,bar);
+ const all=()=>groups.flatMap((g,i)=>[...g[1].map((t,j)=>({text:t,key:role+':'+i+':'+j})),...(state.custom[role+':'+i]||[]).map(x=>({text:x.text,key:role+':custom:'+x.id}))]);
+ function refresh(){const tasks=all(),count=tasks.filter(x=>state.done[x.key]===true).length;bar.max=tasks.length||1;bar.value=count;status.textContent='Выполнено '+count+' из '+tasks.length+' · '+Math.round(count/(tasks.length||1)*100)+'%';}
+ groups.forEach(([title,items],i)=>{
+ const group=el('section');group.style.cssText='margin:20px 0;padding:12px;border:1px solid rgba(20,100,237,.25);border-radius:12px;text-align:left;min-width:0';
+ const h=el('h3',title);h.style.cssText='margin:0 0 10px;color:inherit;font-size:1.15em';group.append(h);
+ const groupKey=role+':'+i;const custom=state.custom[groupKey] ||= [];
+ function row(t,k,own){
+ const line=el('div');line.style.cssText='display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-bottom:1px solid rgba(128,128,128,.2)';
+ const l=el('label'),c=el('input'),span=el('span',t);c.type='checkbox';c.checked=state.done[k]===true;c.style.cssText='appearance:auto;width:20px;height:20px;min-width:20px;flex:0 0 20px;margin:2px 0 0;accent-color:#1464ed';l.style.cssText='display:flex;align-items:flex-start;gap:10px;flex:1;min-width:0;text-align:left;line-height:1.5;min-height:28px';span.style.cssText='flex:1;overflow-wrap:anywhere;white-space:normal;'+(c.checked?'text-decoration:line-through;opacity:.65':'');l.append(c,span);line.append(l);
+ c.onchange=()=>{state.done[k]=c.checked;span.style.textDecoration=c.checked?'line-through':'none';span.style.opacity=c.checked?'.65':'1';save();refresh();};
+ if(own){const edit=el('button','Изменить'),del=el('button','Удалить');for(const btn of [edit,del]){btn.type='button';btn.style.cssText='font-size:.8em;padding:6px;min-height:36px;flex-shrink:0';}edit.onclick=()=>{const v=prompt('Изменить задачу',own.text);if(v?.trim()){own.text=v.trim().slice(0,300);save();draw();}};del.onclick=()=>{if(confirm('Удалить свою задачу?')){state.custom[groupKey]=custom.filter(x=>x.id!==own.id);delete state.done[k];save();draw();}};line.append(edit,del);}
+ group.append(line);}
+ items.forEach((t,j)=>row(t,role+':'+i+':'+j));custom.forEach(x=>row(x.text,role+':custom:'+x.id,x));
+ const form=el('form');form.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-top:12px';const input=el('input');input.type='text';input.placeholder='Своя задача';input.setAttribute('aria-label','Своя задача: '+title);input.maxLength=300;input.required=true;input.style.cssText='flex:1 1 160px;min-width:0';const add=el('button','+ Добавить');add.type='submit';form.append(input,add);form.onsubmit=ev=>{ev.preventDefault();if(!input.value.trim())return;custom.push({id:globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2),text:input.value.trim()});save();draw();};group.append(form);body.append(group);
+ });
+ const reset=el('button','Сбросить отметки');reset.type='button';reset.onclick=()=>{if(!confirm('Сбросить отметки? Свои задачи сохранятся.'))return;for(const k of Object.keys(state.done))if(k.startsWith(role+':'))delete state.done[k];save();draw();};body.append(reset);refresh();}
  select.onchange=()=>{state.role=select.value;save();draw();};host.prepend(root);draw();
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
@@ -520,7 +535,7 @@
  if(typeof cat==='undefined'||cat!=='Пропуск'||document.body.dataset.eventId)return;
  const cards=document.querySelector('#cards'),panel=document.querySelector('#pass-panel066');if(!cards||!panel)return;
  const tab=new URLSearchParams(location.hash.slice(1)).get('tool')||'pass';
- if(tab==='calculator'){panel.style.cssText='width:100%;max-width:none;text-align:left;display:block';}
+ if(['calculator','checklists'].includes(tab)){panel.style.cssText='width:100%;max-width:none;text-align:left;display:block';}
  for(const [selector,tool] of [[".expo-budget","calculator"],[".expo-lead-cost","calculator"],[".expo-roi","calculator"],[".expo-library","library"],[".expo-pass-checklist","checklists"],[".expo-visit-plan","route"],[".expo-event-changes","pass"]]){
  for(const node of cards.querySelectorAll(selector)){if(tab!==tool)node.remove();else panel.append(node);}
  }
