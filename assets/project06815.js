@@ -214,3 +214,19 @@
  if(typeof showArticle==='function'){const old=showArticle;showArticle=function(...args){const result=old.apply(this,args);report();return result;};}
  report();
 })();
+
+
+/* Exhibition passport: only recorded event facts, no inferred statistics. */
+(() => {
+ const app=window.Expo064,id=document.body.dataset.eventId;
+ const e=app?.events?.find(x=>x.id===id),anchor=document.querySelector('.event-cover064');
+ if(!e||!anchor||document.querySelector('.expo-passport'))return;
+ const section=document.createElement('section');section.className='event-section064 expo-passport';section.style.cssText='margin:20px 0;padding:16px;border:1px solid currentColor;border-radius:12px';
+ const h=document.createElement('h2');h.textContent='Паспорт выставки';section.append(h);
+ const dl=document.createElement('dl');dl.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:0';
+ function field(label,value){if(!value)return;const box=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dt.style.cssText='font-size:.85em;opacity:.8';dd.textContent=value;dd.style.cssText='margin:4px 0 0;font-weight:600;overflow-wrap:anywhere';box.append(dt,dd);dl.append(box);}
+ field('Даты',app.dateRange(e.start,e.end));field('Страна и город',[e.country,e.city].filter(Boolean).join(', '));field('Площадка',e.venue);field('Тематика',e.topic);field('Организатор',document.querySelector('.event-org064')?.textContent.replace(/^Организатор\s*·\s*/,'').trim());field('Аудитория',e.audience);field('Возрастное ограничение',e.age);
+ section.append(dl);
+ const note=document.createElement('p');note.className='small064';note.textContent='Статистика участников, посетителей и площади публикуется только при наличии подтверждённых данных.';section.append(note);
+ anchor.after(section);
+})();
