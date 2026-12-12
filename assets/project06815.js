@@ -227,6 +227,12 @@
  function field(label,value){if(!value)return;const box=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dt.style.cssText='font-size:.85em;opacity:.8';dd.textContent=value;dd.style.cssText='margin:4px 0 0;font-weight:600;overflow-wrap:anywhere';box.append(dt,dd);dl.append(box);}
  const existing=document.querySelector('main')?.innerText||'';
  for(const [label,value] of [['Аудитория',e.audience],['Возрастное ограничение',e.age]])if(value&&!existing.includes(String(value)))field(label,value);
+ const admission=e.visitorAdmission;
+ if(admission&&typeof admission.text==='string'&&admission.text.trim()&&typeof admission.source==='string'&&/^https?:\/\//i.test(admission.source)){
+ field('Стоимость посещения',admission.text.trim());
+ const dd=dl.lastElementChild?.querySelector('dd');
+ if(dd){const link=document.createElement('a');link.href=admission.source;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Условия и цены организатора';link.style.cssText='display:block;font-size:.85em;font-weight:400;margin-top:4px';dd.append(link);}
+ }
  if(!dl.children.length)return;
  section.append(dl);
  anchor.after(section);
