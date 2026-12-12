@@ -382,3 +382,29 @@
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
 })();
+
+
+/* Personal pass: local checklists for visitors and exhibitors. */
+(() => {
+ const key='expoPassChecklist1';
+ const lists={
+ visitor:[['До выставки',['Определить цели посещения','Проверить даты и условия входа','Зарегистрироваться','Изучить каталог участников','Назначить встречи','Спланировать маршрут']],['На выставке',['Посетить приоритетные стенды','Записать контакты и договорённости','Собрать необходимые материалы']],['После выставки',['Отправить письма контактам','Сравнить предложения','Подвести итоги']]],
+ exhibitor:[['До выставки',['Определить цели и KPI','Утвердить бюджет','Забронировать площадь','Согласовать проект стенда','Организовать логистику','Подготовить команду и материалы','Проверить готовность оборудования']],['На выставке',['Провести брифинг команды','Проверить работу стенда','Фиксировать уникальные контакты','Квалифицировать контакты','Передавать договорённости ответственным']],['После выставки',['Организовать демонтаж','Передать контакты в продажи','Отправить письма','Рассчитать стоимость контакта','Оценить окупаемость']]]
+ };
+ let state={role:'visitor',done:{}};try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x&&Object.hasOwn(lists,x.role)&&x.done&&typeof x.done==='object')state=x;}catch(e){}
+ function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch(e){}}
+ function mount(){
+ const host=document.querySelector('#cards');if(!host||typeof cat==='undefined'||cat!=='Пропуск'||document.querySelector('.expo-pass-checklist'))return;
+ const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
+ const root=el('section');root.className='expo-pass-checklist';root.style.cssText='padding:16px;margin:16px 0;border:1px solid currentColor;border-radius:12px';
+ root.append(el('h2','Мои чек-листы'));
+ const select=el('select');select.setAttribute('aria-label','Роль на выставке');for(const [v,t] of [['visitor','Посетитель'],['exhibitor','Участник']]){const o=el('option',t);o.value=v;select.append(o);}select.value=state.role;root.append(select);
+ const body=el('div');root.append(body);
+ function draw(){body.replaceChildren();const groups=lists[state.role];const total=groups.reduce((n,g)=>n+g[1].length,0);const status=el('p');status.setAttribute('aria-live','polite');const bar=el('progress');bar.max=total;bar.style.width='100%';bar.setAttribute('aria-label','Прогресс подготовки');body.append(status,bar);
+ function refresh(){let count=0;groups.forEach((g,i)=>g[1].forEach((_,j)=>{if(state.done[state.role+':'+i+':'+j]===true)count++;}));bar.value=count;status.textContent='Выполнено '+count+' из '+total+' · '+Math.round(count/total*100)+'%';}
+ groups.forEach(([title,items],i)=>{const h=el('h3',title);body.append(h);items.forEach((t,j)=>{const k=state.role+':'+i+':'+j,l=el('label'),c=el('input');c.type='checkbox';c.checked=state.done[k]===true;l.style.cssText='display:flex;align-items:center;gap:10px;min-height:44px';l.append(c,document.createTextNode(t));c.onchange=()=>{state.done[k]=c.checked;save();refresh();};body.append(l);});});
+ const reset=el('button','Сбросить этот чек-лист');reset.type='button';reset.onclick=()=>{if(!window.confirm('Сбросить отметки выбранного чек-листа?'))return;for(const k of Object.keys(state.done))if(k.startsWith(state.role+':'))delete state.done[k];save();draw();};body.append(reset);refresh();}
+ select.onchange=()=>{state.role=select.value;save();draw();};host.prepend(root);draw();
+ }
+ if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
+})();
