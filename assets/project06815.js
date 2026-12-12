@@ -281,3 +281,34 @@
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}
  mount();
 })();
+
+
+/* Free exhibition budget calculator, local-only inputs. */
+(() => {
+ const key='expoBudget1';
+ const fields=['Аренда площади','Застройка стенда','Оборудование','Логистика','Командировки и проживание','Персонал','Рекламные материалы','Дополнительные услуги'];
+ let state={currency:'RUB',reserve:10,costs:fields.map(()=>0)};
+ try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x&&Array.isArray(x.costs)&&x.costs.length===fields.length)state={currency:['RUB','EUR','USD','CNY'].includes(x.currency)?x.currency:'RUB',reserve:Math.min(100,Math.max(0,Number(x.reserve)||0)),costs:x.costs.map(v=>Math.max(0,Number(v)||0))};}catch(e){}
+ function mount(){
+  const event=document.body.dataset.eventId;
+  const host=event?document.querySelector('.expo-passport'):document.querySelector('#cards');
+  if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск')))return;
+  if(document.querySelector('.expo-budget'))return;
+  const root=document.createElement('details');root.className='expo-budget';root.style.cssText='padding:16px;margin:16px 0;border:1px solid currentColor;border-radius:12px';
+  const make=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
+  root.append(make('summary','Калькулятор выставочного бюджета'));
+  const form=make('div');form.style.cssText='display:grid;gap:12px;margin-top:12px';
+  const currency=make('select');currency.setAttribute('aria-label','Валюта расчёта');for(const c of ['RUB','EUR','USD','CNY']){const o=make('option',c);o.value=c;currency.append(o);}currency.value=state.currency;form.append(currency);
+  const inputs=[];
+  function field(label,value,max,change){const l=make('label',label);l.style.cssText='display:grid;gap:4px';const n=make('input');n.type='number';n.min='0';n.max=String(max);n.step='any';n.value=String(value);n.addEventListener('input',()=>{change(Math.min(max,Math.max(0,Number(n.value)||0)));refresh();});l.append(n);form.append(l);inputs.push(n);}
+  fields.forEach((f,i)=>field(f,state.costs[i],1e12,v=>state.costs[i]=v));
+  field('Резерв, %',state.reserve,100,v=>state.reserve=v);
+  const out=make('output');out.setAttribute('aria-live','polite');out.style.whiteSpace='pre-line';form.append(out);
+  function refresh(){const subtotal=state.costs.reduce((a,b)=>a+b,0),reserve=subtotal*state.reserve/100;const fmt=v=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:state.currency}).format(v);out.textContent='Основные расходы: '+fmt(subtotal)+'\nРезерв: '+fmt(reserve)+'\nИтого: '+fmt(subtotal+reserve);try{localStorage.setItem(key,JSON.stringify(state));}catch(e){}}
+  currency.onchange=()=>{state.currency=currency.value;refresh();};
+  const reset=make('button','Очистить расчёт');reset.type='button';reset.onclick=()=>{state.costs=fields.map(()=>0);state.reserve=10;inputs.forEach((n,i)=>n.value=i===fields.length?'10':'0');refresh();};form.append(reset,make('p','Введите расходы в одной валюте. Конвертация не выполняется. Налоги учитывайте в соответствующих статьях. Расчёт ориентировочный; данные остаются в браузере.'));
+  root.append(form);if(event)host.after(root);else host.prepend(root);refresh();
+ }
+ if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}
+ mount();
+})();
