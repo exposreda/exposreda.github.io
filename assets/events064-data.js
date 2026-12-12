@@ -3399,13 +3399,18 @@ window.Expo064 = {
       ],
       "checkedAt": "2026-12-12",
       "summary": "Международная деловая конференция о выходе на канадский рынок, инвестициях и поиске зарубежных партнёров.",
-      "description": ["Международная деловая конференция о выходе на канадский рынок, инвестициях и поиске зарубежных партнёров.", "Программа включает дискуссии о международной торговле, презентации делегаций и B2B-встречи."],
+      "description": [
+        "Международная деловая конференция о выходе на канадский рынок, инвестициях и поиске зарубежных партнёров.",
+        "Программа включает дискуссии о международной торговле, презентации делегаций и B2B-встречи."
+      ],
       "themes": [],
       "audience": "",
       "focus": "",
       "registration": "https://canadagatewayexpo.ca/",
       "registrationNote": "Условия участия уточняйте у организатора.",
-      "hours": ["09:00–17:00"] ,
+      "hours": [
+        "09:00–17:00"
+      ],
       "age": "",
       "override": null,
       "materials": [],
@@ -3415,55 +3420,64 @@ window.Expo064 = {
       "closingTime": ""
     },
     {
-  "id": "ces-2027",
-  "title": "CES 2027",
-  "start": "2027-01-06",
-  "end": "2027-01-09",
-  "country": "США",
-  "city": "Лас-Вегас",
-  "venue": "Las Vegas Convention Center и другие площадки",
-  "topic": "Технологии и электроника",
-  "url": "https://www.ces.tech/",
-  "desc": "Международная выставка технологий, объединяющая производителей, стартапы и специалистов отрасли.",
-  "venueId": "las-vegas-convention-centre",
-  "organizerIds": [
-    "cta"
-  ],
-  "timezone": "America/Los_Angeles",
-  "address": "Лас-Вегас, США",
-  "venueUrl": "https://www.ces.tech/",
-  "cover": "assets/events/ces-2027.svg",
-  "poster": "",
-  "ics": "exhibitions/ces-2027/event.ics",
-  "sources": [
-    {
-      "name": "Официальный сайт CES",
-      "url": "https://www.ces.tech/"
+      "id": "ces-2027",
+      "title": "CES 2027",
+      "start": "2027-01-06",
+      "end": "2027-01-09",
+      "country": "США",
+      "city": "Лас-Вегас",
+      "venue": "Las Vegas Convention Center и другие площадки",
+      "topic": "Технологии и электроника",
+      "url": "https://www.ces.tech/",
+      "desc": "Международная выставка технологий, объединяющая производителей, стартапы и специалистов отрасли.",
+      "venueId": "las-vegas-convention-centre",
+      "organizerIds": [
+        "cta"
+      ],
+      "timezone": "America/Los_Angeles",
+      "address": "Лас-Вегас, США",
+      "venueUrl": "https://www.ces.tech/",
+      "cover": "assets/events/ces-2027.svg",
+      "poster": "",
+      "ics": "exhibitions/ces-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт CES",
+          "url": "https://www.ces.tech/"
+        }
+      ],
+      "checkedAt": "2026-12-12",
+      "summary": "Международная выставка технологий.",
+      "description": [
+        "CES объединяет производителей, стартапы и специалистов технологической отрасли.",
+        "Основные направления: искусственный интеллект, робототехника, транспорт, цифровое здравоохранение и умный дом."
+      ],
+      "themes": [],
+      "audience": "",
+      "focus": "",
+      "registration": "https://www.ces.tech/attendee-guides/registration-information/",
+      "registrationNote": "Условия участия уточняйте у организатора.",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "ces",
+      "organizerSearch": "Consumer Technology Association (CTA)",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ.",
+      "closingTime": ""
     }
   ],
-  "checkedAt": "2026-12-12",
-  "summary": "Международная выставка технологий.",
-  "description": [
-    "CES объединяет производителей, стартапы и специалистов технологической отрасли.",
-    "Основные направления: искусственный интеллект, робототехника, транспорт, цифровое здравоохранение и умный дом."
-  ],
-  "themes": [],
-  "audience": "",
-  "focus": "",
-  "registration": "https://www.ces.tech/attendee-guides/registration-information/",
-  "registrationNote": "Условия участия уточняйте у организатора.",
-  "hours": [],
-  "age": "",
-  "override": null,
-  "materials": [],
-  "seriesId": "ces",
-  "organizerSearch": "Consumer Technology Association (CTA)",
-  "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ.",
-  "closingTime": ""
-}
-  ],
   "organizers": [
-{"id":"cta","name":"Consumer Technology Association (CTA)","website":"https://www.cta.tech/","description":"Отраслевая ассоциация технологических компаний, организатор CES.","sources":["https://www.ces.tech/"],"checkedAt":"2026-12-12"},
+    {
+      "id": "cta",
+      "name": "Consumer Technology Association (CTA)",
+      "website": "https://www.cta.tech/",
+      "description": "Отраслевая ассоциация технологических компаний, организатор CES.",
+      "sources": [
+        "https://www.ces.tech/"
+      ],
+      "checkedAt": "2026-12-12"
+    },
     {
       "id": "isg",
       "name": "ООО «ИСГ»",
@@ -3869,6 +3883,15 @@ window.Expo064 = {
       "address": "Торонто, Канада",
       "url": "https://canadagatewayexpo.ca/",
       "timezone": "America/Toronto"
+    },
+    {
+      "id": "las-vegas-convention-centre",
+      "name": "Las Vegas Convention Center и другие площадки",
+      "city": "Лас-Вегас",
+      "country": "США",
+      "address": "Лас-Вегас, США",
+      "url": "https://www.ces.tech/",
+      "timezone": "America/Los_Angeles"
     }
   ]
 };
