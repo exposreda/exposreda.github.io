@@ -3388,7 +3388,7 @@ window.Expo064 = {
       "timezone": "America/Toronto",
       "address": "250 Yonge Street, 35-й этаж, Торонто, Канада",
       "venueUrl": "https://canadagatewayexpo.ca/",
-      "cover": "assets/events/canada-gateway-expo-2027.png?v=20261212",
+      "cover": "assets/events/canada-gateway-expo-2027.webp?v=20261212",
       "poster": "",
       "ics": "exhibitions/canada-gateway-expo-2027/event.ics",
       "sources": [
@@ -3437,7 +3437,7 @@ window.Expo064 = {
       "timezone": "America/Los_Angeles",
       "address": "Лас-Вегас, США",
       "venueUrl": "https://www.ces.tech/",
-      "cover": "assets/events/ces-2027.png",
+      "cover": "assets/events/ces-2027.webp",
       "poster": "",
       "ics": "exhibitions/ces-2027/event.ics",
       "sources": [
@@ -3484,7 +3484,7 @@ window.Expo064 = {
       "timezone": "America/New_York",
       "address": "1901 Convention Center Drive, Miami Beach, USA",
       "venueUrl": "https://www.miamiboatshow.com/",
-      "cover": "assets/events/miami-boat-show-2027.png",
+      "cover": "assets/events/miami-boat-show-2027.webp",
       "poster": "",
       "ics": "exhibitions/miami-boat-show-2027/event.ics",
       "sources": [
