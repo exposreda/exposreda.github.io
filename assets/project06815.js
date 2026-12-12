@@ -24,7 +24,7 @@
   let title='Привет! Я Экспик',copy='Нужна выставка или полезная идея? Выбери, с чего начнём.',links=[calendar,materials],laptop='hello';
   if($('search').value.trim()){title='Уточним запрос';copy='Попробуй добавить город или название продукта. Для дат и площадок удобнее фильтры афиши.';links=[calendar];laptop='search';}
   else if(cat==='Афиша'){title='Выбираем выставку';copy='Сначала выбери месяц, затем город или площадку. Перед поездкой проверь условия посещения у организатора.';links=[];laptop='map';}
-  else if(cat==='Пропуск'){title='Готовимся к участию';copy='Словарь уже работает. Калькулятор, чек-листы и шаблоны пока готовим — их статус указан во вкладках.';links=[dictionary];laptop='build';if(new URLSearchParams(location.hash.slice(1)).get('tool')==='dictionary'){title='Термин понятнее с примером';copy='Открой термин и посмотри пример применения. Затем проверь, что он означает в документах твоей выставки.';links=[];laptop='book';}else if(new URLSearchParams(location.hash.slice(1)).get('tool')==='calculator'){title='Сначала определим состав затрат';copy='Калькулятор пока в разработке. До расчёта собери одинаковый состав работ и услуг для сравнения.';laptop='calculator';links=[['Как читать смету',{article:48}]];}else if(['templates','checklists'].includes(new URLSearchParams(location.hash.slice(1)).get('tool'))){title='У каждого пункта — ответственный';copy='Инструмент пока готовится. В рабочем плане укажи действие, срок и человека, который подтвердит готовность.';laptop='checklist';links=[['План подготовки',{article:47}]];}}
+  else if(cat==='Пропуск'){title='Готовимся к участию';copy='Выбери нужный инструмент во вкладках.';links=[dictionary];laptop='build';if(new URLSearchParams(location.hash.slice(1)).get('tool')==='dictionary'){title='Термин понятнее с примером';copy='Открой термин и посмотри пример применения. Затем проверь, что он означает в документах твоей выставки.';links=[];laptop='book';}else if(new URLSearchParams(location.hash.slice(1)).get('tool')==='calculator'){title='Сначала определим состав затрат';copy='До расчёта собери одинаковый состав работ и услуг для сравнения.';laptop='calculator';links=[['Как читать смету',{article:48}]];}else if(['templates','checklists'].includes(new URLSearchParams(location.hash.slice(1)).get('tool'))){title='У каждого пункта — ответственный';copy='В рабочем плане укажи действие, срок и человека, который подтвердит готовность.';laptop='checklist';links=[['План подготовки',{article:47}]];}}
   else if(cat==='О проекте'){title='На стороне читателя';copy='Подсказки можно отключить в меню. Поиск и мои рекомендации нельзя купить — это часть принципов ЭКСПОСРЕДЫ.';links=[];laptop='hello';}
   else if(cat==='Сохранённое'){title='Сохраним важное';copy='Сердечком отмечай выставки и материалы. Перед поездкой вернись к карточке и проверь актуальные условия.';links=[calendar];laptop='heart';}
   else if(cat==='Выставки'){title='Выставка начинается с задачи';copy='Выбирай событие по нужной аудитории и цели участия. Даты и организаторы собраны в афише.';links=[calendar];laptop='build';}
@@ -512,4 +512,17 @@
  select.onchange=draw;draw();if(eventId)host.before(root);else host.append(root);
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
+})();
+
+/* Keep each Pass tool in its own existing navigation tab. */
+(() => {
+ function organize(){
+ if(typeof cat==='undefined'||cat!=='Пропуск'||document.body.dataset.eventId)return;
+ const cards=document.querySelector('#cards'),panel=document.querySelector('#pass-panel066');if(!cards||!panel)return;
+ const tab=new URLSearchParams(location.hash.slice(1)).get('tool')||'pass';
+ for(const [selector,tool] of [[".expo-budget","calculator"],[".expo-lead-cost","calculator"],[".expo-roi","calculator"],[".expo-library","library"],[".expo-pass-checklist","checklists"],[".expo-visit-plan","route"],[".expo-event-changes","pass"]]){
+ for(const node of cards.querySelectorAll(selector)){if(tab!==tool)node.remove();else panel.append(node);}
+ }
+ }
+ if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);organize();return result;};}organize();
 })();
