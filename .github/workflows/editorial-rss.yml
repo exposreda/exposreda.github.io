@@ -1,0 +1,29 @@
+name: Editorial RSS
+on:
+  push:
+    branches: [main]
+    paths: ['assets/editorial055.js', 'articles/**', 'scripts/generate_rss.py', '.github/workflows/editorial-rss.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: editorial-rss
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/generate_rss.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rss.xml rss-all.xml
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh editorial RSS feeds"
+          git pull --rebase origin main
+          git push origin main
