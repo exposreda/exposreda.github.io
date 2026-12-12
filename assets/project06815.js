@@ -320,16 +320,16 @@
   const host=event?(document.querySelector('.expo-passport')||document.querySelector('.event-cover064')):document.querySelector('#cards');
   if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск')))return;
   if(document.querySelector('.expo-budget'))return;
-  const root=document.createElement('details');root.className='expo-budget';root.style.cssText='padding:16px;margin:16px 0;border:1px solid currentColor;border-radius:12px';
+  const root=document.createElement('details');root.className='expo-budget';root.style.cssText='padding:16px;margin:16px 0;border:1px solid rgba(20,100,237,.35);border-radius:12px';
   const make=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
-  root.append(make('summary','Калькулятор выставочного бюджета'));
+  root.open=true;root.append(make('summary','Калькулятор выставочного бюджета'),make('p','Заполните планируемые расходы. Итог и резерв рассчитываются автоматически.'));root.querySelector('summary').style.cssText='font-size:1.15em;font-weight:700;cursor:pointer';
   const form=make('div');form.style.cssText='display:grid;gap:12px;margin-top:12px';
   const currency=make('select');currency.setAttribute('aria-label','Валюта расчёта');for(const c of ['RUB','EUR','USD','CNY']){const o=make('option',c);o.value=c;currency.append(o);}currency.value=state.currency;form.append(currency);
   const inputs=[];
   function field(label,value,max,change){const l=make('label',label);l.style.cssText='display:grid;gap:4px';const n=make('input');n.type='number';n.min='0';n.max=String(max);n.step='any';n.value=String(value);n.addEventListener('input',()=>{change(Math.min(max,Math.max(0,Number(n.value)||0)));refresh();});l.append(n);form.append(l);inputs.push(n);}
   fields.forEach((f,i)=>field(f,state.costs[i],1e12,v=>state.costs[i]=v));
   field('Резерв, %',state.reserve,100,v=>state.reserve=v);
-  const out=make('output');out.setAttribute('aria-live','polite');out.style.whiteSpace='pre-line';form.append(out);
+  const out=make('output');out.setAttribute('aria-live','polite');out.style.cssText='display:block;white-space:pre-line;background:rgba(20,100,237,.09);border-left:3px solid #1464ed;border-radius:8px;padding:16px;font-size:1.15em;font-weight:650;line-height:1.7';form.append(out);
   function refresh(){const subtotal=state.costs.reduce((a,b)=>a+b,0),reserve=subtotal*state.reserve/100;const fmt=v=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:state.currency}).format(v);out.textContent='Основные расходы: '+fmt(subtotal)+'\nРезерв: '+fmt(reserve)+'\nИтого: '+fmt(subtotal+reserve);try{localStorage.setItem(key,JSON.stringify(state));}catch(e){}}
   currency.onchange=()=>{state.currency=currency.value;refresh();};
   const reset=make('button','Очистить расчёт');reset.type='button';reset.onclick=()=>{state.costs=fields.map(()=>0);state.reserve=10;inputs.forEach((n,i)=>n.value=i===fields.length?'10':'0');refresh();};form.append(reset,make('p','Введите расходы в одной валюте. Конвертация не выполняется. Налоги учитывайте в соответствующих статьях. Расчёт ориентировочный; данные остаются в браузере.'));
@@ -348,15 +348,15 @@
  const event=document.body.dataset.eventId,host=event?document.querySelector('.expo-budget'):document.querySelector('#cards');
  if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск'))||document.querySelector('.expo-lead-cost'))return;
  const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
- const root=el('details');root.className='expo-lead-cost';root.style.cssText='padding:16px;margin:16px 0;border:1px solid currentColor;border-radius:12px';
- root.append(el('summary','Калькулятор стоимости контакта'));
+ const root=el('details');root.className='expo-lead-cost';root.style.cssText='padding:16px;margin:16px 0;border:1px solid rgba(20,100,237,.35);border-radius:12px';
+ root.open=true;root.append(el('summary','Калькулятор стоимости контакта'),el('p','Введите бюджет и количество контактов, чтобы оценить эффективность работы на выставке.'));root.querySelector('summary').style.cssText='font-size:1.15em;font-weight:700;cursor:pointer';
  const form=el('div');form.style.cssText='display:grid;gap:12px;margin-top:12px';
  const cur=el('select');cur.setAttribute('aria-label','Валюта');for(const c of ['RUB','EUR','USD','CNY']){const o=el('option',c);o.value=c;cur.append(o);}cur.value=s.currency;form.append(cur);
  const inputs={};
  for(const [k,label] of [['budget','Полная стоимость участия'],['leads','Полученные контакты'],['qualified','Квалифицированные контакты']]){
  const l=el('label',label),n=el('input');l.style.cssText='display:grid;gap:4px';n.type='number';n.min='0';n.step=k==='budget'?'any':'1';n.value=String(s[k]);inputs[k]=n;l.append(n);form.append(l);n.oninput=()=>{s[k]=Math.max(0,Number(n.value)||0);refresh();};}
- const out=el('output');out.style.whiteSpace='pre-line';out.setAttribute('aria-live','polite');form.append(out);
- function refresh(){const fmt=v=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:s.currency}).format(v);const valid=Number.isInteger(s.leads)&&Number.isInteger(s.qualified)&&s.qualified<=s.leads;out.textContent=valid?'CPL: '+(s.leads?fmt(s.budget/s.leads):'—')+'\nCPQL: '+(s.qualified?fmt(s.budget/s.qualified):'—')+'\nДоля квалифицированных: '+(s.leads?(100*s.qualified/s.leads).toFixed(1)+'%':'—'):'Укажите целое количество контактов. Квалифицированных не может быть больше общего числа.';try{localStorage.setItem(key,JSON.stringify(s));}catch(e){}}
+ const out=el('output');out.style.cssText='display:block;white-space:pre-line;background:rgba(20,100,237,.09);border-left:3px solid #1464ed;border-radius:8px;padding:16px;font-size:1.15em;font-weight:650;line-height:1.7';out.setAttribute('aria-live','polite');form.append(out);
+ function refresh(){const fmt=v=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:s.currency}).format(v);const valid=Number.isInteger(s.leads)&&Number.isInteger(s.qualified)&&s.qualified<=s.leads;out.textContent=valid?'Стоимость контакта (CPL): '+(s.leads?fmt(s.budget/s.leads):'—')+'\nСтоимость квалифицированного контакта (CPQL): '+(s.qualified?fmt(s.budget/s.qualified):'—')+'\nДоля квалифицированных: '+(s.leads?(100*s.qualified/s.leads).toFixed(1)+'%':'—'):'Укажите целое количество контактов. Квалифицированных не может быть больше общего числа.';try{localStorage.setItem(key,JSON.stringify(s));}catch(e){}}
  cur.onchange=()=>{s.currency=cur.value;refresh();};
  const reset=el('button','Очистить расчёт');reset.type='button';reset.onclick=()=>{for(const k of Object.keys(inputs)){s[k]=0;inputs[k].value='0';}refresh();};form.append(reset,el('p','Используйте уникальные контакты и единый критерий квалификации. Валюта не конвертируется. Данные остаются в браузере.'));
  root.append(form);if(event)host.after(root);else host.prepend(root);refresh();
@@ -373,14 +373,14 @@
  const event=document.body.dataset.eventId,host=event?document.querySelector('.expo-lead-cost'):document.querySelector('#cards');
  if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск'))||document.querySelector('.expo-roi'))return;
  const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
- const root=el('details');root.className='expo-roi';root.style.cssText='padding:16px;margin:16px 0;border:1px solid currentColor;border-radius:12px';
- root.append(el('summary','Калькулятор окупаемости выставки (ROI)'));
+ const root=el('details');root.className='expo-roi';root.style.cssText='padding:16px;margin:16px 0;border:1px solid rgba(20,100,237,.35);border-radius:12px';
+ root.open=true;root.append(el('summary','Калькулятор окупаемости выставки (ROI)'),el('p','Укажите бюджет, выручку и маржинальность, чтобы оценить окупаемость.'));root.querySelector('summary').style.cssText='font-size:1.15em;font-weight:700;cursor:pointer';
  const form=el('div');form.style.cssText='display:grid;gap:12px;margin-top:12px';
  const cur=el('select');cur.setAttribute('aria-label','Валюта расчёта');for(const c of ['RUB','EUR','USD','CNY']){const o=el('option',c);o.value=c;cur.append(o);}cur.value=s.currency;form.append(cur);
  const inputs={};
  for(const [k,label] of [['budget','Полная стоимость участия'],['revenue','Выручка от заказов, связанных с выставкой'],['margin','Маржинальность заказов до выставочных расходов, %']]){
  const l=el('label',label),n=el('input');l.style.cssText='display:grid;gap:4px';n.type='number';n.min='0';n.max=k==='margin'?'100':'1000000000000';n.step='any';n.value=String(s[k]);inputs[k]=n;l.append(n);form.append(l);n.oninput=()=>{s[k]=Math.min(Number(n.max),Math.max(0,Number(n.value)||0));refresh();};}
- const out=el('output');out.style.whiteSpace='pre-line';out.setAttribute('aria-live','polite');form.append(out);
+ const out=el('output');out.style.cssText='display:block;white-space:pre-line;background:rgba(20,100,237,.09);border-left:3px solid #1464ed;border-radius:8px;padding:16px;font-size:1.15em;font-weight:650;line-height:1.7';out.setAttribute('aria-live','polite');form.append(out);
  function refresh(){const fmt=v=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:s.currency}).format(v);const profit=s.revenue*s.margin/100,net=profit-s.budget;out.textContent='Маржинальная прибыль: '+fmt(profit)+'\nРезультат после расходов на выставку: '+fmt(net)+'\nROI: '+(s.budget>0?(100*net/s.budget).toFixed(1)+'%':'—')+'\nВыручка для безубыточности: '+(s.margin>0?fmt(s.budget/(s.margin/100)):'—');try{localStorage.setItem(key,JSON.stringify(s));}catch(e){}}
  cur.onchange=()=>{s.currency=cur.value;refresh();};
  const reset=el('button','Очистить расчёт');reset.type='button';reset.onclick=()=>{s.budget=0;s.revenue=0;s.margin=30;for(const k of Object.keys(inputs))inputs[k].value=String(s[k]);refresh();};form.append(reset,el('p','Учитывайте только выручку, относимую к выставке, за выбранный период. Маржинальность учитывает переменные затраты, но не выставочный бюджет. Прогнозные и фактические заказы оценивайте отдельно. Валюта не конвертируется. Данные остаются в браузере.'));
@@ -520,6 +520,7 @@
  if(typeof cat==='undefined'||cat!=='Пропуск'||document.body.dataset.eventId)return;
  const cards=document.querySelector('#cards'),panel=document.querySelector('#pass-panel066');if(!cards||!panel)return;
  const tab=new URLSearchParams(location.hash.slice(1)).get('tool')||'pass';
+ if(tab==='calculator'){panel.style.cssText='width:100%;max-width:none;text-align:left;display:block';}
  for(const [selector,tool] of [[".expo-budget","calculator"],[".expo-lead-cost","calculator"],[".expo-roi","calculator"],[".expo-library","library"],[".expo-pass-checklist","checklists"],[".expo-visit-plan","route"],[".expo-event-changes","pass"]]){
  for(const node of cards.querySelectorAll(selector)){if(tab!==tool)node.remove();else panel.append(node);}
  }
