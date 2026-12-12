@@ -312,3 +312,28 @@
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}
  mount();
 })();
+
+
+/* Local cost per lead calculator. */
+(() => {
+ const key='expoLeadCost1';let s={budget:0,leads:0,qualified:0,currency:'RUB'};
+ try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x){for(const k of ['budget','leads','qualified'])if(Number.isFinite(x[k])&&x[k]>=0)s[k]=x[k];if(['RUB','EUR','USD','CNY'].includes(x.currency))s.currency=x.currency;}}catch(e){}
+ function mount(){
+ const event=document.body.dataset.eventId,host=event?document.querySelector('.expo-budget'):document.querySelector('#cards');
+ if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск'))||document.querySelector('.expo-lead-cost'))return;
+ const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
+ const root=el('details');root.className='expo-lead-cost';root.style.cssText='padding:16px;margin:16px 0;border:1px solid currentColor;border-radius:12px';
+ root.append(el('summary','Калькулятор стоимости контакта'));
+ const form=el('div');form.style.cssText='display:grid;gap:12px;margin-top:12px';
+ const cur=el('select');cur.setAttribute('aria-label','Валюта');for(const c of ['RUB','EUR','USD','CNY']){const o=el('option',c);o.value=c;cur.append(o);}cur.value=s.currency;form.append(cur);
+ const inputs={};
+ for(const [k,label] of [['budget','Полная стоимость участия'],['leads','Полученные контакты'],['qualified','Квалифицированные контакты']]){
+ const l=el('label',label),n=el('input');l.style.cssText='display:grid;gap:4px';n.type='number';n.min='0';n.step=k==='budget'?'any':'1';n.value=String(s[k]);inputs[k]=n;l.append(n);form.append(l);n.oninput=()=>{s[k]=Math.max(0,Number(n.value)||0);refresh();};}
+ const out=el('output');out.style.whiteSpace='pre-line';out.setAttribute('aria-live','polite');form.append(out);
+ function refresh(){const fmt=v=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:s.currency}).format(v);const valid=Number.isInteger(s.leads)&&Number.isInteger(s.qualified)&&s.qualified<=s.leads;out.textContent=valid?'CPL: '+(s.leads?fmt(s.budget/s.leads):'—')+'\nCPQL: '+(s.qualified?fmt(s.budget/s.qualified):'—')+'\nДоля квалифицированных: '+(s.leads?(100*s.qualified/s.leads).toFixed(1)+'%':'—'):'Укажите целое количество контактов. Квалифицированных не может быть больше общего числа.';try{localStorage.setItem(key,JSON.stringify(s));}catch(e){}}
+ cur.onchange=()=>{s.currency=cur.value;refresh();};
+ const reset=el('button','Очистить расчёт');reset.type='button';reset.onclick=()=>{for(const k of Object.keys(inputs)){s[k]=0;inputs[k].value='0';}refresh();};form.append(reset,el('p','Используйте уникальные контакты и единый критерий квалификации. Валюта не конвертируется. Данные остаются в браузере.'));
+ root.append(form);if(event)host.after(root);else host.prepend(root);refresh();
+ }
+ if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
+})();
