@@ -76,11 +76,12 @@
   app.renderCalendar = function(personal = false) {
     let state = app.calendarState();
     const params = new URLSearchParams(location.hash.slice(1));
+    state.admission = ['free','paid','unknown'].includes(params.get('admission')) ? params.get('admission') : '';
     const stateKey = personal ? 'personal' : 'public';
-    const hasExplicitState = ['country', 'city', 'topic', 'venue', 'organizer', 'rec', 'month', 'day', 'period', 'archive'].some(key => params.has(key));
+    const hasExplicitState = ['country', 'city', 'topic', 'venue', 'organizer', 'rec', 'admission', 'month', 'day', 'period', 'archive'].some(key => params.has(key));
     // Persist only stable facets, not expired calendar dates.
     const memoryKey = 'expoCalendarFacets1:' + stateKey;
-    const facetKeys = ['country','city','topic','venue','organizer','rec'];
+    const facetKeys = ['country','city','topic','venue','organizer','rec','admission'];
     app.calendarMemory ||= {};
     if (!hasExplicitState && !app.calendarMemory[stateKey]) {
       try {
@@ -105,7 +106,11 @@
     const ids = app.savedEvents();
     // The existing application keeps favorite state in memory as well.
     eventSaved = ids;
-    const pool = app.events.filter(event => personal ? ids.includes(event.id) : app.isArchived(event) === (state.archive === '1'));
+    const admissionKind = event => {
+      const a=event.visitorAdmission;
+      return a && typeof a.text==='string' && a.text.trim() && typeof a.source==='string' && /^https?:\/\//i.test(a.source) && ['free','paid'].includes(a.kind) ? a.kind : 'unknown';
+    };
+    const pool = app.events.filter(event => (personal ? ids.includes(event.id) : app.isArchived(event) === (state.archive === '1')) && (!state.admission || admissionKind(event) === state.admission));
     const root = element('section', '', 'calendar-view calendar064');
     root.append(element('h2', personal ? 'Мои мероприятия' : state.archive === '1' ? 'Архив выставок' : 'Календарь выставок'));
     if (!personal) {
@@ -149,6 +154,14 @@
       field.append(select);
       tools.append(field);
     }
+    const admissionField=element('label','Стоимость посещения');
+    const admissionSelect=element('select');
+    admissionSelect.name='admission';
+    admissionSelect.setAttribute('aria-label','Стоимость посещения');
+    for(const [value,label] of [['','Все'],['free','Бесплатные'],['paid','Платные'],['unknown','Стоимость не указана']]) admissionSelect.add(new Option(label,value));
+    admissionSelect.value=state.admission||'';
+    admissionSelect.addEventListener('change',()=>updateState(state,{admission:admissionSelect.value},personal));
+    admissionField.append(admissionSelect);tools.append(admissionField);
     const recField = element('label', '', 'rec-filter064');
     const recCheckbox = element('input');
     recCheckbox.type = 'checkbox';
@@ -160,7 +173,7 @@
     const reset = element('button', 'Сбросить фильтры');
     reset.type = 'button';
     reset.addEventListener('click', () => updateState(state, {
-      country: '', city: '', topic: '', venue: '', organizer: '', rec: '',
+      country: '', city: '', topic: '', venue: '', organizer: '', rec: '', admission: '',
       month: app.dateInZone('Europe/Moscow').slice(0, 7), day: '', period: state.archive === '1' ? 'all' : ''
     }, personal));
     tools.append(reset);
