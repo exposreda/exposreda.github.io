@@ -452,3 +452,27 @@
  if(editions.length>3){const more=el('details');more.append(el('summary','Все предыдущие выставки'));editions.slice(3).forEach(e=>more.append(entry(e)));root.append(more);}
  anchor.before(root);
 })();
+
+
+/* Local change notices for saved exhibitions. */
+(() => {
+ const app=window.Expo064,key='expoSavedEventChanges1';if(!app?.events||!app.savedEvents)return;
+ function mount(){
+ const ids=app.savedEvents();let old={};try{old=JSON.parse(localStorage.getItem(key)||'{}')||{};}catch(e){}
+ const next={},changes=[];
+ for(const e of app.events.filter(e=>ids.includes(e.id))){
+ const fields={'Даты':e.start+' — '+e.end,'Место':[e.city,e.venue].filter(Boolean).join(', '),'Стоимость':e.visitorAdmission?.text||'','Регистрация':typeof e.registration==='string'?e.registration:''};
+ next[e.id]={fields,pending:Array.isArray(old[e.id]?.pending)?old[e.id].pending:[]};
+ if(old[e.id]?.fields)for(const [k,v] of Object.entries(fields)){const prev=old[e.id].fields[k];if(prev!==undefined&&prev!==v){next[e.id].pending=next[e.id].pending.filter(x=>x.label!==k);next[e.id].pending.push({label:k,before:prev,after:v});}}
+ if(next[e.id].pending.length)changes.push(e);
+ }
+ function save(){try{localStorage.setItem(key,JSON.stringify(next));}catch(e){}}save();
+ const host=document.querySelector('#cards');if(!host||typeof cat==='undefined'||!['Пропуск','Сохранённое'].includes(cat))return;
+ host.querySelector('.expo-event-changes')?.remove();if(!changes.length)return;
+ const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
+ const root=el('section');root.className='expo-event-changes';root.append(el('h2','Изменения сохранённых выставок'));
+ for(const e of changes){const a=el('a',e.title);a.href=new URL('exhibitions/'+encodeURIComponent(e.id)+'/',document.baseURI).href;root.append(a);for(const c of next[e.id].pending)root.append(el('p',c.label+': '+(c.before||'не указано')+' → '+(c.after||'не указано')));}
+ const button=el('button','Отметить прочитанным');button.type='button';button.onclick=()=>{for(const e of changes)next[e.id].pending=[];save();root.remove();};root.append(button);host.prepend(root);
+ }
+ if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
+})();
