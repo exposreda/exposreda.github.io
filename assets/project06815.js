@@ -337,3 +337,28 @@
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
 })();
+
+
+/* Local exhibition ROI calculator, based on contribution profit. */
+(() => {
+ const key='expoROI1';let s={budget:0,revenue:0,margin:30,currency:'RUB'};
+ try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x){for(const k of ['budget','revenue','margin'])if(Number.isFinite(x[k])&&x[k]>=0)s[k]=Math.min(k==='margin'?100:1e12,x[k]);if(['RUB','EUR','USD','CNY'].includes(x.currency))s.currency=x.currency;}}catch(e){}
+ function mount(){
+ const event=document.body.dataset.eventId,host=event?document.querySelector('.expo-lead-cost'):document.querySelector('#cards');
+ if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск'))||document.querySelector('.expo-roi'))return;
+ const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
+ const root=el('details');root.className='expo-roi';root.style.cssText='padding:16px;margin:16px 0;border:1px solid currentColor;border-radius:12px';
+ root.append(el('summary','Калькулятор окупаемости выставки (ROI)'));
+ const form=el('div');form.style.cssText='display:grid;gap:12px;margin-top:12px';
+ const cur=el('select');cur.setAttribute('aria-label','Валюта расчёта');for(const c of ['RUB','EUR','USD','CNY']){const o=el('option',c);o.value=c;cur.append(o);}cur.value=s.currency;form.append(cur);
+ const inputs={};
+ for(const [k,label] of [['budget','Полная стоимость участия'],['revenue','Выручка от заказов, связанных с выставкой'],['margin','Маржинальность заказов до выставочных расходов, %']]){
+ const l=el('label',label),n=el('input');l.style.cssText='display:grid;gap:4px';n.type='number';n.min='0';n.max=k==='margin'?'100':'1000000000000';n.step='any';n.value=String(s[k]);inputs[k]=n;l.append(n);form.append(l);n.oninput=()=>{s[k]=Math.min(Number(n.max),Math.max(0,Number(n.value)||0));refresh();};}
+ const out=el('output');out.style.whiteSpace='pre-line';out.setAttribute('aria-live','polite');form.append(out);
+ function refresh(){const fmt=v=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:s.currency}).format(v);const profit=s.revenue*s.margin/100,net=profit-s.budget;out.textContent='Маржинальная прибыль: '+fmt(profit)+'\nРезультат после расходов на выставку: '+fmt(net)+'\nROI: '+(s.budget>0?(100*net/s.budget).toFixed(1)+'%':'—')+'\nВыручка для безубыточности: '+(s.margin>0?fmt(s.budget/(s.margin/100)):'—');try{localStorage.setItem(key,JSON.stringify(s));}catch(e){}}
+ cur.onchange=()=>{s.currency=cur.value;refresh();};
+ const reset=el('button','Очистить расчёт');reset.type='button';reset.onclick=()=>{s.budget=0;s.revenue=0;s.margin=30;for(const k of Object.keys(inputs))inputs[k].value=String(s[k]);refresh();};form.append(reset,el('p','Учитывайте только выручку, относимую к выставке, за выбранный период. Маржинальность учитывает переменные затраты, но не выставочный бюджет. Прогнозные и фактические заказы оценивайте отдельно. Валюта не конвертируется. Данные остаются в браузере.'));
+ root.append(form);if(event)host.after(root);else host.prepend(root);refresh();
+ }
+ if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
+})();
