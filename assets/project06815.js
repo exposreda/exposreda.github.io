@@ -115,3 +115,32 @@
  showArticle=function(...args){const result=previous.apply(this,args);readingTime();return result;};
  if(typeof currentArticle!=='undefined'&&currentArticle!==null)readingTime();
 })();
+
+
+/* Accessible automatic article contents. */
+(() => {
+ if(typeof showArticle!=='function')return;
+ function contents(){
+  const article=document.getElementById('article'),body=article?.querySelector('.article-body');
+  if(!body)return;
+  article.querySelectorAll('.expo-toc').forEach(n=>n.remove());
+  const headings=[...body.querySelectorAll('h2,h3')].filter(h=>h.textContent.trim());
+  if(headings.length<4||body.textContent.trim().split(/\s+/).length<350)return;
+  const nav=document.createElement('nav');nav.className='expo-toc';nav.setAttribute('aria-label','Оглавление статьи');
+  nav.style.cssText='margin:20px 0;padding:16px;border:1px solid currentColor;border-radius:12px;overflow-wrap:anywhere';
+  const details=document.createElement('details');details.open=true;
+  const summary=document.createElement('summary');summary.textContent='Содержание статьи';summary.style.cursor='pointer';details.append(summary);
+  const list=document.createElement('ol');
+  headings.forEach((h,i)=>{
+   const li=document.createElement('li'),a=document.createElement('a');
+   if(!h.id)h.id='expo-heading-'+currentArticle+'-'+i;
+   a.href='#'+encodeURIComponent(h.id);a.textContent=h.textContent.trim();
+   a.style.cssText='color:inherit;text-decoration:underline';
+   li.style.margin='8px 0';if(h.tagName==='H3')li.style.marginInlineStart='16px';
+   a.addEventListener('click',e=>{e.preventDefault();h.setAttribute('tabindex','-1');h.style.scrollMarginTop='100px';h.focus({preventScroll:true});h.scrollIntoView({block:'start'});});
+   li.append(a);list.append(li);
+  });details.append(list);nav.append(details);body.before(nav);
+ }
+ const old=showArticle;showArticle=function(...args){const result=old.apply(this,args);contents();return result;};
+ if(typeof currentArticle!=='undefined'&&currentArticle!==null)contents();
+})();
