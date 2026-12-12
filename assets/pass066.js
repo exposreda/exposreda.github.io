@@ -2,10 +2,12 @@
 (() => {
   const tabs = [
     ['pass','Пропуск','Билеты и приглашения на выставки.'],
-    ['calculator','Калькулятор','Расчёт бюджета и эффективности участия.'],
-    ['checklists','Чек-листы','Подготовка, монтаж, работа на стенде и демонтаж.'],
-    ['templates','Шаблоны','Бюджеты, отчёты, технические задания и медиапланы.'],
-    ['dictionary','Словарь','Термины выставочной индустрии с понятными объяснениями.']
+    ['route','Маршрут','Компании, стенды, встречи и заметки.'],
+    ['calculator','Калькуляторы','Расчёт бюджета и эффективности участия.'],
+    ['checklists','Чек-листы','Подготовка к выставке.'],
+    ['library','Библиотека','Практические материалы ЭКСПОСРЕДЫ.'],
+    ['templates','Шаблоны','Бюджеты, отчёты и технические задания.'],
+    ['dictionary','Словарь','Термины выставочной индустрии.']
   ];
   const previous = render;
   render = function() {
@@ -56,6 +58,10 @@
       window.ExpoDictionary0682.mount(panel);cards.append(panel);
       const active=list.querySelector('[aria-selected="true"]');
       if(active)list.scrollLeft=Math.max(0,active.offsetLeft-list.offsetLeft-16);
+      return;
+    }
+    if (['route','calculator','checklists','library'].includes(selected[0])) {
+      cards.append(panel);
       return;
     }
     const icon = document.createElementNS('http://www.w3.org/2000/svg','svg');
