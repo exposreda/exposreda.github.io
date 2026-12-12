@@ -567,6 +567,16 @@
  for(const [selector,tool] of [[".expo-budget","calculator"],[".expo-lead-cost","calculator"],[".expo-roi","calculator"],[".expo-library","library"],[".expo-pass-checklist","checklists"],[".expo-visit-plan","route"],[".expo-event-changes","pass"]]){
  for(const node of cards.querySelectorAll(selector)){if(tab!==tool)node.remove();else panel.append(node);}
  }
+ if(tab==='calculator'){
+ const grid=document.createElement('div');grid.className='expo-calculator-grid';grid.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;align-items:start;width:100%;max-width:1180px;margin:0 auto;box-sizing:border-box';
+ for(const node of panel.querySelectorAll('.expo-budget,.expo-lead-cost,.expo-roi')){
+ node.style.margin='0';node.style.minWidth='0';node.style.width='100%';node.style.boxSizing='border-box';
+ for(const field of node.querySelectorAll('input,select,output')){field.style.minWidth='0';field.style.maxWidth='100%';field.style.boxSizing='border-box';}
+ for(const output of node.querySelectorAll('output')){output.style.overflowWrap='anywhere';output.style.fontSize='1em';}
+ grid.append(node);
+ }
+ panel.append(grid);
+ }
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);organize();return result;};}organize();
 })();
