@@ -476,3 +476,40 @@
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
 })();
+
+
+/* Personal exhibition visit planner, local only. */
+(() => {
+ const app=window.Expo064,key='expoVisitPlan1';if(!app?.events)return;
+ const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
+ function mount(){
+ const cards=document.querySelector('#cards'),eventId=document.body.dataset.eventId;
+ const host=eventId?document.querySelector('#related-section064'):cards;
+ if(!host||(!eventId&&!(typeof cat!=='undefined'&&cat==='Пропуск')))return;
+ if(document.querySelector('.expo-visit-plan'))return;
+ let data={};try{data=JSON.parse(localStorage.getItem(key)||'{}')||{};}catch(e){}
+ const root=el('section');root.className='expo-visit-plan event-section064';root.append(el('h2','Мой маршрут'));
+ const select=el('select');select.setAttribute('aria-label','Выставка');
+ select.add(new Option('Выберите выставку',''));
+ for(const e of app.events)select.add(new Option(e.title,e.id));
+ select.value=eventId||'';root.append(select);
+ const body=el('div');root.append(body);
+ function save(){try{localStorage.setItem(key,JSON.stringify(data));return true;}catch(e){return false;}}
+ function draw(){
+ body.replaceChildren();const id=select.value;if(!id)return;
+ const rows=Array.isArray(data[id])?data[id]:(data[id]=[]);
+ const status=el('p');status.setAttribute('role','status');
+ const persist=()=>{status.textContent=save()?'Сохранено на устройстве':'Не удалось сохранить в браузере';};
+ const fields=[['company','Компания'],['stand','Номер стенда'],['time','Время встречи'],['notes','Заметки']];
+ const form=el('form');const inputs={};
+ for(const [k,label] of fields){const l=el('label',label+' '),i=el(k==='notes'?'textarea':'input');if(k==='time')i.type='datetime-local';if(k==='company')i.required=true;i.maxLength=k==='notes'?2000:200;l.append(i);form.append(l);inputs[k]=i;}
+ const add=el('button','Добавить в маршрут');add.type='submit';form.append(add);
+ form.onsubmit=ev=>{ev.preventDefault();if(!inputs.company.value.trim())return;rows.push({...Object.fromEntries(fields.map(([k])=>[k,inputs[k].value.trim()])),done:false});const ok=save();draw();body.querySelector('[role=status]').textContent=ok?'Сохранено на устройстве':'Не удалось сохранить в браузере';};
+ body.append(form,el('p','Посещено: '+rows.filter(x=>x.done).length+' из '+rows.length));
+ rows.forEach((row,index)=>{const item=el('div');item.style.cssText='padding:12px 0;border-bottom:1px solid currentColor';const check=el('input');check.type='checkbox';check.checked=!!row.done;const label=el('label');label.append(check,document.createTextNode(' '+row.company));item.append(label);for(const [k,title] of fields.slice(1))if(row[k])item.append(el('p',title+': '+row[k]));check.onchange=()=>{row.done=check.checked;save();draw();};const remove=el('button','Удалить');remove.type='button';remove.onclick=()=>{if(confirm('Удалить запись маршрута?')){rows.splice(index,1);save();draw();}};item.append(remove);body.append(item);});
+ const exportBtn=el('button','Скачать маршрут (.txt)');exportBtn.type='button';exportBtn.disabled=!rows.length;exportBtn.onclick=()=>{const title=app.events.find(e=>e.id===id)?.title||id;const content=[title,...rows.map(x=>[x.done?'[x]':'[ ]',x.company,x.stand&&'Стенд: '+x.stand,x.time,x.notes].filter(Boolean).join(' · '))].join('\n\n');const url=URL.createObjectURL(new Blob([content],{type:'text/plain;charset=utf-8'}));const a=el('a');a.href=url;a.download='EXPOSREDA-route-'+id+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};body.append(exportBtn,status);
+ }
+ select.onchange=draw;draw();if(eventId)host.before(root);else host.append(root);
+ }
+ if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
+})();
