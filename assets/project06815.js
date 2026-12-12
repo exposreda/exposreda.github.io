@@ -195,3 +195,22 @@
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);display();return result;};}
  display();
 })();
+
+
+/* Editorial error reporting via user-initiated email. */
+(() => {
+ function report(){
+  const article=document.querySelector('#article:not(.hidden)');
+  const event=document.body.dataset.eventId;
+  const host=article|| (event?document.querySelector('main'):null);
+  if(!host)return;
+  host.querySelectorAll('.expo-report-error').forEach(n=>n.remove());
+  const p=document.createElement('p');p.className='expo-report-error muted';p.style.margin='20px 0';
+  const a=document.createElement('a');a.textContent='Сообщить об ошибке';a.style.color='inherit';
+  const title=host.querySelector('h1')?.textContent||document.title;
+  a.href='mailto:Vv.navozov@gmail.com?subject='+encodeURIComponent('ЭКСПОСРЕДА: сообщение об ошибке')+'&body='+encodeURIComponent('Материал: '+title+'\nСтраница: '+location.href+'\n\nОписание ошибки:\n');
+  p.append(a);const anchor=article?.querySelector('.related');if(anchor)anchor.before(p);else host.append(p);
+ }
+ if(typeof showArticle==='function'){const old=showArticle;showArticle=function(...args){const result=old.apply(this,args);report();return result;};}
+ report();
+})();
