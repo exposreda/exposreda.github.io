@@ -144,3 +144,27 @@
  const old=showArticle;showArticle=function(...args){const result=old.apply(this,args);contents();return result;};
  if(typeof currentArticle!=='undefined'&&currentArticle!==null)contents();
 })();
+
+
+/* Reader-controlled article font size, stored locally. */
+(() => {
+ if(typeof showArticle!=='function')return;
+ const key='expoArticleFontSize';
+ function controls(){
+  const article=document.getElementById('article'),body=article?.querySelector('.article-body');
+  if(!body)return;
+  article.querySelectorAll('.expo-font-controls').forEach(n=>n.remove());
+  let level=0;try{level=Number(localStorage.getItem(key))||0;}catch(e){}
+  if(![-1,0,1,2].includes(level))level=0;
+  const base=[...body.querySelectorAll('p,li,h2,h3,blockquote')].map(n=>({n,size:parseFloat(getComputedStyle(n).fontSize),original:n.style.fontSize}));
+  const row=document.createElement('div');row.className='expo-font-controls';row.setAttribute('role','group');row.setAttribute('aria-label','Размер текста статьи');row.style.cssText='display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0';
+  const label=document.createElement('span');label.textContent='Размер текста';row.append(label);
+  const buttons=[];
+  function apply(){for(const {n,size,original} of base)n.style.fontSize=level===0?original:(size*[0.9,1,1.15,1.3][level+1])+'px';for(const [b,v] of buttons)b.setAttribute('aria-pressed',String(level===v));try{localStorage.setItem(key,String(level));}catch(e){}}
+  for(const [v,t,desc] of [[-1,'А−','Меньше'],[0,'А','Обычный'],[1,'А+','Крупнее'],[2,'А++','Очень крупный']]){const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-label',desc);b.style.cssText='min-height:44px;min-width:44px';b.addEventListener('click',()=>{level=v;apply();});buttons.push([b,v]);row.append(b);}
+  const style=document.createElement('style');style.textContent='.expo-font-controls button[aria-pressed="true"]{outline:2px solid currentColor;outline-offset:-3px;font-weight:700}';row.append(style);
+  const toc=article.querySelector('.expo-toc');(toc||body).before(row);apply();
+ }
+ const old=showArticle;showArticle=function(...args){const result=old.apply(this,args);controls();return result;};
+ if(typeof currentArticle!=='undefined'&&currentArticle!==null)controls();
+})();
