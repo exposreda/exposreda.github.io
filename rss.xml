@@ -3,7 +3,7 @@
   <channel>
     <title>ЭКСПОСРЕДА: Новости EXPO</title>
     <link>https://exposreda.ru/</link>
-    <description>Актуальные новости выставочной индустрии</description>
+    <description>Новости выставочной индустрии</description>
     <language>ru</language>
     <item>
       <title>UFI обозначила пять ориентиров для выставочной отрасли на 2027 год</title>
@@ -11,6 +11,7 @@
       <guid>https://exposreda.ru/articles/34/</guid>
       <pubDate>Tue, 08 Dec 2026 13:00:00 +0300</pubDate>
       <description>В публикации от 7 декабря UFI собрала мнения выпускников программы Next Generation Leadership. В центре внимания — прикладное использование ИИ, результат участия и ценность личных встреч.</description>
+      <category>Новости EXPO</category>
       <yandex:full-text>В публикации от 7 декабря UFI собрала мнения выпускников программы Next Generation Leadership. В центре внимания — прикладное использование ИИ, результат участия и ценность личных встреч.
 
 Что опубликовано
