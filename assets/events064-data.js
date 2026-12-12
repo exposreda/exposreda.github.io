@@ -3369,6 +3369,52 @@ window.Expo064 = {
       "organizerSearch": "ITE Group",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
       "closingTime": ""
+    },
+    {
+      "id": "canada-gateway-expo-2027",
+      "title": "Canada Gateway Expo 2027",
+      "start": "2027-05-20",
+      "end": "2027-05-20",
+      "country": "Канада",
+      "city": "Торонто",
+      "venue": "Ontario Investment and Trade Centre",
+      "topic": "Торговля и инвестиции",
+      "url": "https://canadagatewayexpo.ca/",
+      "desc": "Международное мероприятие, посвящённое торговле и инвестициям.",
+      "venueId": "ontario-investment-trade-centre",
+      "organizerIds": [
+        "world-trade-developers"
+      ],
+      "timezone": "America/Toronto",
+      "address": "Торонто, Канада",
+      "venueUrl": "https://canadagatewayexpo.ca/",
+      "cover": "assets/events/canada-gateway-expo-2027.svg",
+      "poster": "",
+      "ics": "exhibitions/canada-gateway-expo-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт мероприятия",
+          "url": "https://canadagatewayexpo.ca/"
+        }
+      ],
+      "checkedAt": "2026-12-12",
+      "summary": "Международное мероприятие, посвящённое торговле и инвестициям.",
+      "description": [
+        "Международное мероприятие, посвящённое торговле и инвестициям."
+      ],
+      "themes": [],
+      "audience": "",
+      "focus": "",
+      "registration": "https://canadagatewayexpo.ca/",
+      "registrationNote": "Условия участия уточняйте у организатора.",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "canada-gateway-expo-2027",
+      "organizerSearch": "World Trade Developers Inc.",
+      "coverCaption": "Редакционная афиша ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "closingTime": ""
     }
   ],
   "organizers": [
@@ -3657,6 +3703,16 @@ window.Expo064 = {
         "https://www.cemat-russia.ru/company/company-info/"
       ],
       "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "world-trade-developers",
+      "name": "World Trade Developers Inc.",
+      "website": "https://canadagatewayexpo.ca/",
+      "description": "Организатор Canada Gateway Expo 2027.",
+      "sources": [
+        "https://canadagatewayexpo.ca/"
+      ],
+      "checkedAt": "2026-12-12"
     }
   ],
   "venues": [
@@ -3758,6 +3814,15 @@ window.Expo064 = {
       "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
       "url": "https://www.expoforum.ru/",
       "timezone": "Europe/Moscow"
+    },
+    {
+      "id": "ontario-investment-trade-centre",
+      "name": "Ontario Investment and Trade Centre",
+      "city": "Торонто",
+      "country": "Канада",
+      "address": "Торонто, Канада",
+      "url": "https://canadagatewayexpo.ca/",
+      "timezone": "America/Toronto"
     }
   ]
 };

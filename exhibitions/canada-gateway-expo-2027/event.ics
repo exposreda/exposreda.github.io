@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+BEGIN:VEVENT
+DTSTAMP:20261212T000000Z
+UID:canada-gateway-expo-2027@exposreda.ru
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Canada Gateway Expo 2027
+LOCATION:Ontario Investment and Trade Centre
+URL:https://exposreda.ru/exhibitions/canada-gateway-expo-2027/
+END:VEVENT
+END:VCALENDAR
