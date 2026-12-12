@@ -230,3 +230,19 @@
  const note=document.createElement('p');note.className='small064';note.textContent='Статистика участников, посетителей и площади публикуется только при наличии подтверждённых данных.';section.append(note);
  anchor.after(section);
 })();
+
+
+/* Display recorded editorial verification date. */
+(() => {
+ const e=window.Expo064?.events?.find(x=>x.id===document.body.dataset.eventId);
+ const host=document.querySelector('.expo-passport')||document.querySelector('.event-heading064');
+ if(!e||!host||host.querySelector('.expo-checked-date'))return;
+ const p=document.createElement('p');p.className='small064 expo-checked-date';
+ const date=e.checkedAt;
+ if(typeof date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(date)&&Number.isFinite(Date.parse(date))&&new Date(date).toISOString().slice(0,10)===date){
+  p.append('Последняя проверка информации редакцией: ');
+  const t=document.createElement('time');t.dateTime=date;t.textContent=date.split('-').reverse().join('.');p.append(t);
+ }else p.textContent='Дата последней проверки редакцией не указана.';
+ p.append(' · Перед поездкой уточните актуальные сведения у организатора.');
+ host.append(p);
+})();
