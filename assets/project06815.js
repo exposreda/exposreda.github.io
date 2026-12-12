@@ -225,9 +225,10 @@
  const h=document.createElement('h2');h.textContent='Паспорт выставки';section.append(h);
  const dl=document.createElement('dl');dl.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:0';
  function field(label,value){if(!value)return;const box=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dt.style.cssText='font-size:.85em;opacity:.8';dd.textContent=value;dd.style.cssText='margin:4px 0 0;font-weight:600;overflow-wrap:anywhere';box.append(dt,dd);dl.append(box);}
- field('Даты',app.dateRange(e.start,e.end));field('Страна и город',[e.country,e.city].filter(Boolean).join(', '));field('Площадка',e.venue);field('Тематика',e.topic);field('Организатор',document.querySelector('.event-org064')?.textContent.replace(/^Организатор\s*·\s*/,'').trim());field('Аудитория',e.audience);field('Возрастное ограничение',e.age);
+ const existing=document.querySelector('main')?.innerText||'';
+ for(const [label,value] of [['Аудитория',e.audience],['Возрастное ограничение',e.age]])if(value&&!existing.includes(String(value)))field(label,value);
+ if(!dl.children.length)return;
  section.append(dl);
- const note=document.createElement('p');note.className='small064';note.textContent='Статистика участников, посетителей и площади публикуется только при наличии подтверждённых данных.';section.append(note);
  anchor.after(section);
 })();
 
@@ -235,8 +236,8 @@
 /* Display recorded editorial verification date. */
 (() => {
  const e=window.Expo064?.events?.find(x=>x.id===document.body.dataset.eventId);
- const host=document.querySelector('.expo-passport')||document.querySelector('.event-heading064');
- if(!e||!host||host.querySelector('.expo-checked-date'))return;
+ const host=document.querySelector('.sources064')||document.querySelector('.event-heading064');
+ if(!e||!host||host.querySelector('.expo-checked-date')||/Проверено\s+\d{2}\.\d{2}\.\d{4}/i.test(host.textContent))return;
  const p=document.createElement('p');p.className='small064 expo-checked-date';
  const date=e.checkedAt;
  if(typeof date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(date)&&Number.isFinite(Date.parse(date))&&new Date(date).toISOString().slice(0,10)===date){
@@ -258,7 +259,7 @@
  function mount(){
   document.querySelectorAll('.expo-compare').forEach(n=>n.remove());
   const id=document.body.dataset.eventId;
-  const host=id?document.querySelector('.expo-passport'):document.querySelector('.calendar064');
+  const host=id?(document.querySelector('.expo-passport')||document.querySelector('.event-cover064')):document.querySelector('.calendar064');
   if(!host)return;
   const section=el('section');section.className='expo-compare';section.style.cssText='margin:16px 0;padding:12px;border:1px solid currentColor;border-radius:12px';
   section.append(el('h2','Сравнение выставок'));
@@ -291,7 +292,7 @@
  try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x&&Array.isArray(x.costs)&&x.costs.length===fields.length)state={currency:['RUB','EUR','USD','CNY'].includes(x.currency)?x.currency:'RUB',reserve:Math.min(100,Math.max(0,Number(x.reserve)||0)),costs:x.costs.map(v=>Math.max(0,Number(v)||0))};}catch(e){}
  function mount(){
   const event=document.body.dataset.eventId;
-  const host=event?document.querySelector('.expo-passport'):document.querySelector('#cards');
+  const host=event?(document.querySelector('.expo-passport')||document.querySelector('.event-cover064')):document.querySelector('#cards');
   if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск')))return;
   if(document.querySelector('.expo-budget'))return;
   const root=document.createElement('details');root.className='expo-budget';root.style.cssText='padding:16px;margin:16px 0;border:1px solid currentColor;border-radius:12px';
