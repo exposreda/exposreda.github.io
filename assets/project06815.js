@@ -92,3 +92,26 @@
  if(typeof showArticle==='function'){const old=showArticle;showArticle=function(...args){const result=old.apply(this,args);article();return result;};if(typeof currentArticle!=='undefined'&&currentArticle!==null)article();}
  else if(document.body.dataset.eventId){if(typeof published055==='function')eventPage();else{const script=make('script');script.src=new URL('assets/editorial055.js?v=20261212links1',rootURL).href;script.onload=eventPage;document.head.append(script);}}
 })();
+
+
+/* Reading time: editorial body only, 200 words/minute. */
+(() => {
+ if(typeof showArticle!=='function')return;
+ function readingTime(){
+  const article=document.getElementById('article');
+  const body=article?.querySelector('.article-body');
+  if(!body)return;
+  article.querySelectorAll('.expo-reading-time').forEach(n=>n.remove());
+  const words=(body.textContent.match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)||[]).length;
+  if(!words)return;
+  const label=document.createElement('span');
+  label.className='expo-reading-time';
+  label.textContent=' · '+Math.max(1,Math.ceil(words/200))+' мин чтения';
+  const meta=article.querySelector('h1 + .muted');
+  if(meta)meta.append(label);
+  else {const p=document.createElement('p');p.className='muted expo-reading-time';p.textContent=label.textContent.slice(3);body.before(p);}
+ }
+ const previous=showArticle;
+ showArticle=function(...args){const result=previous.apply(this,args);readingTime();return result;};
+ if(typeof currentArticle!=='undefined'&&currentArticle!==null)readingTime();
+})();
