@@ -1,0 +1,53 @@
+name: Convert new exhibition covers to WebP
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/events/*.png'
+      - 'assets/events/*.jpg'
+      - '.github/workflows/cover-webp.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cover-webp
+  cancel-in-progress: false
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - name: Convert covers without replacing originals
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageOps
+          for p in Path('assets/events').iterdir():
+              if p.suffix.lower() not in ('.png', '.jpg') or p.name == 'media-publisher-test.png':
+                  continue
+              out = p.with_suffix('.webp')
+              if out.exists():
+                  continue
+              with Image.open(p) as im:
+                  im = ImageOps.exif_transpose(im).convert('RGB')
+                  if abs(im.width / im.height - 16/9) > 0.02:
+                      continue
+                  im = im.resize((1920,1080), Image.Resampling.LANCZOS)
+                  im.save(out, 'WEBP', quality=85, method=6)
+              print(p, out, p.stat().st_size, out.stat().st_size)
+          PY
+      - name: Save converted covers
+        run: |
+          git config user.name "exposreda-media[bot]"
+          git config user.email "exposreda-media[bot]@users.noreply.github.com"
+          git add -- 'assets/events/*.webp'
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Generate WebP exhibition covers"
+          git pull --rebase origin main
+          git push origin HEAD:main
