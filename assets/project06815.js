@@ -362,3 +362,23 @@
  }
  if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
 })();
+
+
+/* EXPO knowledge library using existing editorial publications. */
+(() => {
+ const groups=[['Подготовка к выставке',[12,17,26,27,29,30,35,47]],['Работа на стенде',[8,10,11,13,20,28,31,32,36,37,45,49,50]],['Аналитика и эффективность',[9,15,18,19,21,22,43,46,48,51]],['Архитектура и история',[14,23,24,25,38,40,41,42,44,52,53,54,55]]];
+ function mount(){
+ const host=document.querySelector('#cards');
+ if(!host||typeof cat==='undefined'||cat!=='Пропуск'||typeof published055!=='function'||document.querySelector('.expo-library'))return;
+ const root=document.createElement('section');root.className='expo-library';root.style.cssText='padding:16px;margin:16px 0;border:1px solid currentColor;border-radius:12px';
+ const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
+ root.append(el('h2','Библиотека EXPO'),el('p','Бесплатные практические материалы ЭКСПОСРЕДЫ.'));
+ const pubs=published055().filter(p=>p.status==='published');
+ const base=new URL('./',document.baseURI);
+ for(const [name,ids] of groups){const items=ids.map(id=>pubs.find(p=>Number(p.id)===id)).filter(Boolean);if(!items.length)continue;
+ const d=el('details');d.style.margin='12px 0';d.append(el('summary',name+' · '+items.length));const ul=el('ul');
+ for(const p of items){const li=el('li'),a=el('a',p.title);a.href=new URL('articles/'+p.id+'/',base).href;li.append(a);ul.append(li);}d.append(ul);root.append(d);}
+ host.prepend(root);
+ }
+ if(typeof render==='function'){const old=render;render=function(...args){const result=old.apply(this,args);mount();return result;};}mount();
+})();
