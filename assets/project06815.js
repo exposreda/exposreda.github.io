@@ -233,6 +233,25 @@
  const dd=dl.lastElementChild?.querySelector('dd');
  if(dd){const link=document.createElement('a');link.href=admission.source;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Условия и цены организатора';link.style.cssText='display:block;font-size:.85em;font-weight:400;margin-top:4px';dd.append(link);}
  }
+ const stats=e.exhibitionStats;
+ if(Array.isArray(stats)){
+ const labels={exhibitors:'Экспоненты',visitors:'Посетители',countries:'Страны-участницы',areaM2:'Выставочная площадь'};
+ for(const record of stats){
+ if(!record||!Number.isInteger(record.year)||record.year<1800||record.year>Number(e.start?.slice(0,4))||typeof record.source!=='string'||!/^https?:\/\//i.test(record.source))continue;
+ for(const [k,label] of Object.entries(labels)){
+ const v=record[k];if(!Number.isFinite(v)||v<=0)continue;
+ field(label+' · '+record.year,new Intl.NumberFormat('ru-RU').format(v)+(k==='areaM2'?' м²':''));
+ const dd=dl.lastElementChild.querySelector('dd'),a=document.createElement('a');a.href=record.source;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Источник';a.style.cssText='display:block;font-size:.85em;font-weight:400';dd.append(a);
+ }
+ }
+ }
+ const profile=e.exhibitionProfile;
+ if(profile&&typeof profile.source==='string'&&/^https?:\/\//i.test(profile.source)){
+ for(const [label,value] of [['Периодичность',profile.frequency],['Год основания',Number.isInteger(profile.foundedYear)&&profile.foundedYear>=1800&&profile.foundedYear<=Number(e.start?.slice(0,4))?String(profile.foundedYear):'']]){
+ if(typeof value!=='string'||!value.trim()||existing.includes(value))continue;
+ field(label,value);const a=document.createElement('a');a.href=profile.source;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Источник';a.style.cssText='display:block;font-size:.85em;font-weight:400';dl.lastElementChild.querySelector('dd').append(a);
+ }
+ }
  if(!dl.children.length)return;
  section.append(dl);
  anchor.after(section);
