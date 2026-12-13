@@ -1140,6 +1140,7 @@ window.Expo064 = {
     },
     {
       "id": "airvent-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":213,"visitors":9666,"visitorType":"unique","exhibitionArea":16400,"countries":7,"sourceUrl":"https://storage.yandexcloud.net/media.ite.group/airventmoscow.ru/files/AV27_booklet_ru_web.pdf#page=2"},
       "title": "AIRVent 2027",
       "start": "2027-02-01",
       "end": "2027-02-04",
@@ -1233,6 +1234,7 @@ window.Expo064 = {
     },
     {
       "id": "transrussia-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":553,"visitors":27228,"visitorType":"unique","countries":17,"sourceUrl":"https://transrussia.ru/ru/media/news/2026/may/13/itogi-transrussia-2026/","visitorSourceUrl":"https://transrussia.ru/ru/media/news/2026/july/29/posetiteli-transrussia-2026/","scope":"TransRussia | SkladTech"},
       "title": "TransRussia 2027",
       "start": "2027-03-16",
       "end": "2027-03-18",
