@@ -109,7 +109,7 @@
       for (const [label,value] of [['Экспоненты',stats.exhibitors],[stats.visitorType==='visits'?'Посещения':'Посетители',stats.visitors],['Площадь экспозиции, м²',stats.exhibitionArea],['Площадь павильонов, м²',stats.pavilionArea],['Страны-участницы',stats.countries]]) {
         const cell=document.createElement('div');cell.style.cssText='padding:14px;border:1px solid rgba(128,128,128,.3);border-radius:12px;min-width:0';
         const number=document.createElement('strong');number.style.cssText='display:block;font-size:1.5em;color:#1464ed';
-        number.textContent=stats.year && Number.isFinite(value) && value>=0 ? new Intl.NumberFormat('ru-RU').format(value):'—';
+        number.textContent=stats.year && Number.isFinite(value) && value>=0 ? (stats.lowerBounds?.includes(label === 'Экспоненты' ? 'exhibitors' : label === 'Посетители' || label === 'Посещения' ? 'visitors' : '') ? 'Более ' : '') + new Intl.NumberFormat('ru-RU').format(value):'—';
         const caption=document.createElement('span');caption.textContent=label;cell.append(number,caption);grid.append(cell);
       }
       const note=document.createElement('p');note.className='small064';note.textContent='— нет подтверждённых официальных данных в базе.';
