@@ -887,6 +887,7 @@ window.Expo064 = {
     },
     {
       "id": "rosupack-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":952,"visitors":28888,"visitorType":"unique","countries":12,"visits":36617,"visitorCountries":46,"halls":6,"scope":"RosUpack и Printech","sourceUrl":"https://rosupack.com/ru/media/news/2026/august/14/itogi-rosupack-2026-otchyot-i-cifry/"},
       "title": "RosUpack 2027",
       "start": "2027-06-15",
       "end": "2027-06-18",
