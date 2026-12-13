@@ -1752,6 +1752,2372 @@ window.ExpoDictionaryData0682 = {
         "lead",
         "follow-up"
       ]
+    },
+    {
+      "id": "public-show",
+      "term": "Потребительская выставка",
+      "category": "Участие",
+      "definition": "Мероприятие для широкой публики, где компании представляют товары конечным покупателям.",
+      "example": "Посетители выбирают товары для дома.",
+      "aliases": [
+        "public show"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "expo-fair",
+      "term": "Ярмарка",
+      "category": "Участие",
+      "definition": "Мероприятие с демонстрацией и продажей товаров.",
+      "example": "Мастера продают изделия на ярмарке.",
+      "aliases": [
+        "expo fair"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "world-expo",
+      "term": "Всемирная выставка",
+      "category": "Участие",
+      "definition": "Международная выставка под эгидой BIE, посвящённая глобальной теме.",
+      "example": "Страны представляют национальные павильоны.",
+      "aliases": [
+        "world expo"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "specialized-expo",
+      "term": "Специализированная выставка BIE",
+      "category": "Участие",
+      "definition": "Международная выставка признанного BIE формата с определённой темой.",
+      "example": "Павильоны посвящены энергетике.",
+      "aliases": [
+        "specialized expo"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "open-day",
+      "term": "День открытых дверей",
+      "category": "Участие",
+      "definition": "Посещение организации в специально выделенное время.",
+      "example": "Завод показывает производство партнёрам.",
+      "aliases": [
+        "open day"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "symposium",
+      "term": "Симпозиум",
+      "category": "Участие",
+      "definition": "Встреча специалистов для обсуждения научной или профессиональной темы.",
+      "example": "Исследователи обсуждают новые материалы.",
+      "aliases": [
+        "symposium"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "workshop",
+      "term": "Практикум",
+      "category": "Участие",
+      "definition": "Занятие с выполнением практических заданий.",
+      "example": "Участники составляют бриф стенда.",
+      "aliases": [
+        "workshop"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "seminar",
+      "term": "Семинар",
+      "category": "Участие",
+      "definition": "Обучающая встреча с обсуждением темы.",
+      "example": "Эксперт объясняет правила регистрации.",
+      "aliases": [
+        "seminar"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "roundtable",
+      "term": "Круглый стол",
+      "category": "Участие",
+      "definition": "Обсуждение с участием нескольких собеседников на равных.",
+      "example": "Организаторы обсуждают доступность.",
+      "aliases": [
+        "roundtable"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "plenary",
+      "term": "Пленарное заседание",
+      "category": "Участие",
+      "definition": "Общая сессия для участников конференции.",
+      "example": "Форум открывается общей дискуссией.",
+      "aliases": [
+        "plenary"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "breakout",
+      "term": "Секционное заседание",
+      "category": "Участие",
+      "definition": "Отдельная тематическая сессия программы.",
+      "example": "Маркетологи переходят в профильную секцию.",
+      "aliases": [
+        "breakout"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "pitch",
+      "term": "Питч-сессия",
+      "category": "Участие",
+      "definition": "Серия коротких презентаций проектов.",
+      "example": "Стартапы представляют решения закупщикам.",
+      "aliases": [
+        "pitch"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "demo-day",
+      "term": "Демо-день",
+      "category": "Участие",
+      "definition": "Мероприятие для демонстрации продуктов или проектов.",
+      "example": "Команды показывают прототипы.",
+      "aliases": [
+        "demo day"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "study-tour",
+      "term": "Профессиональный тур",
+      "category": "Участие",
+      "definition": "Организованное посещение объектов для обмена опытом.",
+      "example": "Делегаты изучают выставочный центр.",
+      "aliases": [
+        "study tour"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "delegation",
+      "term": "Деловая делегация",
+      "category": "Участие",
+      "definition": "Группа представителей организаций, совместно посещающая мероприятие.",
+      "example": "Предприятия региона приезжают на форум.",
+      "aliases": [
+        "delegation"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "trade-mission",
+      "term": "Торговая миссия",
+      "category": "Участие",
+      "definition": "Организованная деловая поездка для развития торговых связей.",
+      "example": "Экспортёры встречаются с импортёрами.",
+      "aliases": [
+        "trade mission"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "buyer",
+      "term": "Закупщик",
+      "category": "Участие",
+      "definition": "Специалист, отвечающий за приобретение товаров или услуг.",
+      "example": "Закупщик сравнивает поставщиков.",
+      "aliases": [
+        "buyer"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "delegate",
+      "term": "Делегат",
+      "category": "Участие",
+      "definition": "Зарегистрированный представитель или участник деловой программы.",
+      "example": "Делегат посещает конгресс.",
+      "aliases": [
+        "delegate"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "chair",
+      "term": "Председатель сессии",
+      "category": "Участие",
+      "definition": "Специалист, руководящий ходом заседания.",
+      "example": "Председатель предоставляет слово докладчикам.",
+      "aliases": [
+        "chair"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "interpreter",
+      "term": "Устный переводчик",
+      "category": "Участие",
+      "definition": "Специалист, переводящий устную речь.",
+      "example": "Переводчик помогает на переговорах.",
+      "aliases": [
+        "interpreter"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "simultaneous",
+      "term": "Синхронный перевод",
+      "category": "Участие",
+      "definition": "Устный перевод почти одновременно с речью выступающего.",
+      "example": "Делегаты слушают перевод в наушниках.",
+      "aliases": [
+        "simultaneous"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "consecutive",
+      "term": "Последовательный перевод",
+      "category": "Участие",
+      "definition": "Устный перевод после фрагментов речи.",
+      "example": "Спикер делает паузы для перевода.",
+      "aliases": [
+        "consecutive"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "pc-o",
+      "term": "Профессиональный организатор конгрессов (PCO)",
+      "category": "Участие",
+      "definition": "Компания или специалист по организации конгрессов.",
+      "example": "PCO координирует регистрацию и программу.",
+      "aliases": [
+        "pc o"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "dmc",
+      "term": "Принимающая компания (DMC)",
+      "category": "Участие",
+      "definition": "Компания, организующая услуги в месте проведения мероприятия.",
+      "example": "DMC обеспечивает трансферы делегатов.",
+      "aliases": [
+        "dmc"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "cvb",
+      "term": "Конгресс-бюро",
+      "category": "Участие",
+      "definition": "Организация, продвигающая территорию как место деловых мероприятий.",
+      "example": "Бюро помогает подобрать площадку.",
+      "aliases": [
+        "cvb"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "venue-tour",
+      "term": "Инспекционный визит",
+      "category": "Участие",
+      "definition": "Предварительное посещение площадки для оценки условий.",
+      "example": "Команда проверяет подъезды и залы.",
+      "aliases": [
+        "venue tour"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "event-edition",
+      "term": "Выпуск выставки",
+      "category": "Участие",
+      "definition": "Конкретное проведение мероприятия определённой серии.",
+      "example": "Выпуск 2027 года имеет собственные даты.",
+      "aliases": [
+        "event edition"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "frequency",
+      "term": "Периодичность выставки",
+      "category": "Участие",
+      "definition": "Интервал между выпусками мероприятия.",
+      "example": "Выставка проходит раз в два года.",
+      "aliases": [
+        "frequency"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "premiere",
+      "term": "Премьерный показ",
+      "category": "Участие",
+      "definition": "Первое публичное представление объекта или продукта.",
+      "example": "Компания впервые показывает станок.",
+      "aliases": [
+        "premiere"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "launch",
+      "term": "Запуск продукта",
+      "category": "Участие",
+      "definition": "Вывод нового продукта на рынок или его официальное представление.",
+      "example": "На стенде объявляют начало продаж.",
+      "aliases": [
+        "launch"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "vip",
+      "term": "VIP-посетитель",
+      "category": "Участие",
+      "definition": "Гость с особым статусом по правилам организатора.",
+      "example": "Гостю предоставляют отдельную регистрацию.",
+      "aliases": [
+        "vip"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "invitation",
+      "term": "Пригласительный билет",
+      "category": "Участие",
+      "definition": "Документ или код для посещения по условиям организатора.",
+      "example": "Экспонент отправляет клиенту приглашение.",
+      "aliases": [
+        "invitation"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "early-bird",
+      "term": "Ранняя регистрация",
+      "category": "Участие",
+      "definition": "Регистрация до установленного раннего срока, иногда по льготной цене.",
+      "example": "Делегат покупает билет заранее.",
+      "aliases": [
+        "early bird"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "walk-in",
+      "term": "Регистрация на месте",
+      "category": "Участие",
+      "definition": "Оформление участия непосредственно на площадке.",
+      "example": "Посетитель получает бейдж у входа.",
+      "aliases": [
+        "walk in"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "waiting-list",
+      "term": "Лист ожидания",
+      "category": "Участие",
+      "definition": "Список желающих занять освободившееся место.",
+      "example": "При отмене записи приглашают следующего.",
+      "aliases": [
+        "waiting list"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "no-show",
+      "term": "Неявка",
+      "category": "Участие",
+      "definition": "Отсутствие зарегистрированного участника на мероприятии или встрече.",
+      "example": "Команда учитывает несостоявшиеся встречи.",
+      "aliases": [
+        "no show"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "capacity",
+      "term": "Вместимость зала",
+      "category": "Участие",
+      "definition": "Допустимое число людей при заданной конфигурации помещения.",
+      "example": "Организатор проверяет лимит мест.",
+      "aliases": [
+        "capacity"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "theatre",
+      "term": "Театральная рассадка",
+      "category": "Участие",
+      "definition": "Ряды кресел, ориентированные на сцену.",
+      "example": "Доклад слушают без рабочих столов.",
+      "aliases": [
+        "theatre"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "classroom",
+      "term": "Учебная рассадка",
+      "category": "Участие",
+      "definition": "Ряды столов и стульев лицом к выступающему.",
+      "example": "Участники делают записи за столами.",
+      "aliases": [
+        "classroom"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "banquet",
+      "term": "Банкетная рассадка",
+      "category": "Участие",
+      "definition": "Размещение гостей за отдельными обеденными столами.",
+      "example": "На ужине используют круглые столы.",
+      "aliases": [
+        "banquet"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "poster-board",
+      "term": "Постерный стенд",
+      "category": "Участие",
+      "definition": "Поверхность для размещения научного или информационного постера.",
+      "example": "Автор закрепляет результаты исследования.",
+      "aliases": [
+        "poster board"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "speaker-ready",
+      "term": "Комната подготовки спикеров",
+      "category": "Участие",
+      "definition": "Помещение для проверки презентаций и подготовки выступающих.",
+      "example": "Докладчик проверяет слайды.",
+      "aliases": [
+        "speaker ready"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "green-room",
+      "term": "Комната ожидания выступающих",
+      "category": "Участие",
+      "definition": "Помещение для ожидания выхода на сцену.",
+      "example": "Спикеры ожидают начала сессии.",
+      "aliases": [
+        "green room"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "event-app",
+      "term": "Приложение мероприятия",
+      "category": "Участие",
+      "definition": "Цифровой сервис с программой и функциями для участников.",
+      "example": "Посетитель сохраняет расписание.",
+      "aliases": [
+        "event app"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "term": "Доступность мероприятия",
+      "category": "Участие",
+      "definition": "Условия равноправного использования пространства и информации людьми с разными потребностями.",
+      "example": "Организатор предусматривает доступные маршруты.",
+      "aliases": [
+        "accessibility"
+      ],
+      "related": [
+        "exhibitor"
+      ]
+    },
+    {
+      "id": "system-stand",
+      "term": "Системная застройка",
+      "category": "Стенд",
+      "definition": "Стенд из совместимых типовых элементов.",
+      "example": "Монтажники собирают каркас из модулей.",
+      "aliases": [
+        "system stand"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "carpentry",
+      "term": "Столярная застройка",
+      "category": "Стенд",
+      "definition": "Изготовление элементов стенда из древесных и листовых материалов.",
+      "example": "Мастерская выпускает индивидуальные панели.",
+      "aliases": [
+        "carpentry"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "profile",
+      "term": "Монтажный профиль",
+      "category": "Стенд",
+      "definition": "Элемент каркаса для соединения деталей конструкции.",
+      "example": "Панели закрепляют в профиле.",
+      "aliases": [
+        "profile"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "infill",
+      "term": "Заполняющая панель",
+      "category": "Стенд",
+      "definition": "Панель, устанавливаемая между элементами каркаса.",
+      "example": "Белая панель закрывает секцию стены.",
+      "aliases": [
+        "infill"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "seg",
+      "term": "Текстильная графика SEG",
+      "category": "Стенд",
+      "definition": "Тканевая графика с силиконовой кромкой для установки в профиль.",
+      "example": "Изображение натягивают в раме.",
+      "aliases": [
+        "seg"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "backwall",
+      "term": "Задняя стенка стенда",
+      "category": "Стенд",
+      "definition": "Основная ограждающая поверхность позади экспозиции.",
+      "example": "На стенке размещают логотип.",
+      "aliases": [
+        "backwall"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "partition",
+      "term": "Перегородка",
+      "category": "Стенд",
+      "definition": "Элемент разделения пространства.",
+      "example": "Перегородка отделяет переговорную.",
+      "aliases": [
+        "partition"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "podium",
+      "term": "Подиум стенда",
+      "category": "Стенд",
+      "definition": "Приподнятая платформа для экспозиции или оборудования.",
+      "example": "Станок устанавливают на подиум.",
+      "aliases": [
+        "podium"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "ramp",
+      "term": "Пандус",
+      "category": "Стенд",
+      "definition": "Наклонная поверхность для преодоления перепада высот.",
+      "example": "Пандус обеспечивает доступ на подиум.",
+      "aliases": [
+        "ramp"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "floor-covering",
+      "term": "Напольное покрытие",
+      "category": "Стенд",
+      "definition": "Материал отделки пола стенда.",
+      "example": "Команда выбирает ковролин.",
+      "aliases": [
+        "floor covering"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "cable-cover",
+      "term": "Кабельный трап",
+      "category": "Стенд",
+      "definition": "Защитный элемент для кабелей в зоне прохода.",
+      "example": "Трап закрывает провод питания.",
+      "aliases": [
+        "cable cover"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "skirting",
+      "term": "Плинтус",
+      "category": "Стенд",
+      "definition": "Деталь отделки стыка пола и стены.",
+      "example": "Плинтус скрывает край покрытия.",
+      "aliases": [
+        "skirting"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "counter",
+      "term": "Промостойка",
+      "category": "Стенд",
+      "definition": "Стойка для общения с посетителями и презентации материалов.",
+      "example": "Сотрудник выдаёт буклеты.",
+      "aliases": [
+        "counter"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "showcase",
+      "term": "Витрина",
+      "category": "Стенд",
+      "definition": "Конструкция для обозрения и защиты экспонатов.",
+      "example": "Образцы размещают под стеклом.",
+      "aliases": [
+        "showcase"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "display-plinth",
+      "term": "Демонстрационная тумба",
+      "category": "Стенд",
+      "definition": "Опора для представления экспоната.",
+      "example": "На тумбе показывают прибор.",
+      "aliases": [
+        "display plinth"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "brochure-rack",
+      "term": "Буклетница",
+      "category": "Стенд",
+      "definition": "Держатель печатных материалов.",
+      "example": "Посетители берут каталоги.",
+      "aliases": [
+        "brochure rack"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "banner-stand",
+      "term": "Ролл-ап",
+      "category": "Стенд",
+      "definition": "Переносная конструкция с выдвижным графическим полотном.",
+      "example": "Ролл-ап ставят у переговорной.",
+      "aliases": [
+        "banner stand"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "pop-up",
+      "term": "Поп-ап стенд",
+      "category": "Стенд",
+      "definition": "Переносная складная демонстрационная конструкция.",
+      "example": "Команда разворачивает фон презентации.",
+      "aliases": [
+        "pop up"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "signage",
+      "term": "Информационные указатели",
+      "category": "Стенд",
+      "definition": "Таблички и знаки для передачи информации и навигации.",
+      "example": "Стрелка показывает вход в зал.",
+      "aliases": [
+        "signage"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "graphic-file",
+      "term": "Печатный макет",
+      "category": "Стенд",
+      "definition": "Цифровой файл, подготовленный для печати.",
+      "example": "Дизайнер передаёт макет подрядчику.",
+      "aliases": [
+        "graphic file"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "bleed",
+      "term": "Вылеты под обрез",
+      "category": "Стенд",
+      "definition": "Продолжение изображения за границы конечного формата.",
+      "example": "Фон продлевают согласно требованиям типографии.",
+      "aliases": [
+        "bleed"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "safe-zone",
+      "term": "Безопасная зона макета",
+      "category": "Стенд",
+      "definition": "Область внутри макета для важных элементов.",
+      "example": "Логотип отступает от края.",
+      "aliases": [
+        "safe zone"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "proof",
+      "term": "Цветопроба",
+      "category": "Стенд",
+      "definition": "Образец для оценки ожидаемой цветопередачи печати.",
+      "example": "Заказчик согласует оттенок синего.",
+      "aliases": [
+        "proof"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "vinyl",
+      "term": "Самоклеящаяся плёнка",
+      "category": "Стенд",
+      "definition": "Материал с клеевым слоем для нанесения графики.",
+      "example": "Плёнкой оформляют стойку.",
+      "aliases": [
+        "vinyl"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "lamination",
+      "term": "Ламинация",
+      "category": "Стенд",
+      "definition": "Нанесение защитного или декоративного слоя на материал.",
+      "example": "Печатную графику защищают от истирания.",
+      "aliases": [
+        "lamination"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "spotlight",
+      "term": "Акцентный светильник",
+      "category": "Стенд",
+      "definition": "Источник направленного света для выделения объекта.",
+      "example": "Светильник подсвечивает образец.",
+      "aliases": [
+        "spotlight"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "ambient-light",
+      "term": "Общее освещение",
+      "category": "Стенд",
+      "definition": "Освещение пространства в целом.",
+      "example": "Свет равномерно распределяют по стенду.",
+      "aliases": [
+        "ambient light"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "colour-temp",
+      "term": "Цветовая температура",
+      "category": "Стенд",
+      "definition": "Характеристика оттенка белого света в кельвинах.",
+      "example": "Для экспозиции выбирают нейтральный белый свет.",
+      "aliases": [
+        "colour temp"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "cri",
+      "term": "Индекс цветопередачи",
+      "category": "Стенд",
+      "definition": "Показатель качества воспроизведения цветов источником света.",
+      "example": "Светильники подбирают для точной демонстрации оттенков.",
+      "aliases": [
+        "cri"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "dimmer",
+      "term": "Диммер",
+      "category": "Стенд",
+      "definition": "Устройство регулирования яркости совместимого освещения.",
+      "example": "Яркость уменьшают перед показом видео.",
+      "aliases": [
+        "dimmer"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "distribution-board",
+      "term": "Распределительный щит",
+      "category": "Стенд",
+      "definition": "Устройство распределения электрического питания по цепям.",
+      "example": "Электрик подключает согласованные линии.",
+      "aliases": [
+        "distribution board"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "power-rating",
+      "term": "Установленная мощность",
+      "category": "Стенд",
+      "definition": "Суммарная номинальная мощность установленного оборудования.",
+      "example": "Инженер составляет перечень нагрузок.",
+      "aliases": [
+        "power rating"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "three-phase",
+      "term": "Трёхфазное питание",
+      "category": "Стенд",
+      "definition": "Система электроснабжения с тремя фазами переменного тока.",
+      "example": "Подключение станка согласуют с площадкой.",
+      "aliases": [
+        "three phase"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "compressed-air",
+      "term": "Сжатый воздух",
+      "category": "Стенд",
+      "definition": "Воздух под повышенным давлением для работы оборудования.",
+      "example": "Экспонент заказывает пневматическую линию.",
+      "aliases": [
+        "compressed air"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "water-supply",
+      "term": "Водоснабжение стенда",
+      "category": "Стенд",
+      "definition": "Подача воды к оборудованию или санитарной точке.",
+      "example": "Кофейная зона требует подключения.",
+      "aliases": [
+        "water supply"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "drainage",
+      "term": "Водоотведение стенда",
+      "category": "Стенд",
+      "definition": "Организованный отвод использованной воды.",
+      "example": "Подрядчик согласует слив.",
+      "aliases": [
+        "drainage"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "wired-internet",
+      "term": "Проводной интернет",
+      "category": "Стенд",
+      "definition": "Сетевое подключение через кабель.",
+      "example": "Демонстрационный компьютер подключают по Ethernet.",
+      "aliases": [
+        "wired internet"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "wifi",
+      "term": "Беспроводная сеть",
+      "category": "Стенд",
+      "definition": "Локальная сеть с радиодоступом.",
+      "example": "Посетители подключаются к гостевой сети.",
+      "aliases": [
+        "wifi"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "bandwidth",
+      "term": "Пропускная способность канала",
+      "category": "Стенд",
+      "definition": "Объём данных, передаваемый за единицу времени.",
+      "example": "Для трансляции проверяют доступную скорость.",
+      "aliases": [
+        "bandwidth"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "projection",
+      "term": "Проекционная система",
+      "category": "Стенд",
+      "definition": "Комплект оборудования для вывода изображения на поверхность.",
+      "example": "Доклад показывают на экране.",
+      "aliases": [
+        "projection"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "video-wall",
+      "term": "Видеостена",
+      "category": "Стенд",
+      "definition": "Большой экран из нескольких согласованно работающих модулей.",
+      "example": "На видеостене показывают производство.",
+      "aliases": [
+        "video wall"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "pixel-pitch",
+      "term": "Шаг пикселя",
+      "category": "Стенд",
+      "definition": "Расстояние между центрами соседних пикселей LED-экрана.",
+      "example": "Экран подбирают с учётом дистанции просмотра.",
+      "aliases": [
+        "pixel pitch"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "media-player",
+      "term": "Медиаплеер",
+      "category": "Стенд",
+      "definition": "Устройство или программа воспроизведения медиаконтента.",
+      "example": "Ролик запускается по расписанию.",
+      "aliases": [
+        "media player"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "teleprompter",
+      "term": "Телесуфлёр",
+      "category": "Стенд",
+      "definition": "Устройство отображения текста для выступающего.",
+      "example": "Ведущий читает сценарий перед камерой.",
+      "aliases": [
+        "teleprompter"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "soundcheck",
+      "term": "Саундчек",
+      "category": "Стенд",
+      "definition": "Предварительная проверка звуковой системы.",
+      "example": "Техник проверяет микрофоны.",
+      "aliases": [
+        "soundcheck"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "acoustic-panel",
+      "term": "Акустическая панель",
+      "category": "Стенд",
+      "definition": "Элемент для управления отражением или поглощением звука.",
+      "example": "Панели уменьшают эхо переговорной.",
+      "aliases": [
+        "acoustic panel"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "fire-rating",
+      "term": "Пожарные характеристики материала",
+      "category": "Стенд",
+      "definition": "Показатели поведения материала при воздействии огня по применимым нормам.",
+      "example": "Подрядчик предоставляет подтверждающие документы.",
+      "aliases": [
+        "fire rating"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "emergency-exit",
+      "term": "Эвакуационный выход",
+      "category": "Стенд",
+      "definition": "Выход, предусмотренный для безопасной эвакуации.",
+      "example": "Проход к выходу оставляют свободным.",
+      "aliases": [
+        "emergency exit"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "ballast",
+      "term": "Балласт конструкции",
+      "category": "Стенд",
+      "definition": "Дополнительная масса для обеспечения устойчивости по расчёту.",
+      "example": "Инженер определяет необходимый балласт.",
+      "aliases": [
+        "ballast"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "load-point",
+      "term": "Точка подвеса",
+      "category": "Стенд",
+      "definition": "Согласованное место приложения нагрузки к несущей конструкции.",
+      "example": "Площадка утверждает точки подвеса.",
+      "aliases": [
+        "load point"
+      ],
+      "related": [
+        "stand"
+      ]
+    },
+    {
+      "id": "application",
+      "term": "Заявка на участие",
+      "category": "Документы",
+      "definition": "Форма обращения к организатору для оформления участия.",
+      "example": "Компания указывает площадь стенда.",
+      "aliases": [
+        "application"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "contract",
+      "term": "Договор участия",
+      "category": "Документы",
+      "definition": "Соглашение сторон об условиях участия.",
+      "example": "Стороны согласуют услуги и оплату.",
+      "aliases": [
+        "contract"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "offer",
+      "term": "Коммерческое предложение",
+      "category": "Документы",
+      "definition": "Описание предлагаемых услуг и коммерческих условий.",
+      "example": "Подрядчик предлагает застройку.",
+      "aliases": [
+        "offer"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "quotation",
+      "term": "Ценовое предложение",
+      "category": "Документы",
+      "definition": "Расчёт стоимости конкретного набора работ или товаров.",
+      "example": "Поставщик оценивает печать графики.",
+      "aliases": [
+        "quotation"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "tender",
+      "term": "Тендер",
+      "category": "Документы",
+      "definition": "Конкурентная процедура выбора поставщика.",
+      "example": "Компания сравнивает заявки застройщиков.",
+      "aliases": [
+        "tender"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "rfp",
+      "term": "Запрос предложений",
+      "category": "Документы",
+      "definition": "Запрос решений и условий выполнения задачи.",
+      "example": "Заказчик описывает цели стенда.",
+      "aliases": [
+        "rfp"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "rfq",
+      "term": "Запрос котировок",
+      "category": "Документы",
+      "definition": "Запрос цены на определённый объём поставки.",
+      "example": "Команда запрашивает стоимость мебели.",
+      "aliases": [
+        "rfq"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "purchase-order",
+      "term": "Заказ на закупку",
+      "category": "Документы",
+      "definition": "Документ покупателя с согласованными параметрами заказа.",
+      "example": "Отдел закупок оформляет заказ оборудования.",
+      "aliases": [
+        "purchase order"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "invoice",
+      "term": "Счёт на оплату",
+      "category": "Документы",
+      "definition": "Документ с суммой и реквизитами для оплаты.",
+      "example": "Организатор выставляет счёт за площадь.",
+      "aliases": [
+        "invoice"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "deposit",
+      "term": "Аванс",
+      "category": "Документы",
+      "definition": "Платёж до полного исполнения обязательств.",
+      "example": "Компания вносит часть стоимости услуг.",
+      "aliases": [
+        "deposit"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "cancellation",
+      "term": "Условия отмены",
+      "category": "Документы",
+      "definition": "Правила прекращения участия и расчётов при отмене.",
+      "example": "Экспонент изучает сроки возврата.",
+      "aliases": [
+        "cancellation"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "force-majeure",
+      "term": "Форс-мажор",
+      "category": "Документы",
+      "definition": "Обстоятельства непреодолимой силы, оцениваемые по применимому праву и договору.",
+      "example": "Стороны проверяют порядок уведомления.",
+      "aliases": [
+        "force majeure"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "change-order",
+      "term": "Заказ на изменение работ",
+      "category": "Документы",
+      "definition": "Документ согласования изменения объёма или условий работ.",
+      "example": "Заказчик утверждает дополнительную стойку.",
+      "aliases": [
+        "change order"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "bill-of-materials",
+      "term": "Ведомость материалов",
+      "category": "Документы",
+      "definition": "Перечень материалов и их количества.",
+      "example": "Производство рассчитывает панели.",
+      "aliases": [
+        "bill of materials"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "working-drawing",
+      "term": "Рабочий чертёж",
+      "category": "Документы",
+      "definition": "Чертёж с данными для изготовления или монтажа.",
+      "example": "Мастер сверяет размеры деталей.",
+      "aliases": [
+        "working drawing"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "elevation",
+      "term": "Развёртка стенда",
+      "category": "Документы",
+      "definition": "Изображение вертикальной поверхности с размерами и элементами.",
+      "example": "Дизайнер размещает графику на развёртке.",
+      "aliases": [
+        "elevation"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "section-drawing",
+      "term": "Разрез конструкции",
+      "category": "Документы",
+      "definition": "Изображение внутреннего устройства в секущей плоскости.",
+      "example": "Инженер показывает устройство подиума.",
+      "aliases": [
+        "section drawing"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "electrical-plan",
+      "term": "План электрики",
+      "category": "Документы",
+      "definition": "Схема размещения электрических точек и линий.",
+      "example": "На плане отмечают розетки.",
+      "aliases": [
+        "electrical plan"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "rigging-plan",
+      "term": "План подвесов",
+      "category": "Документы",
+      "definition": "Документ расположения подвесных элементов и нагрузок.",
+      "example": "Площадка проверяет проект подвеса.",
+      "aliases": [
+        "rigging plan"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "method-statement",
+      "term": "Описание метода работ",
+      "category": "Документы",
+      "definition": "Документ о порядке и условиях выполнения работ.",
+      "example": "Подрядчик описывает монтаж конструкции.",
+      "aliases": [
+        "method statement"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "permit",
+      "term": "Разрешение на работы",
+      "category": "Документы",
+      "definition": "Допуск к определённым работам по правилам площадки.",
+      "example": "Бригада оформляет разрешение.",
+      "aliases": [
+        "permit"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "hot-work",
+      "term": "Наряд на огневые работы",
+      "category": "Документы",
+      "definition": "Документ допуска к работам с пожарной опасностью по установленным правилам.",
+      "example": "Ответственный проверяет условия допуска.",
+      "aliases": [
+        "hot work"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "handover",
+      "term": "Передача стенда",
+      "category": "Документы",
+      "definition": "Процедура передачи готового стенда заказчику.",
+      "example": "Стороны осматривают результат.",
+      "aliases": [
+        "handover"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "snag-list",
+      "term": "Перечень замечаний",
+      "category": "Документы",
+      "definition": "Список выявленных недостатков для устранения.",
+      "example": "В список включают повреждённую панель.",
+      "aliases": [
+        "snag list"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "schedule",
+      "term": "График проекта",
+      "category": "Документы",
+      "definition": "План работ с датами и последовательностью.",
+      "example": "Команда согласует сроки печати.",
+      "aliases": [
+        "schedule"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "milestone",
+      "term": "Контрольная точка проекта",
+      "category": "Документы",
+      "definition": "Значимое событие, фиксирующее достижение этапа.",
+      "example": "Утверждение проекта отмечают в графике.",
+      "aliases": [
+        "milestone"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "critical-path",
+      "term": "Критический путь",
+      "category": "Документы",
+      "definition": "Цепочка зависимых задач, определяющая минимальную длительность проекта.",
+      "example": "Задержка производства сдвигает монтаж.",
+      "aliases": [
+        "critical path"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "raci",
+      "term": "Матрица ответственности",
+      "category": "Документы",
+      "definition": "Таблица ролей исполнителя, ответственного, консультируемого и информируемого.",
+      "example": "Команда распределяет обязанности.",
+      "aliases": [
+        "raci"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "checklist",
+      "term": "Чек-лист",
+      "category": "Документы",
+      "definition": "Перечень действий или проверок с отметками выполнения.",
+      "example": "Менеджер проверяет готовность стенда.",
+      "aliases": [
+        "checklist"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "delivery-note",
+      "term": "Накладная на доставку",
+      "category": "Документы",
+      "definition": "Документ, сопровождающий передачу груза.",
+      "example": "Получатель сверяет количество мест.",
+      "aliases": [
+        "delivery note"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "cmr",
+      "term": "Накладная CMR",
+      "category": "Документы",
+      "definition": "Документ международной автомобильной перевозки в сфере действия конвенции CMR.",
+      "example": "Перевозчик оформляет данные груза.",
+      "aliases": [
+        "cmr"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "bill-of-lading",
+      "term": "Коносамент",
+      "category": "Документы",
+      "definition": "Документ морской перевозки, функции которого зависят от его вида.",
+      "example": "Экспедитор проверяет условия выдачи груза.",
+      "aliases": [
+        "bill of lading"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "air-waybill",
+      "term": "Авианакладная",
+      "category": "Документы",
+      "definition": "Документ, подтверждающий условия воздушной перевозки груза.",
+      "example": "Отправитель получает номер AWB.",
+      "aliases": [
+        "air waybill"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "hs-code",
+      "term": "Код товарной номенклатуры",
+      "category": "Документы",
+      "definition": "Код классификации товара для таможенных целей.",
+      "example": "Брокер уточняет классификацию образца.",
+      "aliases": [
+        "hs code"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "temporary-import",
+      "term": "Временный ввоз",
+      "category": "Документы",
+      "definition": "Таможенная процедура ввоза с установленными условиями и сроками.",
+      "example": "Экспонент планирует обратный вывоз оборудования.",
+      "aliases": [
+        "temporary import"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "customs-broker",
+      "term": "Таможенный представитель",
+      "category": "Документы",
+      "definition": "Лицо, совершающее таможенные операции в пределах полномочий.",
+      "example": "Представитель помогает оформить декларацию.",
+      "aliases": [
+        "customs broker"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "incoterms",
+      "term": "Инкотермс",
+      "category": "Документы",
+      "definition": "Правила ICC распределения обязанностей, затрат и рисков доставки между продавцом и покупателем.",
+      "example": "Стороны указывают правило и редакцию в договоре.",
+      "aliases": [
+        "incoterms"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "certificate-origin",
+      "term": "Сертификат происхождения",
+      "category": "Документы",
+      "definition": "Документ, подтверждающий происхождение товара по применимым правилам.",
+      "example": "Импортёр уточняет необходимость сертификата.",
+      "aliases": [
+        "certificate origin"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "delivery-slot",
+      "term": "Временное окно доставки",
+      "category": "Документы",
+      "definition": "Согласованный интервал прибытия транспорта.",
+      "example": "Машина приезжает в назначенный интервал.",
+      "aliases": [
+        "delivery slot"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "return-logistics",
+      "term": "Обратная логистика",
+      "category": "Документы",
+      "definition": "Организация возврата оборудования и материалов после мероприятия.",
+      "example": "Экспонаты отправляют на склад.",
+      "aliases": [
+        "return logistics"
+      ],
+      "related": [
+        "brief"
+      ]
+    },
+    {
+      "id": "positioning",
+      "term": "Позиционирование",
+      "category": "Маркетинг",
+      "definition": "Определение места предложения в восприятии целевой аудитории.",
+      "example": "Компания подчёркивает надёжность оборудования.",
+      "aliases": [
+        "positioning"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "segmentation",
+      "term": "Сегментация аудитории",
+      "category": "Маркетинг",
+      "definition": "Разделение аудитории на группы по значимым признакам.",
+      "example": "Посетителей группируют по отрасли.",
+      "aliases": [
+        "segmentation"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "persona",
+      "term": "Персона покупателя",
+      "category": "Маркетинг",
+      "definition": "Обобщённый образ типичного представителя целевой аудитории.",
+      "example": "Маркетолог описывает задачи инженера.",
+      "aliases": [
+        "persona"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "icp",
+      "term": "Профиль идеального клиента",
+      "category": "Маркетинг",
+      "definition": "Описание компании, наиболее подходящей для предложения.",
+      "example": "Команда выбирает целевые предприятия.",
+      "aliases": [
+        "icp"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "usp",
+      "term": "Уникальное торговое предложение",
+      "category": "Маркетинг",
+      "definition": "Отличительная ценность предложения для покупателя.",
+      "example": "Производитель выделяет подтверждённое преимущество.",
+      "aliases": [
+        "usp"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "message",
+      "term": "Ключевое сообщение",
+      "category": "Маркетинг",
+      "definition": "Основная мысль, которую необходимо донести аудитории.",
+      "example": "Стенд сообщает о новой линейке.",
+      "aliases": [
+        "message"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "elevator-pitch",
+      "term": "Краткая презентация",
+      "category": "Маркетинг",
+      "definition": "Короткое объяснение сути предложения и его пользы.",
+      "example": "Менеджер представляет решение за минуту.",
+      "aliases": [
+        "elevator pitch"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "cta",
+      "term": "Призыв к действию",
+      "category": "Маркетинг",
+      "definition": "Формулировка следующего желаемого действия.",
+      "example": "На странице предлагают записаться на демонстрацию.",
+      "aliases": [
+        "cta"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "landing-page",
+      "term": "Посадочная страница",
+      "category": "Маркетинг",
+      "definition": "Страница для конкретной аудитории или целевого действия.",
+      "example": "Гости бронируют встречи на сайте.",
+      "aliases": [
+        "landing page"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "lead-magnet",
+      "term": "Лид-магнит",
+      "category": "Маркетинг",
+      "definition": "Полезный материал, предлагаемый для получения добровольного контакта.",
+      "example": "Компания предлагает отраслевой чек-лист.",
+      "aliases": [
+        "lead magnet"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "pre-event",
+      "term": "Предвыставочное продвижение",
+      "category": "Маркетинг",
+      "definition": "Коммуникации до начала выставки.",
+      "example": "Команда приглашает клиентов заранее.",
+      "aliases": [
+        "pre event"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "post-event",
+      "term": "Поствыставочное продвижение",
+      "category": "Маркетинг",
+      "definition": "Коммуникации после завершения мероприятия.",
+      "example": "Менеджеры отправляют обещанные материалы.",
+      "aliases": [
+        "post event"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "content-plan",
+      "term": "Контент-план",
+      "category": "Маркетинг",
+      "definition": "Перечень запланированных материалов и тем.",
+      "example": "Редакция планирует интервью.",
+      "aliases": [
+        "content plan"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "editorial-calendar",
+      "term": "Редакционный календарь",
+      "category": "Маркетинг",
+      "definition": "График подготовки и публикации материалов.",
+      "example": "Редактор назначает даты выхода.",
+      "aliases": [
+        "editorial calendar"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "case-study",
+      "term": "Кейс",
+      "category": "Маркетинг",
+      "definition": "Описание конкретной задачи, решения и результата.",
+      "example": "Компания показывает проект внедрения.",
+      "aliases": [
+        "case study"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "testimonial",
+      "term": "Отзыв клиента",
+      "category": "Маркетинг",
+      "definition": "Мнение клиента о полученном опыте.",
+      "example": "Покупатель рассказывает о работе оборудования.",
+      "aliases": [
+        "testimonial"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "press-kit",
+      "term": "Пресс-кит",
+      "category": "Маркетинг",
+      "definition": "Комплект материалов для журналистов.",
+      "example": "Редакции получают факты и фотографии.",
+      "aliases": [
+        "press kit"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "press-conference",
+      "term": "Пресс-конференция",
+      "category": "Маркетинг",
+      "definition": "Встреча представителей организации с журналистами.",
+      "example": "Организатор отвечает на вопросы СМИ.",
+      "aliases": [
+        "press conference"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "media-partner",
+      "term": "Информационный партнёр",
+      "category": "Маркетинг",
+      "definition": "Организация, сотрудничающая в информационном освещении мероприятия.",
+      "example": "Издание публикует согласованные анонсы.",
+      "aliases": [
+        "media partner"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "earned-media",
+      "term": "Заработанное медиаприсутствие",
+      "category": "Маркетинг",
+      "definition": "Независимые упоминания, не купленные как рекламное размещение.",
+      "example": "Журналист пишет обзор продукта.",
+      "aliases": [
+        "earned media"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "owned-media",
+      "term": "Собственные медиаканалы",
+      "category": "Маркетинг",
+      "definition": "Каналы коммуникации под управлением организации.",
+      "example": "Компания ведёт сайт и рассылку.",
+      "aliases": [
+        "owned media"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "paid-media",
+      "term": "Платные медиаразмещения",
+      "category": "Маркетинг",
+      "definition": "Коммуникации через оплаченные рекламные площадки.",
+      "example": "Экспонент покупает маркированное размещение.",
+      "aliases": [
+        "paid media"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "reach",
+      "term": "Охват",
+      "category": "Маркетинг",
+      "definition": "Число уникальных получателей сообщения по методике измерения.",
+      "example": "Отчёт показывает охват рассылки.",
+      "aliases": [
+        "reach"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "impressions",
+      "term": "Показы",
+      "category": "Маркетинг",
+      "definition": "Число отображений материала, включая повторные.",
+      "example": "Один пользователь может создать несколько показов.",
+      "aliases": [
+        "impressions"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "engagement",
+      "term": "Вовлечённость",
+      "category": "Маркетинг",
+      "definition": "Взаимодействия аудитории с материалом по выбранным критериям.",
+      "example": "Редакция учитывает реакции и сохранения.",
+      "aliases": [
+        "engagement"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "ctr",
+      "term": "Кликабельность",
+      "category": "Маркетинг",
+      "definition": "Отношение кликов к показам в процентах.",
+      "example": "50 кликов из 1000 показов дают 5%.",
+      "aliases": [
+        "ctr"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "cpc",
+      "term": "Стоимость клика",
+      "category": "Маркетинг",
+      "definition": "Расходы на продвижение, делённые на число кликов.",
+      "example": "1000 рублей за 50 кликов дают 20 рублей.",
+      "aliases": [
+        "cpc"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "cpm",
+      "term": "Стоимость тысячи показов",
+      "category": "Маркетинг",
+      "definition": "Расходы на рекламу в расчёте на тысячу показов.",
+      "example": "2000 рублей за 10000 показов дают CPM 200 рублей.",
+      "aliases": [
+        "cpm"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "cpa",
+      "term": "Стоимость целевого действия",
+      "category": "Маркетинг",
+      "definition": "Расходы, делённые на число выбранных целевых действий.",
+      "example": "Команда считает стоимость регистрации.",
+      "aliases": [
+        "cpa"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "cac",
+      "term": "Стоимость привлечения клиента",
+      "category": "Маркетинг",
+      "definition": "Учитываемые затраты на привлечение в расчёте на нового клиента.",
+      "example": "Отдел делит расходы на новых покупателей.",
+      "aliases": [
+        "cac"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "ltv",
+      "term": "Пожизненная ценность клиента",
+      "category": "Маркетинг",
+      "definition": "Оценка экономической ценности клиента за период отношений по выбранной методике.",
+      "example": "Компания прогнозирует маржу повторных заказов.",
+      "aliases": [
+        "ltv"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "roas",
+      "term": "Окупаемость рекламных расходов",
+      "category": "Маркетинг",
+      "definition": "Отношение атрибутированной выручки к рекламным расходам.",
+      "example": "Выручка 400000 при расходах 100000 даёт ROAS 4.",
+      "aliases": [
+        "roas"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "margin",
+      "term": "Маржинальность",
+      "category": "Маркетинг",
+      "definition": "Доля выбранного показателя маржи в выручке.",
+      "example": "Команда рассчитывает долю валовой прибыли.",
+      "aliases": [
+        "margin"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "contribution",
+      "term": "Маржинальная прибыль",
+      "category": "Маркетинг",
+      "definition": "Выручка за вычетом переменных затрат.",
+      "example": "Менеджер оценивает вклад сделки в покрытие постоянных расходов.",
+      "aliases": [
+        "contribution"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "mql",
+      "term": "Маркетинговый квалифицированный лид",
+      "category": "Маркетинг",
+      "definition": "Контакт, соответствующий установленным маркетинговым критериям.",
+      "example": "Лид проявил интерес и подходит по отрасли.",
+      "aliases": [
+        "mql"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "sql",
+      "term": "Лид, квалифицированный продажами",
+      "category": "Маркетинг",
+      "definition": "Контакт, признанный отделом продаж подходящим для дальнейшей работы.",
+      "example": "Менеджер подтверждает потребность.",
+      "aliases": [
+        "sql"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "opportunity",
+      "term": "Потенциальная сделка",
+      "category": "Маркетинг",
+      "definition": "Возможность продажи, зафиксированная в процессе работы с клиентом.",
+      "example": "В CRM создают сделку после переговоров.",
+      "aliases": [
+        "opportunity"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "win-rate",
+      "term": "Доля выигранных сделок",
+      "category": "Маркетинг",
+      "definition": "Отношение выигранных сделок к выбранной совокупности завершённых сделок.",
+      "example": "Из 20 закрытых сделок выиграны 5.",
+      "aliases": [
+        "win rate"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "sales-cycle",
+      "term": "Цикл продаж",
+      "category": "Маркетинг",
+      "definition": "Период между установленным началом работы со сделкой и её завершением.",
+      "example": "Команда измеряет время до договора.",
+      "aliases": [
+        "sales cycle"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "lead-nurturing",
+      "term": "Развитие лида",
+      "category": "Маркетинг",
+      "definition": "Последовательная работа с контактом до готовности к следующему шагу.",
+      "example": "Клиенту отправляют релевантные материалы.",
+      "aliases": [
+        "lead nurturing"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "abm",
+      "term": "Маркетинг целевых компаний",
+      "category": "Маркетинг",
+      "definition": "Подход с фокусом на конкретных организациях и их потребностях.",
+      "example": "Команда готовит персональные приглашения.",
+      "aliases": [
+        "abm"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "benchmark",
+      "term": "Бенчмарк",
+      "category": "Маркетинг",
+      "definition": "Ориентир для сравнения показателей по сопоставимой методике.",
+      "example": "CPL сравнивают с прошлой выставкой.",
+      "aliases": [
+        "benchmark"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "baseline",
+      "term": "Базовый уровень",
+      "category": "Маркетинг",
+      "definition": "Исходное значение показателя для оценки изменений.",
+      "example": "До кампании фиксируют посещаемость сайта.",
+      "aliases": [
+        "baseline"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "ab-test",
+      "term": "A/B-тест",
+      "category": "Маркетинг",
+      "definition": "Сравнение вариантов в контролируемых условиях.",
+      "example": "Команда проверяет две версии приглашения.",
+      "aliases": [
+        "ab test"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "survey",
+      "term": "Опрос посетителей",
+      "category": "Маркетинг",
+      "definition": "Систематический сбор ответов посетителей.",
+      "example": "Организатор изучает причины визита.",
+      "aliases": [
+        "survey"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "csat",
+      "term": "Удовлетворённость клиента",
+      "category": "Маркетинг",
+      "definition": "Показатель оценки удовлетворённости по выбранной шкале.",
+      "example": "После встречи клиент оценивает сервис.",
+      "aliases": [
+        "csat"
+      ],
+      "related": [
+        "lead"
+      ]
+    },
+    {
+      "id": "consent",
+      "term": "Согласие на обработку данных",
+      "category": "Маркетинг",
+      "definition": "Волеизъявление субъекта данных, оформленное по применимым требованиям, когда используется это основание.",
+      "example": "При регистрации отдельно запрашивают необходимое согласие.",
+      "aliases": [
+        "consent"
+      ],
+      "related": [
+        "lead"
+      ]
     }
   ]
 };
