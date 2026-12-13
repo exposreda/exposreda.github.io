@@ -114,6 +114,7 @@
       }
       const note=document.createElement('p');note.className='small064';note.textContent='— нет подтверждённых официальных данных в базе.';
       section.append(heading,period,grid,note);
+      if(stats.scope){const p=document.createElement('p');p.className='small064';p.textContent='Совместная статистика: '+stats.scope;period.after(p);}
       if(stats.scope){const p=document.createElement('p');p.className='small064';p.textContent='Статистика: '+stats.scope;section.append(p);}
       if(stats.areaType){const p=document.createElement('p');p.className='small064';p.textContent='Тип площади экспозиции: '+stats.areaType;section.append(p);}
       if(stats.sourceUrl){try{const url=new URL(stats.sourceUrl);if(url.protocol==='https:'){const a=document.createElement('a');a.href=url.href;a.textContent='Официальный источник статистики';a.target='_blank';a.rel='noopener noreferrer';section.append(a);}}catch(error){}}
