@@ -952,6 +952,7 @@ window.Expo064 = {
     },
     {
       "id": "dairytech-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":176,"visitors":5415,"countries":11,"sourceUrl":"https://ite.group/ru/dairytech"},
       "title": "DairyTech 2027",
       "start": "2027-01-26",
       "end": "2027-01-28",
@@ -1045,6 +1046,7 @@ window.Expo064 = {
     },
     {
       "id": "aquaflame-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":587,"visitors":27863,"visitorType":"unique","exhibitionArea":32500,"countries":12,"sourceUrl":"https://aquaflame-expo.ru/ru/about/news/2026/february/20/aquaflame-2026-587-kompanij-12-stran/"},
       "title": "Aquaflame 2027",
       "start": "2027-02-01",
       "end": "2027-02-04",
