@@ -328,6 +328,7 @@
  let state={currency:'RUB',reserve:10,costs:fields.map(()=>0)};
  try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x&&Array.isArray(x.costs)&&x.costs.length===fields.length)state={currency:['RUB','EUR','USD','CNY'].includes(x.currency)?x.currency:'RUB',reserve:Math.min(100,Math.max(0,Number(x.reserve)||0)),costs:x.costs.map(v=>Math.max(0,Number(v)||0))};}catch(e){}
  function mount(){
+ if(document.body.dataset.eventId)return;
   const event=document.body.dataset.eventId;
   const host=event?(document.querySelector('.expo-passport')||document.querySelector('.event-cover064')):document.querySelector('#cards');
   if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск')))return;
@@ -358,6 +359,7 @@
  try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x){for(const k of ['budget','leads','qualified'])if(Number.isFinite(x[k])&&x[k]>=0)s[k]=x[k];if(['RUB','EUR','USD','CNY'].includes(x.currency))s.currency=x.currency;}}catch(e){}
  let linked=true;try{linked=localStorage.getItem(key+':linked')!=='false';}catch(e){}
  function mount(){
+ if(document.body.dataset.eventId)return;
  const event=document.body.dataset.eventId,host=event?document.querySelector('.expo-budget'):document.querySelector('#cards');
  if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск'))||document.querySelector('.expo-lead-cost'))return;
  const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
@@ -387,6 +389,7 @@
  const key='expoROI1';let s={budget:0,revenue:0,margin:30,currency:'RUB'};
  try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x){for(const k of ['budget','revenue','margin'])if(Number.isFinite(x[k])&&x[k]>=0)s[k]=Math.min(k==='margin'?100:1e12,x[k]);if(['RUB','EUR','USD','CNY'].includes(x.currency))s.currency=x.currency;}}catch(e){}
  function mount(){
+ if(document.body.dataset.eventId)return;
  const event=document.body.dataset.eventId,host=event?document.querySelector('.expo-lead-cost'):document.querySelector('#cards');
  if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск'))||document.querySelector('.expo-roi'))return;
  const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
@@ -415,6 +418,7 @@
  try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x){for(const k of ['budget','leads','qualified'])if(Number.isFinite(x[k])&&x[k]>=0)s[k]=x[k];if(['RUB','EUR','USD','CNY'].includes(x.currency))s.currency=x.currency;}}catch(e){}
  let linked=true;try{linked=localStorage.getItem(key+':linked')!=='false';}catch(e){}
  function mount(){
+ if(document.body.dataset.eventId)return;
  const event=document.body.dataset.eventId,host=event?document.querySelector('.expo-budget'):document.querySelector('#cards');
  if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск'))||document.querySelector('.expo-lead-cost'))return;
  const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
@@ -444,6 +448,7 @@
  const key='expoROI1';let s={budget:0,revenue:0,margin:30,currency:'RUB'};
  try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x){for(const k of ['budget','revenue','margin'])if(Number.isFinite(x[k])&&x[k]>=0)s[k]=Math.min(k==='margin'?100:1e12,x[k]);if(['RUB','EUR','USD','CNY'].includes(x.currency))s.currency=x.currency;}}catch(e){}
  function mount(){
+ if(document.body.dataset.eventId)return;
  const event=document.body.dataset.eventId,host=event?document.querySelector('.expo-lead-cost'):document.querySelector('#cards');
  if(!host||(!event&&(typeof cat==='undefined'||cat!=='Пропуск'))||document.querySelector('.expo-roi'))return;
  const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
