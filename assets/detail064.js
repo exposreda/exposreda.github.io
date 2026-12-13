@@ -94,6 +94,30 @@
   }
 
   if (event) {
+    const about = document.querySelector('.about064');
+    if (about && !about.querySelector('.event-statistics064')) {
+      const stats = event.previousEditionStats || {};
+      const section = document.createElement('section');
+      section.className = 'event-section064 event-statistics064';
+      const heading = document.createElement('h2');
+      heading.textContent = 'Выставка в цифрах';
+      const period = document.createElement('p');
+      period.className = 'small064';
+      period.textContent = stats.year ? 'Итоги выставки за ' + stats.year + ' год' : 'Последняя состоявшаяся выставка · год не уточнён';
+      const grid = document.createElement('div');
+      grid.style.cssText = 'display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px';
+      for (const [label,value] of [['Экспоненты',stats.exhibitors],[stats.visitorType==='visits'?'Посещения':'Посетители',stats.visitors],['Площадь экспозиции, м²',stats.exhibitionArea],['Площадь павильонов, м²',stats.pavilionArea],['Страны-участницы',stats.countries]]) {
+        const cell=document.createElement('div');cell.style.cssText='padding:14px;border:1px solid rgba(128,128,128,.3);border-radius:12px;min-width:0';
+        const number=document.createElement('strong');number.style.cssText='display:block;font-size:1.5em;color:#1464ed';
+        number.textContent=stats.year && Number.isFinite(value) && value>=0 ? new Intl.NumberFormat('ru-RU').format(value):'—';
+        const caption=document.createElement('span');caption.textContent=label;cell.append(number,caption);grid.append(cell);
+      }
+      const note=document.createElement('p');note.className='small064';note.textContent='— нет подтверждённых официальных данных в базе.';
+      section.append(heading,period,grid,note);
+      if(stats.areaType){const p=document.createElement('p');p.className='small064';p.textContent='Тип площади экспозиции: '+stats.areaType;section.append(p);}
+      if(stats.sourceUrl){try{const url=new URL(stats.sourceUrl);if(url.protocol==='https:'){const a=document.createElement('a');a.href=url.href;a.textContent='Официальный источник статистики';a.target='_blank';a.rel='noopener noreferrer';section.append(a);}}catch(error){}}
+      about.append(section);
+    }
     app.setReturnLink(document.querySelector('.calendar-return064'), event);
     document.querySelectorAll('[data-event-dates]').forEach(node => {
       node.textContent = app.dateRange(event.start, event.end);
