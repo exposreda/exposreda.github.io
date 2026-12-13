@@ -755,6 +755,7 @@ window.Expo064 = {
     },
     {
       "id": "miningworld-russia-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":515,"visitors":10354,"exhibitionArea":30000,"countries":16,"sourceUrl":"https://www.miningworld.ru/ru/about/"},
       "title": "MiningWorld Russia 2027",
       "start": "2027-04-27",
       "end": "2027-04-29",
