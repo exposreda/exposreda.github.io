@@ -1334,6 +1334,7 @@ window.Expo064 = {
     },
     {
       "id": "expoelectronica-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":730,"visitors":20015,"visitorType":"unique","exhibitionArea":35000,"scope":"ExpoElectronica и ExpoCifra — совместные итоги","sourceUrl":"https://expoelectronica.ru/ru/news/2026/april/17/expoelectronica-expocifra-2026-post-reliz/"},
       "title": "ExpoElectronica 2027",
       "start": "2027-04-13",
       "end": "2027-04-15",
@@ -1432,6 +1433,7 @@ window.Expo064 = {
     },
     {
       "id": "analitika-expo-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":200,"visitors":6386,"visitorType":"unique","exhibitionArea":10000,"areaQualifier":"almost","sourceUrl":"https://analitikaexpo.com/ru/about/news/2026/june/01/itogi-analitika-ehkspo-2026/"},
       "title": "Аналитика Экспо 2027",
       "start": "2027-04-21",
       "end": "2027-04-23",
