@@ -622,6 +622,7 @@ window.Expo064 = {
     },
     {
       "id": "mosbuild-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":1250,"visitors":70000,"countries":50,"lowerBounds":["visitors"],"sourceUrl":"https://mosbuild.com/articles/itogi-mosbuild-2026/"},
       "title": "MosBuild 2027",
       "start": "2027-03-30",
       "end": "2027-04-02",
@@ -3317,6 +3318,7 @@ window.Expo064 = {
     },
     {
       "id": "pharmtech-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":500,"lowerBounds":["exhibitors"],"sourceUrl":"https://pharmtech-expo.ru/ru/media/news/2026/november/27/vystavka-pharmtech-2026-zavershilas/"},
       "title": "Pharmtech & Ingredients 2027",
       "start": "2027-11-23",
       "end": "2027-11-26",
