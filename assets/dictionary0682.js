@@ -23,10 +23,11 @@
     const field=make('input');field.type='search';field.id='dictionary-query0682';field.placeholder='Экспонент, бриф, лид…';field.value=state.query;field.autocomplete='off';field.maxLength=160;label.append(field);
     const categories=make('div','dictionary-filters0682');categories.setAttribute('role','group');categories.setAttribute('aria-label','Темы словаря');
     const alphabet=make('div','dictionary-alphabet0682');alphabet.setAttribute('role','group');alphabet.setAttribute('aria-label','Первая буква термина');
+    const latin=make('div','dictionary-alphabet0682');latin.setAttribute('role','group');latin.setAttribute('aria-label','Латинский алфавит');
     const count=make('p','dictionary-count0682');count.setAttribute('role','status');count.setAttribute('aria-live','polite');
     const list=make('div','dictionary-grid0682');
     const foot=make('p','dictionary-note0682','Объяснения и примеры подготовлены редакцией ЭКСПОСРЕДЫ. Это справочник: точные условия участия и работ проверяйте у организатора своей выставки.');
-    panel.append(heading,subtitle,label,categories,alphabet,count,list,foot);
+    panel.append(heading,subtitle,label,categories,alphabet,latin,count,list,foot);
     const filterButtons=[];
     function filterButton(root,key,value){
       const button=make('button','',value);button.type='button';
@@ -35,7 +36,8 @@
     for(const category of ['Все','Участие','Стенд','Маркетинг','Документы'])filterButton(categories,'category',category);
     const letters=[...new Set(terms.map(term=>term.term.charAt(0).toLocaleUpperCase('ru')))];
     letters.sort((a,b)=>a.localeCompare(b,'ru'));
-    for(const letter of ['Все',...letters])filterButton(alphabet,'letter',letter);
+    for(const letter of ['Все',...letters.filter(x=>/^[А-ЯЁ]$/.test(x))])filterButton(alphabet,'letter',letter);
+    for(const letter of letters.filter(x=>/^[A-Z]$/.test(x)))filterButton(latin,'letter',letter);
     function draw(){
       for(const {button,key,value} of filterButtons)button.setAttribute('aria-pressed',String(state[key]===value));
       const rows=terms.filter(term=>matches(term,state));count.textContent='Найдено терминов: '+rows.length;
