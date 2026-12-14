@@ -622,7 +622,16 @@ window.Expo064 = {
     },
     {
       "id": "mosbuild-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":1250,"visitors":70000,"countries":50,"lowerBounds":["visitors"],"sourceUrl":"https://mosbuild.com/articles/itogi-mosbuild-2026/"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 1250,
+        "visitors": 70000,
+        "countries": 50,
+        "lowerBounds": [
+          "visitors"
+        ],
+        "sourceUrl": "https://mosbuild.com/articles/itogi-mosbuild-2026/"
+      },
       "title": "MosBuild 2027",
       "start": "2027-03-30",
       "end": "2027-04-02",
@@ -755,7 +764,14 @@ window.Expo064 = {
     },
     {
       "id": "miningworld-russia-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":515,"visitors":10354,"exhibitionArea":30000,"countries":16,"sourceUrl":"https://www.miningworld.ru/ru/about/"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 515,
+        "visitors": 10354,
+        "exhibitionArea": 30000,
+        "countries": 16,
+        "sourceUrl": "https://www.miningworld.ru/ru/about/"
+      },
       "title": "MiningWorld Russia 2027",
       "start": "2027-04-27",
       "end": "2027-04-29",
@@ -888,7 +904,18 @@ window.Expo064 = {
     },
     {
       "id": "rosupack-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":952,"visitors":28888,"visitorType":"unique","countries":12,"visits":36617,"visitorCountries":46,"halls":6,"scope":"RosUpack и Printech","sourceUrl":"https://rosupack.com/ru/media/news/2026/august/14/itogi-rosupack-2026-otchyot-i-cifry/"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 952,
+        "visitors": 28888,
+        "visitorType": "unique",
+        "countries": 12,
+        "visits": 36617,
+        "visitorCountries": 46,
+        "halls": 6,
+        "scope": "RosUpack и Printech",
+        "sourceUrl": "https://rosupack.com/ru/media/news/2026/august/14/itogi-rosupack-2026-otchyot-i-cifry/"
+      },
       "title": "RosUpack 2027",
       "start": "2027-06-15",
       "end": "2027-06-18",
@@ -955,7 +982,13 @@ window.Expo064 = {
     },
     {
       "id": "dairytech-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":176,"visitors":5415,"countries":11,"sourceUrl":"https://ite.group/ru/dairytech"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 176,
+        "visitors": 5415,
+        "countries": 11,
+        "sourceUrl": "https://ite.group/ru/dairytech"
+      },
       "title": "DairyTech 2027",
       "start": "2027-01-26",
       "end": "2027-01-28",
@@ -1051,7 +1084,15 @@ window.Expo064 = {
     },
     {
       "id": "aquaflame-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":587,"visitors":27863,"visitorType":"unique","exhibitionArea":32500,"countries":12,"sourceUrl":"https://aquaflame-expo.ru/ru/about/news/2026/february/20/aquaflame-2026-587-kompanij-12-stran/"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 587,
+        "visitors": 27863,
+        "visitorType": "unique",
+        "exhibitionArea": 32500,
+        "countries": 12,
+        "sourceUrl": "https://aquaflame-expo.ru/ru/about/news/2026/february/20/aquaflame-2026-587-kompanij-12-stran/"
+      },
       "title": "Aquaflame 2027",
       "start": "2027-02-01",
       "end": "2027-02-04",
@@ -1064,8 +1105,10 @@ window.Expo064 = {
       "desc": "Инженерные решения для отопления, водоснабжения, канализации, бассейнов, саун и спа.",
       "summary": "Инженерные решения для отопления, водоснабжения, канализации, бассейнов, саун и спа.",
       "description": [
-        "Aquaflame посвящена бытовому и промышленному инженерному оборудованию. На площадке представлены решения для отопления, подачи воды, инженерно-сантехнических систем и бассейнов.",
-        "Посещение можно выстроить вокруг конкретного объекта: отдельно сравнить оборудование, комплектующие и требования к эксплуатации. Программа и состав участников уточняются на официальном сайте организатора."
+        "Aquaflame 2027 — международная профессиональная выставка инженерного оборудования, которая пройдёт 1–4 февраля в третьем павильоне Крокус Экспо. Организатор — ITE Group. Мероприятие объединяет поставщиков техники для зданий и инфраструктуры, проектные организации, монтажников, строительные компании и торговых посредников.",
+        "В экспозиции представлены отопительные системы, водоподготовка, газовое оборудование, трубопроводные компоненты, измерительная техника и автоматизация. Отдельное направление Pool&Spa охватывает оснащение бассейнов и оздоровительных комплексов. Для посетителей это возможность сопоставить технические характеристики и обсудить условия поставок для конкретного проекта.",
+        "На 2027 год организатор выделяет деловую программу и отраслевую премию Aquaflame. Актуальное расписание и условия участия следует уточнять на официальном сайте.",
+        "Итоги 2026 года по официальному пост-релизу: 587 компаний из 12 стран, 27 863 уникальных посетителя из 30 стран, включая 4 714 посетителей AIRVent. Экспозиция занимала 32 500 м²; тип площади (нетто или брутто) не указан. Эти данные относятся к Aquaflame, а не к сумме двух выставок."
       ],
       "themes": [
         "Отопительное оборудование, насосы, трубопроводы и арматура; водоснабжение и канализация; оборудование для бассейнов, саун и спа."
@@ -1099,6 +1142,10 @@ window.Expo064 = {
         {
           "name": "Контакты организатора",
           "url": "https://aquaflame-expo.ru/ru/about/contacts/"
+        },
+        {
+          "name": "Официальный пост-релиз Aquaflame 2026",
+          "url": "https://aquaflame-expo.ru/ru/about/news/2026/february/20/aquaflame-2026-587-kompanij-12-stran/"
         }
       ],
       "cover": "assets/events/aquaflame-2027.webp?v=067content1",
@@ -1145,7 +1192,15 @@ window.Expo064 = {
     },
     {
       "id": "airvent-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":213,"visitors":9666,"visitorType":"unique","exhibitionArea":16400,"countries":7,"sourceUrl":"https://storage.yandexcloud.net/media.ite.group/airventmoscow.ru/files/AV27_booklet_ru_web.pdf#page=2"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 213,
+        "visitors": 9666,
+        "visitorType": "unique",
+        "exhibitionArea": 16400,
+        "countries": 7,
+        "sourceUrl": "https://storage.yandexcloud.net/media.ite.group/airventmoscow.ru/files/AV27_booklet_ru_web.pdf#page=2"
+      },
       "title": "AIRVent 2027",
       "start": "2027-02-01",
       "end": "2027-02-04",
@@ -1239,7 +1294,16 @@ window.Expo064 = {
     },
     {
       "id": "transrussia-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":553,"visitors":27228,"visitorType":"unique","countries":17,"sourceUrl":"https://transrussia.ru/ru/media/news/2026/may/13/itogi-transrussia-2026/","visitorSourceUrl":"https://transrussia.ru/ru/media/news/2026/july/29/posetiteli-transrussia-2026/","scope":"TransRussia | SkladTech"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 553,
+        "visitors": 27228,
+        "visitorType": "unique",
+        "countries": 17,
+        "sourceUrl": "https://transrussia.ru/ru/media/news/2026/may/13/itogi-transrussia-2026/",
+        "visitorSourceUrl": "https://transrussia.ru/ru/media/news/2026/july/29/posetiteli-transrussia-2026/",
+        "scope": "TransRussia | SkladTech"
+      },
       "title": "TransRussia 2027",
       "start": "2027-03-16",
       "end": "2027-03-18",
@@ -1337,7 +1401,15 @@ window.Expo064 = {
     },
     {
       "id": "expoelectronica-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":730,"visitors":20015,"visitorType":"unique","exhibitionArea":35000,"scope":"ExpoElectronica и ExpoCifra — совместные итоги","sourceUrl":"https://expoelectronica.ru/ru/news/2026/april/17/expoelectronica-expocifra-2026-post-reliz/"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 730,
+        "visitors": 20015,
+        "visitorType": "unique",
+        "exhibitionArea": 35000,
+        "scope": "ExpoElectronica и ExpoCifra — совместные итоги",
+        "sourceUrl": "https://expoelectronica.ru/ru/news/2026/april/17/expoelectronica-expocifra-2026-post-reliz/"
+      },
       "title": "ExpoElectronica 2027",
       "start": "2027-04-13",
       "end": "2027-04-15",
@@ -1436,7 +1508,15 @@ window.Expo064 = {
     },
     {
       "id": "analitika-expo-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":200,"visitors":6386,"visitorType":"unique","exhibitionArea":10000,"areaQualifier":"almost","sourceUrl":"https://analitikaexpo.com/ru/about/news/2026/june/01/itogi-analitika-ehkspo-2026/"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 200,
+        "visitors": 6386,
+        "visitorType": "unique",
+        "exhibitionArea": 10000,
+        "areaQualifier": "almost",
+        "sourceUrl": "https://analitikaexpo.com/ru/about/news/2026/june/01/itogi-analitika-ehkspo-2026/"
+      },
       "title": "Аналитика Экспо 2027",
       "start": "2027-04-21",
       "end": "2027-04-23",
@@ -3329,7 +3409,14 @@ window.Expo064 = {
     },
     {
       "id": "pharmtech-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":500,"lowerBounds":["exhibitors"],"sourceUrl":"https://pharmtech-expo.ru/ru/media/news/2026/november/27/vystavka-pharmtech-2026-zavershilas/"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 500,
+        "lowerBounds": [
+          "exhibitors"
+        ],
+        "sourceUrl": "https://pharmtech-expo.ru/ru/media/news/2026/november/27/vystavka-pharmtech-2026-zavershilas/"
+      },
       "title": "Pharmtech & Ingredients 2027",
       "start": "2027-11-23",
       "end": "2027-11-26",
