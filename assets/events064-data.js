@@ -4076,6 +4076,10 @@ window.Expo064 = {
       "registrationNote": "Актуальные условия регистрации и посещения уточняйте у организатора.",
       "address": "Красногорск, ул. Международная, 16, МВЦ «Крокус Экспо». Павильон 3",
       "ics": "exhibitions/skladtech-2027/event.ics",
+      "hours": [
+        {"label": "16–17 марта", "open": "10:00", "close": "18:00"},
+        {"label": "18 марта", "open": "10:00", "close": "16:00"}
+      ],
       "previousEditionStats": {
         "year": 2026,
         "exhibitors": 553,
