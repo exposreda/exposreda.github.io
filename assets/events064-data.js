@@ -1657,6 +1657,7 @@ window.Expo064 = {
     },
     {
       "id": "agravia-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":953,"visitors":27215,"exhibitionArea":57200,"countries":32,"scope":"AGRAVIA и iAGRI — совместные итоги","sourceUrl":"https://agravia.org/press-release-feb-2026","areaSourceUrl":"https://agravia.org/stat","checkedAt":"2026-12-14"},
       "title": "AGRAVIA 2027",
       "start": "2027-01-20",
       "end": "2027-01-22",
@@ -1723,6 +1724,7 @@ window.Expo064 = {
     },
     {
       "id": "iagri-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":953,"visitors":27215,"exhibitionArea":57200,"countries":32,"scope":"AGRAVIA и iAGRI — совместные итоги","sourceUrl":"https://agravia.org/press-release-feb-2026","areaSourceUrl":"https://agravia.org/stat","checkedAt":"2026-12-14"},
       "title": "iAGRI 2027",
       "start": "2027-01-20",
       "end": "2027-01-22",
@@ -1789,6 +1791,7 @@ window.Expo064 = {
     },
     {
       "id": "nais-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":200,"countries":3,"lowerBounds":["exhibitors"],"scope":"НАИС и ДРОНТЕХ — совместные итоги","sourceUrl":"https://naisrussia.ru/news/tpost/ga3hfvcix1-vistavki-nais-i-dronteh-2026-uspeshno-za","checkedAt":"2026-12-14","note":"На официальных страницах расходятся данные о посетителях: более 12 500 и более 15 000; показатель не внесён."},
       "title": "НАИС 2027",
       "start": "2027-02-10",
       "end": "2027-02-11",
