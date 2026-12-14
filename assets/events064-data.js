@@ -1869,6 +1869,7 @@ window.Expo064 = {
     },
     {
       "id": "dronetech-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":60,"lowerBounds":["exhibitors"],"sourceUrl":"https://naisrussia.ru/news/tpost/ga3hfvcix1-vistavki-nais-i-dronteh-2026-uspeshno-za","checkedAt":"2026-12-14","note":"Более 60 профильных производителей и разработчиков ДРОНТЕХ; совместные показатели НАИС и ДРОНТЕХ не являются отдельной статистикой ДРОНТЕХ."},
       "title": "ДРОНТЕХ 2027",
       "start": "2027-02-10",
       "end": "2027-02-11",
@@ -1942,6 +1943,7 @@ window.Expo064 = {
     },
     {
       "id": "miof-spring-2027",
+      "previousEditionStats": {"year":2026,"sourceUrl":"https://www.optica-expo.ru/optica/press/detail_news.php?ELEMENT_ID=72726","checkedAt":"2026-12-14","note":"Последний выпуск 23–25 сентября 2026; в проверенном итоговом сообщении числовые показатели не подтверждены."},
       "title": "MIOF 2027 — весенняя оптическая выставка",
       "start": "2027-02-16",
       "end": "2027-02-18",
@@ -2025,6 +2027,7 @@ window.Expo064 = {
     },
     {
       "id": "artdom-2027",
+      "previousEditionStats": {"year":2026,"exhibitionArea":32000,"sourceUrl":"https://artdom-expo.com/","areaSourceUrl":"https://www.kaluga-gov.ru/news/61651/","checkedAt":"2026-12-14","note":"Организатор указывает более 450 брендов (не обязательно отдельных экспонентов) и более 45 000 посетителей; пресс-служба сообщает более 46 000 посещений. Уникальные посетители не подтверждены.","visits":46000,"lowerBounds":["visits"],"visitorSourceUrl":"https://salon.ru/news/zavershilas-mezhdunarodnaya-vystavka-dizajna-artdom-2026-77442"},
       "title": "ARTDOM 2027",
       "start": "2027-02-18",
       "end": "2027-02-20",
