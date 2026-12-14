@@ -3291,6 +3291,7 @@ window.Expo064 = {
     },
     {
       "id": "worldfood-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":873,"visitors":21800,"lowerBounds":["visitors"],"countries":30,"sourceUrl":"https://world-food.ru/ru/media/news/worldfood-moscow-2026-post-reliz/","exhibitorSourceUrl":"https://world-food.ru/ru/media/news/vystavka-worldfood-moscow-2026-zavershilas/"},
       "title": "WorldFood Moscow 2027",
       "start": "2027-09-14",
       "end": "2027-09-17",
@@ -3350,6 +3351,7 @@ window.Expo064 = {
     },
     {
       "id": "cemat-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":164,"visitors":9000,"lowerBounds":["visitors"],"exhibitionArea":13000,"countries":7,"sourceUrl":"https://www.cemat-russia.ru/en/news/cemat-russia-2026-key-figures-highlights/"},
       "title": "CeMAT RUSSIA 2027",
       "start": "2027-09-14",
       "end": "2027-09-16",
