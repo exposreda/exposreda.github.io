@@ -3226,6 +3226,7 @@ window.Expo064 = {
     },
     {
       "id": "securika-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":306,"visitors":16190,"visitorType":"unique","countries":7,"sourceUrl":"https://securika-moscow.ru/ru/about/news/2026/may/05/post-reliz-securika-moscow-2026/"},
       "title": "Securika Moscow 2027",
       "start": "2027-04-21",
       "end": "2027-04-23",
