@@ -3640,7 +3640,7 @@ window.Expo064 = {
       "venueUrl": "https://www.crocus-expo.ru/",
       "checkedAt": "2026-12-14",
       "poster": "",
-      "ics": "",
+      "ics": "exhibitions/tbforum-2027/event.ics",
       "hours": [],
       "age": "",
       "override": null,
@@ -3694,7 +3694,7 @@ window.Expo064 = {
       "venueUrl": "https://www.crocus-expo.ru/",
       "checkedAt": "2026-12-14",
       "poster": "",
-      "ics": "",
+      "ics": "exhibitions/moscow-boat-show-2027/event.ics",
       "hours": [],
       "age": "",
       "override": null,
@@ -3754,7 +3754,7 @@ window.Expo064 = {
       "venueUrl": "https://www.crocus-expo.ru/",
       "checkedAt": "2026-12-14",
       "poster": "",
-      "ics": "",
+      "ics": "exhibitions/huntfish-2027/event.ics",
       "hours": [],
       "age": "",
       "override": null,
@@ -3867,7 +3867,7 @@ window.Expo064 = {
       ],
       "cover": "assets/events/prodexpo-2027.webp",
       "poster": "",
-      "ics": "",
+      "ics": "exhibitions/prodexpo-2027/event.ics",
       "hours": [
         {
           "label": "1–3 марта",
@@ -3939,7 +3939,7 @@ window.Expo064 = {
       ],
       "cover": "assets/events/textillegprom-2027.webp",
       "poster": "",
-      "ics": "",
+      "ics": "exhibitions/textillegprom-2027/event.ics",
       "hours": [
         {
           "label": "10–11 марта",
