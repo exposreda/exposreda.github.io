@@ -103,7 +103,7 @@
       const section = document.createElement('section');
       section.className = 'event-section064 event-statistics064';
       const heading = document.createElement('h2');
-      heading.textContent = 'Паспорт выставки';
+      heading.textContent = 'Выставка в цифрах';
       const period = document.createElement('p');
       period.className = 'small064';
       period.textContent = stats.year ? 'Итоги выставки за ' + stats.year + ' год' : 'Последняя состоявшаяся выставка · год не уточнён';
