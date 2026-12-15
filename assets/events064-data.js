@@ -5767,6 +5767,53 @@ window.Expo064 = {
         "checkedAt": "2026-12-15",
         "note": "94 страны общей географии; 27 национальных и региональных павильонов. Уникальные посетители и площадь павильонов отдельно не указаны."
       }
+    },
+    {
+      "id": "medica-2027",
+      "title": "MEDICA 2027",
+      "start": "2027-11-15",
+      "end": "2027-11-18",
+      "country": "Германия",
+      "city": "Дюссельдорф",
+      "venue": "Messe Düsseldorf",
+      "topic": "Медицина и медицинские технологии",
+      "url": "https://www.medica-tradefair.com/",
+      "desc": "Международная профессиональная выставка медицинских технологий и здравоохранения. Объединяет производителей оборудования, разработчиков цифровых решений, медицинские учреждения и дистрибьюторов.",
+      "venueId": "messe-duesseldorf-venue",
+      "organizerIds": [
+        "messe-duesseldorf"
+      ],
+      "timezone": "Europe/Berlin",
+      "address": "Stockumer Kirchstraße 61, 40474 Düsseldorf, Germany",
+      "venueUrl": "https://www.messe-duesseldorf.de/",
+      "cover": "assets/events/medica-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/medica-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.medica-tradefair.com/"
+        }
+      ],
+      "summary": "Международная профессиональная выставка медицинских технологий и здравоохранения. Объединяет производителей оборудования, разработчиков цифровых решений, медицинские учреждения и дистрибьюторов.",
+      "description": [
+        "Международная профессиональная выставка медицинских технологий и здравоохранения. Объединяет производителей оборудования, разработчиков цифровых решений, медицинские учреждения и дистрибьюторов.",
+        "Деловая программа включает профессиональные форумы, конференции и презентации разработок."
+      ],
+      "themes": [
+        "Диагностика",
+        "Цифровая медицина",
+        "Реабилитация",
+        "Лабораторные технологии"
+      ],
+      "audience": "Профессиональные посетители",
+      "registration": "https://www.medica-tradefair.com/",
+      "registrationNote": "Стоимость и часы работы уточняются.",
+      "hours": [],
+      "materials": [],
+      "seriesId": "medica",
+      "organizerSearch": "Messe Düsseldorf",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
     }
   ],
   "organizers": [
@@ -5879,11 +5926,12 @@ window.Expo064 = {
     },
     {
       "id": "messe-duesseldorf",
-      "name": "Messe Düsseldorf",
-      "website": "https://foodafrica-expo.com/",
-      "description": "Соорганизатор Food Africa в Каире.",
+      "name": "Messe Düsseldorf GmbH",
+      "website": "https://www.messe-duesseldorf.de/",
+      "description": "Международный выставочный оператор Германии, организующий отраслевые выставки в Германии и других странах, в том числе MEDICA и Food Africa.",
       "sources": [
-        "https://foodafrica-expo.com/faq"
+        "https://foodafrica-expo.com/faq",
+        "https://www.messe-duesseldorf.de/"
       ],
       "checkedAt": "2026-12-05"
     },
@@ -6342,6 +6390,15 @@ window.Expo064 = {
       "address": "Вильпент, Франция",
       "url": "https://www.jec-world.events/",
       "timezone": "Europe/Paris"
+    },
+    {
+      "id": "messe-duesseldorf-venue",
+      "name": "Messe Düsseldorf",
+      "city": "Дюссельдорф",
+      "country": "Германия",
+      "address": "Stockumer Kirchstraße 61, 40474 Düsseldorf, Germany",
+      "url": "https://www.messe-duesseldorf.de/",
+      "timezone": "Europe/Berlin"
     }
   ]
 };
