@@ -22,3 +22,6 @@
 
 /* UVK covers: mask embedded dark corner pixels without changing artwork. */
 img[src*="assets/events/otpusk-expo-2027.webp"],img[src*="assets/events/region-innovaciy-yug-2027.webp"]{clip-path:inset(0 round 3% / 5.4%);}
+
+/* Remove embedded frame on editorial announcement without changing artwork. */
+img[src*="otpusk-expo-2027-anons.webp"]{clip-path:inset(2.4% 1.5% round 3% / 5.4%);}
