@@ -410,7 +410,13 @@ window.Expo064 = {
       "seriesId": "gitex",
       "organizerSearch": "inD",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": "17:00"
+      "closingTime": "17:00",
+      "previousEditionStats": {
+        "year": 2026,
+        "sourceUrl": "https://www.gitex.com/media/ahmed-bin-mohammed-opens-46th-edition-of-gitex-global-2026",
+        "checkedAt": "2026-12-15",
+        "note": "В пресс-релизе открытия указаны более 6000 экспонентов и участники из более 180 стран совместно с Expand North Star. Итоговый отчет не подтвержден; показатели не перенесены."
+      }
     },
     {
       "id": "zodchestvo",
