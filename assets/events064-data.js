@@ -5081,7 +5081,13 @@ window.Expo064 = {
       "ics": "exhibitions/med-ug-2027/event.ics",
       "seriesId": "med-ug",
       "materials": [],
-      "hours": []
+      "hours": [],
+      "previousEditionStats": {
+        "year": 2026,
+        "sourceUrl": "https://med-ug.proexpo.ru/",
+        "checkedAt": "2026-12-15",
+        "note": "Итоговые показатели выпуска 2026 не подтверждены. На сайте представлен обзор 2025 года; показатели не перенесены."
+      }
     },
     {
       "id": "metal-perm-2027",
@@ -5134,7 +5140,19 @@ window.Expo064 = {
       "ics": "exhibitions/metal-perm-2027/event.ics",
       "seriesId": "metal-perm",
       "materials": [],
-      "hours": []
+      "hours": [],
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 100,
+        "visitors": 3700,
+        "lowerBounds": [
+          "exhibitors",
+          "visitors"
+        ],
+        "sourceUrl": "https://metal.proexpo.ru/",
+        "checkedAt": "2026-12-15",
+        "note": "Итоговый блок 2026: специалисты из 50 городов России; число стран и площади не указаны."
+      }
     },
     {
       "id": "med-sib-2027",
@@ -5192,7 +5210,13 @@ window.Expo064 = {
           "open": "10:00",
           "close": "18:00"
         }
-      ]
+      ],
+      "previousEditionStats": {
+        "year": 2026,
+        "sourceUrl": "https://med-sib.proexpo.ru/",
+        "checkedAt": "2026-12-15",
+        "note": "На сайте есть обзор выпуска 2026, но числовые показатели не привязаны однозначно к итогам этого выпуска; оставлены прочерки."
+      }
     },
     {
       "id": "rudnik-2027",
