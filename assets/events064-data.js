@@ -5593,6 +5593,78 @@ window.Expo064 = {
         "checkedAt": "2026-12-15",
         "note": "60 000 посещений из 157 стран; 57 стран экспонентов; общая площадь."
       }
+    },
+    {
+      "id": "gulfood-2027",
+      "title": "Gulfood 2027",
+      "start": "2027-03-15",
+      "end": "2027-03-19",
+      "country": "ОАЭ",
+      "city": "Дубай",
+      "venue": "Dubai World Trade Centre и Dubai Exhibition Centre",
+      "topic": "Продукты питания и напитки",
+      "url": "https://www.gulfood.com/",
+      "desc": "Международная выставка продуктов питания, напитков и продовольственной торговли.",
+      "venueId": "dwtc-dec",
+      "organizerIds": [
+        "dwtc"
+      ],
+      "timezone": "Asia/Dubai",
+      "address": "Дубай, ОАЭ",
+      "venueUrl": "https://www.gulfood.com/",
+      "cover": "assets/events/gulfood-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/gulfood-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.gulfood.com/"
+        },
+        {
+          "name": "Стоимость билетов",
+          "url": "https://www.gulfood.com/ticket-prices"
+        }
+      ],
+      "checkedAt": "2026-12-15",
+      "summary": "Международная выставка продуктов питания, напитков и продовольственной торговли.",
+      "description": [
+        "Международная выставка продуктов питания, напитков и продовольственной торговли.",
+        "32-й выпуск на двух площадках. Страна-партнёр — Индия."
+      ],
+      "themes": [
+        "Продукты питания",
+        "Напитки",
+        "Продовольственная торговля"
+      ],
+      "audience": "Профессиональные посетители",
+      "registration": "https://visit.gulfood.com/",
+      "registrationNote": "Условия и стоимость посещения уточняйте при регистрации на официальном сайте.",
+      "hours": [
+        {
+          "label": "15–18 марта",
+          "open": "10:00",
+          "close": "18:00"
+        },
+        {
+          "label": "19 марта",
+          "open": "10:00",
+          "close": "17:00"
+        }
+      ],
+      "materials": [],
+      "seriesId": "gulfood",
+      "organizerSearch": "Dubai World Trade Centre",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 8500,
+        "visitors": null,
+        "countries": 195,
+        "exhibitionArea": 280000,
+        "sourceUrl": "https://www.gulfood.com/",
+        "checkedAt": "2026-12-15",
+        "note": "Более 8500 экспонентов."
+      }
     }
   ],
   "organizers": [
@@ -5951,6 +6023,15 @@ window.Expo064 = {
         "https://www.interzum.com/en/trade-fair/interzum/facts-figures/"
       ],
       "checkedAt": "2026-12-15"
+    },
+    {
+      "id": "dwtc",
+      "name": "Dubai World Trade Centre",
+      "website": "https://www.dwtc.com/",
+      "sources": [
+        "https://www.gulfood.com/"
+      ],
+      "checkedAt": "2026-12-15"
     }
   ],
   "venues": [
@@ -6133,6 +6214,15 @@ window.Expo064 = {
       "address": "Кёльн, Германия",
       "url": "https://www.koelnmesse.com/",
       "timezone": "Europe/Berlin"
+    },
+    {
+      "id": "dwtc-dec",
+      "name": "Dubai World Trade Centre и Dubai Exhibition Centre",
+      "city": "Дубай",
+      "country": "ОАЭ",
+      "address": "Дубай, ОАЭ",
+      "url": "https://www.gulfood.com/",
+      "timezone": "Asia/Dubai"
     }
   ]
 };
