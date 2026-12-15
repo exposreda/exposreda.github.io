@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:med-ural-2027@exposreda.ru
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Здравоохранение Урала 2027
+LOCATION:Екатеринбург\, ЭКСПО-бульвар 2
+URL:https://exposreda.ru/exhibitions/med-ural-2027/
+END:VEVENT
+END:VCALENDAR
