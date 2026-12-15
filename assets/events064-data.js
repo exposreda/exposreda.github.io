@@ -516,6 +516,7 @@ window.Expo064 = {
     },
     {
       "id": "ish-2027",
+      "previousEditionStats": {"year":2025,"exhibitors":2182,"visitors":163237,"sourceUrl":"https://ish.messefrankfurt.com/content/dam/messefrankfurt-redaktion/ish/2025/documents/en/ish25-mafo-charts-en.pdf#page=2"},
       "title": "ISH 2027",
       "start": "2027-03-15",
       "end": "2027-03-19",
@@ -745,6 +746,7 @@ window.Expo064 = {
     },
     {
       "id": "hannover-messe-2027",
+      "previousEditionStats": {"year":2026,"exhibitors":2900,"visitors":110000,"sourceUrl":"https://www.hannovermesse.de/en/discover/about-us/after-show-report/"},
       "title": "HANNOVER MESSE 2027",
       "start": "2027-04-05",
       "end": "2027-04-08",
