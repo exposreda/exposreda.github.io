@@ -3144,7 +3144,20 @@ window.Expo064 = {
       "seriesId": "household-spring",
       "organizerSearch": "ООО «МОККА Экспо Групп»",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 519,
+        "visitors": 15900,
+        "countries": 8,
+        "lowerBounds": [
+          "visitors"
+        ],
+        "sourceUrl": "https://www.crocus-expo.ru/press/news/?ELEMENT_ID=72688",
+        "visitorSourceUrl": "https://hhexpo.ru/novosti-vystavki",
+        "note": "Последний выпуск 8–10 сентября 2026 (осенний). Площадь экспозиции и павильонов не подтверждена.",
+        "checkedAt": "2026-12-15"
+      }
     },
     {
       "id": "christmasbox-2027",
@@ -3203,7 +3216,13 @@ window.Expo064 = {
       "seriesId": "christmasbox",
       "organizerSearch": "ООО «МАЙЕР ДЖЕЙ КО»",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "sourceUrl": "https://www.crocus-expo.ru/exhibition/?pav=2&year=2026",
+        "note": "Выпуск 17–19 марта 2026. Пресс-релиз ГК Mayer от 02.04.2026, опубликованный отраслевым изданием, сообщает 25 700+ специалистов из 31 страны для Игрушка Маркет и ChristmasBox Podarki с кросс-потоками HouseHold Expo и ChemiCos; отдельные показатели не подтверждены. https://kinder-info.ru/vsenovosti/novostirynka/IM2026_itogi/ . На сайте проекта показатели без указания года не использованы.",
+        "checkedAt": "2026-12-15"
+      }
     },
     {
       "id": "global-ingredients-2027",
@@ -3262,7 +3281,16 @@ window.Expo064 = {
       "seriesId": "global-ingredients",
       "organizerSearch": "МВК",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 172,
+        "visitors": 2355,
+        "countries": 4,
+        "sourceUrl": "https://new.ingred.ru/ru-RU/press/news/post26.aspx",
+        "note": "Итоговый отчёт 29 мая 2026, выпуск 28–30 апреля. На странице посетителей указано 5000+ м² экспозиции без явной привязки к году; в числовое поле не внесено. Площадь павильонов не подтверждена.",
+        "checkedAt": "2026-12-15"
+      }
     },
     {
       "id": "natmall-2027",
