@@ -27,7 +27,7 @@
   else if(cat==='Пропуск'){
  const tool=new URLSearchParams(location.hash.slice(1)).get('tool')||'pass';
  const tips={
- pass:['Подготовься к поездке','Проверь регистрацию у организатора. Добавь нужные стенды в маршрут, а подготовку контролируй по чек-листу.','hello',[['Мой маршрут',{section:'Пропуск',tool:'route'}],['Чек-листы',{section:'Пропуск',tool:'checklists'}]]],
+ pass:['Подготовься к поездке','Проверь регистрацию у организатора. Подготовку контролируй по чек-листу.','hello',[['Чек-листы',{section:'Пропуск',tool:'checklists'}]]],
  route:['Оставь время между встречами','Запиши компанию, номер стенда и цель встречи. После разговора сохрани договорённость и отметь посещение.','map',[['Как спланировать день',{article:17}]]],
  calculator:['Считай не только аренду','Включи логистику, персонал и резерв. Стоимость контакта считай по уникальным контактам, а ROI — по маржинальной прибыли за выбранный период.','calculator',[['Как читать смету',{article:48}],['Как оценить результат',{article:51}]]],
  checklists:['Сделай список своим','Выбери роль посетителя или участника. Добавь собственные задачи в нужный этап и отмечай только реально выполненные действия.','checklist',[['План подготовки',{article:47}]]],
@@ -38,7 +38,7 @@
  [title,copy,laptop,links]=tips[tool]||tips.pass;
  }
   else if(cat==='О проекте'){title='На стороне читателя';copy='Подсказки можно отключить в меню. Поиск и мои рекомендации нельзя купить — это часть принципов ЭКСПОСРЕДЫ.';links=[];laptop='hello';}
-  else if(cat==='Сохранённое'){title='Сохраним важное';copy='Сохраняй выставки и полезные статьи сердечком. Перед поездкой проверь даты и условия входа, а затем составь маршрут.';links=[calendar];laptop='heart';}
+  else if(cat==='Сохранённое'){title='Сохраним важное';copy='Сохраняй выставки и полезные статьи сердечком. Перед поездкой проверь даты и условия входа, и воспользуйся чек-листом.';links=[calendar];laptop='heart';}
   else if(cat==='Выставки'){title='Выставка начинается с задачи';copy='Выбирай событие по нужной аудитории и цели участия. Даты и организаторы собраны в афише.';links=[calendar];laptop='build';}
   else if(cat==='Люди'){title='За стендом — команда';copy='Обрати внимание, кто принимает решения, кто проводит показ и кто продолжает разговор после выставки.';links=[['Роли команды',{article:27}]];laptop='talk';}
   else if(cat==='Идеи'){title='Примерим идею к задаче';copy='Красивое решение полезно, когда помогает посетителю понять продукт, посмотреть его и начать разговор.';links=[['Проверить стенд с прохода',{article:13}]];laptop='idea';}
@@ -590,8 +590,9 @@ window.addEventListener('expo-budget-change',()=>{document.querySelectorAll('.ex
 })();
 
 
-/* Personal exhibition visit planner, local only. */
+/* Personal exhibition visit planner, local only. Temporarily disabled globally. */
 (() => {
+ return; // Enable only when exhibitor floor plans are available.
  const app=window.Expo064,key='expoVisitPlan1';if(!app?.events)return;
  const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
  function mount(){
