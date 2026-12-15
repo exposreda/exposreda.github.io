@@ -2720,7 +2720,13 @@ window.Expo064 = {
       "seriesId": "ros-gas-expo",
       "organizerSearch": "ФАРЭКСПО FAREXPO",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "sourceUrl": "https://www.rosgasexpo.ru/about/news/opublikovan_ofitsialnyy_post-reliz_vystavki2025/",
+        "checkedAt": "2026-12-15",
+        "note": "7–10 октября 2025. Совместно с Петербургским международным газовым форумом — 35,8 тыс. участников из 52 стран. Отдельные показатели выставки и площади не подтверждены. Выпуск 2026 перенесён на 2027."
+      }
     },
     {
       "id": "boilers-burners-2027",
@@ -2779,7 +2785,14 @@ window.Expo064 = {
       "seriesId": "boilers-burners",
       "organizerSearch": "ФАРЭКСПО FAREXPO",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "countries": 2,
+        "sourceUrl": "https://boilers-expo.ru/press/post/",
+        "checkedAt": "2026-12-15",
+        "note": "7–10 октября 2025. Экспоненты из России и Китая. Павильоны G и H совместно с двумя другими выставками; площади, число экспонентов и посещаемость не указаны. Выпуск 2026 перенесён на 2027."
+      }
     },
     {
       "id": "energy-efficiency-2027",
@@ -2838,7 +2851,13 @@ window.Expo064 = {
       "seriesId": "energy-efficiency",
       "organizerSearch": "ФАРЭКСПО FAREXPO",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "sourceUrl": "https://www.energysaving-expo.ru/press/post/",
+        "checkedAt": "2026-12-15",
+        "note": "7–10 октября 2025, совместно с РОС-ГАЗ-ЭКСПО и Котлы и горелки в павильонах G и H. Отдельные количественные показатели не опубликованы в пост-релизе."
+      }
     },
     {
       "id": "kub-expo-2027",
