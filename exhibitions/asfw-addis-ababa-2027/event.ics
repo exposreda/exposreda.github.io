@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:asfw-addis-ababa-2027@exposreda.ru
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+SUMMARY:ASFW Addis Ababa 2027
+LOCATION:Addis International Convention Center
+URL:https://exposreda.ru/exhibitions/asfw-addis-ababa-2027/
+END:VEVENT
+END:VCALENDAR
