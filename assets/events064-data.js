@@ -5689,6 +5689,52 @@ window.Expo064 = {
         "checkedAt": "2026-12-15",
         "note": "Более 8500 экспонентов."
       }
+    },
+    {
+      "id": "jec-world-2027",
+      "title": "JEC World 2027",
+      "start": "2027-03-02",
+      "end": "2027-03-04",
+      "country": "Франция",
+      "city": "Париж",
+      "venue": "Paris Nord Villepinte",
+      "topic": "Композитные материалы и технологии",
+      "url": "https://www.jec-world.events/",
+      "desc": "Международная выставка композитных материалов и технологий их производства.",
+      "venueId": "paris-nord-villepinte",
+      "organizerIds": [
+        "jec"
+      ],
+      "timezone": "Europe/Paris",
+      "address": "Вильпент, Франция",
+      "venueUrl": "https://www.jec-world.events/",
+      "cover": "assets/events/jec-world-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/jec-world-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.jec-world.events/"
+        }
+      ],
+      "checkedAt": "2026-12-15",
+      "summary": "Международная выставка композитных материалов и технологий их производства.",
+      "description": [
+        "Международная выставка композитных материалов и технологий их производства."
+      ],
+      "themes": [
+        "Композитные материалы",
+        "Оборудование",
+        "Переработка"
+      ],
+      "audience": "Профессиональные посетители",
+      "registration": "https://www.jec-world.events/",
+      "registrationNote": "Стоимость и часы работы уточняются.",
+      "hours": [],
+      "materials": [],
+      "seriesId": "jec-world",
+      "organizerSearch": "JEC",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
     }
   ],
   "organizers": [
@@ -6056,6 +6102,14 @@ window.Expo064 = {
         "https://www.gulfood.com/"
       ],
       "checkedAt": "2026-12-15"
+    },
+    {
+      "id": "jec",
+      "name": "JEC",
+      "website": "https://www.jeccomposites.com/",
+      "sources": [
+        "https://www.jec-world.events/"
+      ]
     }
   ],
   "venues": [
@@ -6247,6 +6301,15 @@ window.Expo064 = {
       "address": "Дубай, ОАЭ",
       "url": "https://www.gulfood.com/",
       "timezone": "Asia/Dubai"
+    },
+    {
+      "id": "paris-nord-villepinte",
+      "name": "Paris Nord Villepinte",
+      "city": "Париж",
+      "country": "Франция",
+      "address": "Вильпент, Франция",
+      "url": "https://www.jec-world.events/",
+      "timezone": "Europe/Paris"
     }
   ]
 };
