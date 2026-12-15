@@ -5466,6 +5466,57 @@ window.Expo064 = {
         "checkedAt": "2026-12-15",
         "note": "Опубликован список компаний и брендов 2026; итоговые агрегированные показатели не подтверждены. Брошюра с итогами 2025 не перенесена."
       }
+    },
+    {
+      "id": "canton-fair-2027",
+      "title": "Canton Fair 2027 — 141-я Кантонская ярмарка",
+      "start": "2027-04-15",
+      "end": "2027-05-05",
+      "country": "Китай",
+      "city": "Гуанчжоу",
+      "venue": "Canton Fair Complex",
+      "topic": "Международная торговля",
+      "url": "https://www.cantonfair.org.cn/",
+      "desc": "Международная многопрофильная торговая ярмарка в Гуанчжоу, проходящая в три этапа.",
+      "venueId": "canton-fair-complex",
+      "organizerIds": [
+        "china-foreign-trade-centre"
+      ],
+      "timezone": "Asia/Shanghai",
+      "address": "Гуанчжоу, Китай",
+      "venueUrl": "https://www.cantonfair.org.cn/",
+      "cover": "assets/events/canton-fair-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/canton-fair-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.cantonfair.org.cn/"
+        }
+      ],
+      "checkedAt": "2026-12-15",
+      "summary": "Международная многопрофильная торговая ярмарка в Гуанчжоу, проходящая в три этапа.",
+      "description": [
+        "Международная многопрофильная торговая ярмарка в Гуанчжоу, проходящая в три этапа.",
+        "15–19 апреля; 23–27 апреля; 1–5 мая. Между этапами перерывы."
+      ],
+      "themes": [
+        "Промышленность",
+        "Товары для дома",
+        "Текстиль"
+      ],
+      "audience": "Импортёры, закупщики и дистрибьюторы",
+      "registration": "https://www.cantonfair.org.cn/",
+      "registrationNote": "Условия регистрации уточняйте у организатора.",
+      "hours": [],
+      "materials": [],
+      "seriesId": "canton-fair",
+      "organizerSearch": "China Foreign Trade Centre",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ, созданная с помощью ИИ.",
+      "previousEditionStats": {
+        "year": 2026,
+        "note": "Итоговые показатели требуют проверки."
+      }
     }
   ],
   "organizers": [
@@ -5807,6 +5858,13 @@ window.Expo064 = {
         "https://www.asfw-online.com/"
       ],
       "checkedAt": "2026-12-15"
+    },
+    {
+      "id": "china-foreign-trade-centre",
+      "name": "China Foreign Trade Centre",
+      "country": "Китай",
+      "city": "Гуанчжоу",
+      "url": "https://www.cantonfair.org.cn/"
     }
   ],
   "venues": [
@@ -5971,6 +6029,15 @@ window.Expo064 = {
       "address": "Lemi Kura Sub City Woreda 13, Addis Ababa, Ethiopia",
       "url": "https://www.asfw-online.com/",
       "timezone": "Africa/Addis_Ababa"
+    },
+    {
+      "id": "canton-fair-complex",
+      "name": "Canton Fair Complex",
+      "city": "Гуанчжоу",
+      "country": "Китай",
+      "address": "Гуанчжоу, Китай",
+      "url": "https://www.cantonfair.org.cn/",
+      "timezone": "Asia/Shanghai"
     }
   ]
 };
