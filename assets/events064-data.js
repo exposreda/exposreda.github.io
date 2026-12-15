@@ -45,7 +45,15 @@ window.Expo064 = {
       "organizerContact": "https://woodexpo.ru/ru/about/Kontakty/",
       "organizerSearch": "ITE Group",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 92,
+        "countries": 6,
+        "sourceUrl": "https://www.woodexpo.ru/ru/about/news/2026/december/07/post-reliz-woodex-2026/",
+        "checkedAt": "2026-12-15",
+        "note": "1–4 декабря 2026. Посещаемость и площади не подтверждены итоговым релизом; цифры 180 экспонентов и 12200 м² на странице о выставке относятся к 2025 году."
+      }
     },
     {
       "id": "qube",
@@ -325,7 +333,19 @@ window.Expo064 = {
       "seriesId": "healthcare",
       "organizerSearch": "АО «ЭКСПОЦЕНТР»",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 800,
+        "countries": 12,
+        "lowerBounds": [
+          "exhibitors"
+        ],
+        "sourceUrl": "https://www.expocentr.ru/ru/news/otkrylas-rossiyskaya-nedelya-zdravookhraneniya-2026/",
+        "checkedAt": "2026-12-15",
+        "scope": "Совокупно выставки Российской недели здравоохранения",
+        "note": "7–10 декабря 2026. Число компаний и стран по сообщению организатора об открытии 7 декабря; итоговый отчёт не найден. Прогноз посещаемости не внесён. Площади не подтверждены."
+      }
     },
     {
       "id": "gitex",
@@ -4622,7 +4642,15 @@ window.Expo064 = {
           "open": "10:00",
           "close": "16:00"
         }
-      ]
+      ],
+      "previousEditionStats": {
+        "year": 2026,
+        "visitors": 6729,
+        "visitorCountries": 12,
+        "sourceUrl": "https://nmf-expo.ru/exhibition/vis_profile_26",
+        "checkedAt": "2026-12-15",
+        "note": "6–9 октября 2026. Число стран относится к посетителям; число экспонентов и площади за 2026 год не подтверждены. Итоговый отчёт: https://nmf-expo.ru/tpost/iul3b4cek1-nmf-ekspo2026-itogi-4i-mezhdunarodnoi-vi?amp=true"
+      }
     },
     {
       "id": "metallurgiya-litmash-2027",
