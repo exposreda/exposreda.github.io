@@ -130,7 +130,7 @@
         tabs.append(button);
         if (!archive) {
           const types = element('div', '', 'event-types064');
-          types.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:8px;flex:1 1 100%;width:100%';
+          types.style.display = 'contents';
           for (const [eventType, name] of [['exhibition','Выставки'],['forum','Форумы'],['conference','Конференции'],['congress','Конгрессы']]) {
             const typeButton = element('button', name);
             typeButton.type = 'button';
@@ -139,9 +139,15 @@
             typeButton.addEventListener('click', () => updateState(state, {eventType, archive:'', country:'',city:'',topic:'',venue:'',organizer:'',rec:'',admission:'',day:'',period:'all'}, false));
             types.append(typeButton);
           }
-          tabs.style.flexWrap = 'wrap';
+          tabs.classList.add('event-navigation064');
           tabs.append(types);
         }
+      }
+      if (!document.getElementById('event-navigation-style064')) {
+        const style = element('style');
+        style.id = 'event-navigation-style064';
+        style.textContent = '.archive-switch064.event-navigation064{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px!important;width:100%;margin:12px 0!important;box-sizing:border-box}.event-navigation064 button{width:100%!important;min-width:0!important;max-width:none!important;margin:0!important;min-height:44px;white-space:normal;box-sizing:border-box;padding:8px 4px!important;line-height:1.2}@media(max-width:600px){.archive-switch064.event-navigation064{grid-template-columns:repeat(2,minmax(0,1fr))}}';
+        document.head.append(style);
       }
       root.append(tabs);
       if (state.archive === '1') root.append(element('p', 'Здесь завершившиеся мероприятия: после указанного времени закрытия, а если оно неизвестно — после последнего дня. Избранное сохраняется.', 'muted'));
