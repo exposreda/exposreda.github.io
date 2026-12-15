@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:nmf-expo-2027@exposreda.ru
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271016
+SUMMARY:НМФ ЭКСПО 2027
+LOCATION:Красногорск\, Крокус Экспо\, павильон 1
+URL:https://exposreda.ru/exhibitions/nmf-expo-2027/
+END:VEVENT
+END:VCALENDAR
