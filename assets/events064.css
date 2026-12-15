@@ -19,3 +19,6 @@
 
 /* REC participation is an editorial attribute of an exhibition edition. */
 .rec-badge064{display:inline-flex!important;align-items:center;max-width:100%;margin:3px 8px 7px 0;padding:3px 8px;border:1px solid var(--accent);border-radius:6px;color:var(--accent)!important;background:var(--panel);font:650 12px/1.5 Manrope,Arial,sans-serif;text-decoration:none;overflow-wrap:anywhere;vertical-align:middle}.rec-badge064:hover{text-decoration:underline}.rec-badge064:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.calendar064 .calendar-tools .rec-filter064{display:flex;align-items:center;gap:10px;min-height:44px;margin-top:22px;cursor:pointer;font-size:14px}.calendar064 .rec-filter064 input[type=checkbox]{width:20px;height:20px;min-width:20px;margin:0;accent-color:var(--brand064)}.rec-support064{scroll-margin-top:24px}.rec-support064 .links064{margin-bottom:16px}@media(max-width:650px){.calendar064 .calendar-tools .rec-filter064{margin-top:0}}
+
+/* UVK covers: mask embedded dark corner pixels without changing artwork. */
+img[src*="assets/events/otpusk-expo-2027.webp"],img[src*="assets/events/region-innovaciy-yug-2027.webp"]{clip-path:inset(0 round 3% / 5.4%);}
