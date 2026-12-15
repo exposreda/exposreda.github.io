@@ -3904,7 +3904,13 @@ window.Expo064 = {
           "name": "Календарь Крокус Экспо",
           "url": "https://www.crocus-expo.ru/exhibition/?month=02&year=2027"
         }
-      ]
+      ],
+      "previousEditionStats": {
+        "year": 2026,
+        "sourceUrl": "https://www.tbforum.ru/",
+        "checkedAt": "2026-12-15",
+        "note": "18–20 февраля 2026: итоговые показатели не найдены; на официальной странице числовые итоги относятся к 2024 году."
+      }
     },
     {
       "country": "Россия",
@@ -4038,7 +4044,13 @@ window.Expo064 = {
           "name": "Календарь Крокус Экспо",
           "url": "https://www.crocus-expo.ru/exhibition/?month=02&year=2027"
         }
-      ]
+      ],
+      "previousEditionStats": {
+        "year": 2026,
+        "sourceUrl": "https://www.huntfishexpo.ru/",
+        "checkedAt": "2026-12-15",
+        "note": "Последний осенний выпуск 24–27 сентября 2026: итоговые показатели не найдены. На сайте опубликованы совместные итоги весеннего выпуска 26 февраля — 1 марта с Московским Boat Show: 609 компаний, 46 103 посетителя, 28 300 м²; перечислены пять зарубежных стран. Не переносим эти цифры на осенний выпуск."
+      }
     },
     {
       "id": "prodexpo-2027",
@@ -4453,7 +4465,20 @@ window.Expo064 = {
           "open": "10:00",
           "close": "16:30"
         }
-      ]
+      ],
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 150,
+        "visitors": 20000,
+        "lowerBounds": [
+          "exhibitors",
+          "visitors"
+        ],
+        "scope": "Совместно с BEAUNITY by InterCHARM; специалисты, не подтверждены как уникальные посетители.",
+        "sourceUrl": "https://rbeautyexpo.ru/about",
+        "checkedAt": "2026-12-15",
+        "note": "Конвенция завершилась 9 апреля 2026. Отдельные показатели R-BEAUTY, площади и страны не подтверждены."
+      }
     },
     {
       "id": "otpusk-expo-2027",
