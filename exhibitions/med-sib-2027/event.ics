@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:med-sib-2027@exposreda.ru
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Здравоохранение Сибири 2027
+LOCATION:Новосибирск\, ул. Станционная\, 104
+URL:https://exposreda.ru/exhibitions/med-sib-2027/
+END:VEVENT
+END:VCALENDAR
