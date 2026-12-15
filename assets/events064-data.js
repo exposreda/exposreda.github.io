@@ -2281,7 +2281,16 @@ window.Expo064 = {
       "seriesId": "zooindustry",
       "organizerSearch": "ЭкспоФорум-Интернэшнл EXPOFORUM",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 140,
+        "countries": 4,
+        "exhibitionArea": 9000,
+        "sourceUrl": "https://petindustry.expoforum.ru/ru/arhivy-vystavki/",
+        "checkedAt": "2026-12-15",
+        "note": "4500 специалистов совместно с Северо-Западным ветеринарным конгрессом; отдельная посещаемость не указана."
+      }
     },
     {
       "id": "ecology-big-city-2027",
@@ -2340,7 +2349,14 @@ window.Expo064 = {
       "seriesId": "ecology-big-city",
       "organizerSearch": "ЭкспоФорум-Интернэшнл EXPOFORUM",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitionArea": 5500,
+        "sourceUrl": "https://ecology.expoforum.ru/ru/",
+        "checkedAt": "2026-12-15",
+        "note": "6000 специалистов из 14 стран по форуму в целом. Площадь включает открытую территорию и экспозицию в павильоне; отдельно площадь павильона не указана."
+      }
     },
     {
       "id": "gkh-russia-2027",
@@ -2399,7 +2415,18 @@ window.Expo064 = {
       "seriesId": "gkh-russia",
       "organizerSearch": "ЭкспоФорум-Интернэшнл EXPOFORUM",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 41,
+        "visitors": 5000,
+        "visitorCountries": 7,
+        "lowerBounds": [
+          "visitors"
+        ],
+        "sourceUrl": "https://gkh.expoforum.ru/ru/arhivy-vystavki/",
+        "checkedAt": "2026-12-15"
+      }
     },
     {
       "id": "ipheb-2027",
