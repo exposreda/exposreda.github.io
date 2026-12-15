@@ -299,6 +299,16 @@ window.Expo064 = {
         "sourceName": "Центр поддержки экспорта Волгоградской области — анонс российской экспозиции",
         "checkedAt": "2026-12-06",
         "participationUrl": "https://myexport.exportcenter.ru/events/food-africa-2026-01122026-31122026/"
+      },
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 1400,
+        "visitors": 43000,
+        "countries": 52,
+        "exhibitionArea": 50000,
+        "sourceUrl": "https://foodafrica-expo.com/",
+        "checkedAt": "2026-12-15",
+        "note": "Официальный блок 2026 Edition at a Glance после завершения выставки; площадь gross space, не чистая площадь стендов. Отдельный итоговый отчет 2026 пока не доступен."
       }
     },
     {
@@ -5449,7 +5459,13 @@ window.Expo064 = {
           "open": "10:00",
           "close": "18:00"
         }
-      ]
+      ],
+      "previousEditionStats": {
+        "year": 2026,
+        "sourceUrl": "https://www.asfw-online.com/asfw-africa-sourcing-and-fashion-week/asfw-exhibitors/",
+        "checkedAt": "2026-12-15",
+        "note": "Опубликован список компаний и брендов 2026; итоговые агрегированные показатели не подтверждены. Брошюра с итогами 2025 не перенесена."
+      }
     }
   ],
   "organizers": [
