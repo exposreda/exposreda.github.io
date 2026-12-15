@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:canton-fair-2027-1@exposreda.ru
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270420
+SUMMARY:Canton Fair 2027 — этап 1
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://exposreda.ru/exhibitions/canton-fair-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:canton-fair-2027-2@exposreda.ru
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270428
+SUMMARY:Canton Fair 2027 — этап 2
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://exposreda.ru/exhibitions/canton-fair-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:canton-fair-2027-3@exposreda.ru
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:Canton Fair 2027 — этап 3
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://exposreda.ru/exhibitions/canton-fair-2027/
+END:VEVENT
+END:VCALENDAR
