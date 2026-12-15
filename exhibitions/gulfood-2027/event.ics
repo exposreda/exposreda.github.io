@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:gulfood-2027@exposreda.ru
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:Gulfood 2027
+LOCATION:Dubai World Trade Centre and Dubai Exhibition Centre\, Dubai\, UAE
+URL:https://exposreda.ru/exhibitions/gulfood-2027/
+END:VEVENT
+END:VCALENDAR
