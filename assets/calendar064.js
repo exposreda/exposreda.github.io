@@ -76,9 +76,10 @@
   app.renderCalendar = function(personal = false) {
     let state = app.calendarState();
     const params = new URLSearchParams(location.hash.slice(1));
+    state.eventType = ['exhibition','forum','conference','congress'].includes(params.get('eventType')) ? params.get('eventType') : 'exhibition';
     state.admission = ['free','paid','unknown'].includes(params.get('admission')) ? params.get('admission') : '';
     const stateKey = personal ? 'personal' : 'public';
-    const hasExplicitState = ['country', 'city', 'topic', 'venue', 'organizer', 'rec', 'admission', 'month', 'day', 'period', 'archive'].some(key => params.has(key));
+    const hasExplicitState = ['country', 'city', 'topic', 'venue', 'organizer', 'rec', 'admission', 'month', 'day', 'period', 'archive', 'eventType'].some(key => params.has(key));
     // Persist only stable facets, not expired calendar dates.
     const memoryKey = 'expoCalendarFacets1:' + stateKey;
     const facetKeys = ['country','city','topic','venue','organizer','rec','admission'];
@@ -110,14 +111,14 @@
       const a=event.visitorAdmission;
       return a && typeof a.text==='string' && a.text.trim() && typeof a.source==='string' && /^https?:\/\//i.test(a.source) && ['free','paid'].includes(a.kind) ? a.kind : 'unknown';
     };
-    const pool = app.events.filter(event => (personal ? ids.includes(event.id) : app.isArchived(event) === (state.archive === '1')) && (!state.admission || admissionKind(event) === state.admission));
+    const pool = app.events.filter(event => (personal ? ids.includes(event.id) : app.isArchived(event) === (state.archive === '1')) && (personal || (event.eventType || 'exhibition') === state.eventType) && (!state.admission || admissionKind(event) === state.admission));
     const root = element('section', '', 'calendar-view calendar064');
-    root.append(element('h2', personal ? 'Мои мероприятия' : state.archive === '1' ? 'Архив выставок' : 'Календарь выставок'));
+    root.append(element('h2', personal ? 'Мои мероприятия' : state.archive === '1' ? 'Архив мероприятий' : 'Афиша'));
     if (!personal) {
       const tabs = element('div', '', 'archive-switch064');
       tabs.setAttribute('role', 'group');
       tabs.setAttribute('aria-label', 'Афиша и архив');
-      for (const [archive, label] of [['', 'Афиша'], ['1', 'Архив выставок']]) {
+      for (const [archive, label] of [['', 'Афиша'], ['1', 'Архив мероприятий']]) {
         const button = element('button', label);
         button.type = 'button';
         button.classList.toggle('active', state.archive === archive);
@@ -127,9 +128,23 @@
           updateState(state, { archive, month: today.slice(0, 7), day: '', period: archive ? 'all' : '' }, false);
         });
         tabs.append(button);
+        if (!archive) {
+          const types = element('div', '', 'event-types064');
+          types.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:8px;flex:1 1 100%;width:100%';
+          for (const [eventType, name] of [['exhibition','Выставки'],['forum','Форумы'],['conference','Конференции'],['congress','Конгрессы']]) {
+            const typeButton = element('button', name);
+            typeButton.type = 'button';
+            typeButton.classList.toggle('active', state.eventType === eventType);
+            typeButton.setAttribute('aria-pressed', String(state.eventType === eventType));
+            typeButton.addEventListener('click', () => updateState(state, {eventType, archive:'', country:'',city:'',topic:'',venue:'',organizer:'',rec:'',admission:'',day:'',period:'all'}, false));
+            types.append(typeButton);
+          }
+          tabs.style.flexWrap = 'wrap';
+          tabs.append(types);
+        }
       }
       root.append(tabs);
-      if (state.archive === '1') root.append(element('p', 'Здесь завершившиеся выставки: после указанного времени закрытия, а если оно неизвестно — после последнего дня. Избранное сохраняется.', 'muted'));
+      if (state.archive === '1') root.append(element('p', 'Здесь завершившиеся мероприятия: после указанного времени закрытия, а если оно неизвестно — после последнего дня. Избранное сохраняется.', 'muted'));
     }
 
     const tools = element('div', '', 'calendar-tools');
@@ -260,7 +275,7 @@
     const explanation = state.period === 'all' ? 'Показаны все даты' : interval ? 'Период · ' + app.dateRange(interval[0], interval[1]) : '';
     root.append(element('p', explanation, 'muted'));
     const rows = pool.filter(event => app.matches(event, state)).sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title, 'ru'));
-    if (!rows.length) root.append(element('p', personal && !ids.length ? 'Пока нет сохранённых выставок. Добавляйте их с помощью сердечка.' : state.rec === '1' ? 'Нет выставок с подтверждённой поддержкой РЭЦ для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : state.archive === '1' ? 'В архиве нет выставок для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : 'Нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.'));
+    if (!rows.length) root.append(element('p', personal && !ids.length ? 'Пока нет сохранённых выставок. Добавляйте их с помощью сердечка.' : state.rec === '1' ? 'Нет выставок с подтверждённой поддержкой РЭЦ для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : state.archive === '1' ? 'В архиве нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : 'Нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.'));
     for (const event of rows) root.append(app.eventCard(event));
     return root;
   };
