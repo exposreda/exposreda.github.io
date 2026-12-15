@@ -5525,6 +5525,74 @@ window.Expo064 = {
         "year": 2026,
         "note": "Итоговые показатели требуют проверки."
       }
+    },
+    {
+      "id": "interzum-2027",
+      "title": "interzum 2027",
+      "start": "2027-05-11",
+      "end": "2027-05-14",
+      "country": "Германия",
+      "city": "Кёльн",
+      "venue": "Koelnmesse",
+      "topic": "Мебельное производство",
+      "url": "https://www.interzum.com/en/",
+      "desc": "Международная выставка материалов, комплектующих и технологий мебельного производства и интерьерного дизайна.",
+      "venueId": "koelnmesse",
+      "organizerIds": [
+        "koelnmesse"
+      ],
+      "timezone": "Europe/Berlin",
+      "address": "Кёльн, Германия",
+      "venueUrl": "https://www.koelnmesse.com/",
+      "cover": "assets/events/interzum-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/interzum-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальные данные",
+          "url": "https://www.interzum.com/en/trade-fair/interzum/facts-figures/"
+        }
+      ],
+      "checkedAt": "2026-12-15",
+      "summary": "Международная выставка материалов, комплектующих и технологий мебельного производства и интерьерного дизайна.",
+      "description": [
+        "Международная выставка материалов, комплектующих и технологий мебельного производства и интерьерного дизайна.",
+        "Выставка проходит раз в два года. Основная тема 2027 года — устойчивость бизнеса и адаптация к изменениям рынка."
+      ],
+      "themes": [
+        "Материалы и поверхности",
+        "Мебельная фурнитура",
+        "Текстиль и оборудование"
+      ],
+      "audience": "Профессиональные посетители",
+      "registration": "https://www.interzum.com/en/trade-fair/tickets/buy-tickets/",
+      "registrationNote": "Стоимость билетов 2027 уточняется.",
+      "hours": [
+        {
+          "label": "11–13 мая",
+          "open": "09:00",
+          "close": "18:00"
+        },
+        {
+          "label": "14 мая",
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ],
+      "materials": [],
+      "seriesId": "interzum",
+      "organizerSearch": "Koelnmesse GmbH",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": 1600,
+        "visitors": 60000,
+        "countries": 57,
+        "exhibitionArea": 176000,
+        "sourceUrl": "https://www.interzum.com/en/trade-fair/interzum/facts-figures/",
+        "checkedAt": "2026-12-15",
+        "note": "60 000 посещений из 157 стран; 57 стран экспонентов; общая площадь."
+      }
     }
   ],
   "organizers": [
@@ -5873,6 +5941,16 @@ window.Expo064 = {
       "country": "Китай",
       "city": "Гуанчжоу",
       "url": "https://www.cantonfair.org.cn/"
+    },
+    {
+      "id": "koelnmesse",
+      "name": "Koelnmesse GmbH",
+      "website": "https://www.koelnmesse.com/",
+      "description": "Международный выставочный организатор в Кёльне.",
+      "sources": [
+        "https://www.interzum.com/en/trade-fair/interzum/facts-figures/"
+      ],
+      "checkedAt": "2026-12-15"
     }
   ],
   "venues": [
@@ -6046,6 +6124,15 @@ window.Expo064 = {
       "address": "Гуанчжоу, Китай",
       "url": "https://www.cantonfair.org.cn/",
       "timezone": "Asia/Shanghai"
+    },
+    {
+      "id": "koelnmesse",
+      "name": "Koelnmesse",
+      "city": "Кёльн",
+      "country": "Германия",
+      "address": "Кёльн, Германия",
+      "url": "https://www.koelnmesse.com/",
+      "timezone": "Europe/Berlin"
     }
   ]
 };
