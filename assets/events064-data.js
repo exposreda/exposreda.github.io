@@ -552,7 +552,21 @@ window.Expo064 = {
       "seriesId": "ladya",
       "organizerSearch": "Ассоциация «Народные художественные промыслы России»",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": 1500,
+        "visitors": 75000,
+        "exhibitionArea": 17000,
+        "countries": 4,
+        "lowerBounds": [
+          "exhibitors",
+          "visitors"
+        ],
+        "sourceUrl": "https://nkhp.ru/exhibitions/exhibition/72/",
+        "checkedAt": "2026-12-15",
+        "note": "Участники включают индивидуальных мастеров и организации."
+      }
     },
     {
       "id": "ish-2027",
@@ -4888,7 +4902,12 @@ window.Expo064 = {
       "focus": "Сравнивайте технологии по степени готовности, требованиям к внедрению и подтверждённым результатам испытаний.",
       "registrationNote": "Вход свободный при предварительной регистрации.",
       "address": "Краснодар, ул. Конгрессная, 1",
-      "ics": "exhibitions/region-innovaciy-yug-2027/event.ics"
+      "ics": "exhibitions/region-innovaciy-yug-2027/event.ics",
+      "previousEditionStats": {
+        "sourceUrl": "https://riu.uvk-expo.ru/",
+        "checkedAt": "2026-12-15",
+        "note": "Итоговый отчет не найден при проверке; заявленные на сайте показатели не подтверждены как фактические."
+      }
     },
     {
       "id": "nmf-expo-2027",
@@ -5409,7 +5428,12 @@ window.Expo064 = {
           "open": "10:00",
           "close": "18:00"
         }
-      ]
+      ],
+      "previousEditionStats": {
+        "sourceUrl": "https://asfw-dakar.com/exhibitors/",
+        "checkedAt": "2026-12-15",
+        "note": "Доступен список экспонентов 2026; агрегированные итоги не подтверждены."
+      }
     },
     {
       "id": "asfw-addis-ababa-2027",
