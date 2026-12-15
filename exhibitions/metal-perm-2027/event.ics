@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:metal-perm-2027@exposreda.ru
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:Металлообработка. Металлургия 2027
+LOCATION:Пермь\, ш. Космонавтов\, 59
+URL:https://exposreda.ru/exhibitions/metal-perm-2027/
+END:VEVENT
+END:VCALENDAR
