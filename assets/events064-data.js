@@ -5178,6 +5178,122 @@ window.Expo064 = {
           "close": "16:00"
         }
       ]
+    },
+    {
+      "id": "asfw-dakar-2027",
+      "title": "ASFW Dakar 2027",
+      "start": "2027-04-15",
+      "end": "2027-04-17",
+      "city": "Дакар",
+      "country": "Сенегал",
+      "venue": "Centre des Expositions de Diamniadio",
+      "venueId": "diamniadio-expo",
+      "address": "Диамниадио, Дакар, Сенегал",
+      "url": "https://asfw-dakar.com/",
+      "topic": "Текстиль и лёгкая промышленность",
+      "desc": "Выставка текстильной, швейной и кожевенной промышленности Западной и Северной Африки.",
+      "summary": "Выставка текстильной, швейной и кожевенной промышленности Западной и Северной Африки.",
+      "description": [
+        "ASFW Dakar объединяет производителей тканей, одежды, кожи, оборудования и аксессуаров. В программе предусмотрены профессиональная конференция и показы дизайнеров. Темы конференции включают устойчивое производство, финансирование, логистику и инвестиции.",
+        "Для подготовки к посещению полезно определить требования к материалам, объёмам поставок, сертификации и срокам производства. Состав участников и программу следует уточнить у организатора."
+      ],
+      "themes": [
+        "Ткани и хлопок",
+        "Одежда и аксессуары",
+        "Кожа и обувь",
+        "Производственное оборудование"
+      ],
+      "audience": "Закупщики, производители одежды, дизайнеры и специалисты лёгкой промышленности.",
+      "timezone": "Africa/Dakar",
+      "venueUrl": "https://asfw-dakar.com/",
+      "registrationNote": "Только для профессиональных посетителей. Стоимость уточняется.",
+      "registration": "https://asfw-dakar.com/registration/",
+      "organizerIds": [
+        "trade-and-fairs"
+      ],
+      "organizerSearch": "Trade and Fairs Group",
+      "organizerContact": "https://www.tradeandfairs-eastafrica.com/",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://asfw-dakar.com/"
+        },
+        {
+          "name": "Регистрация",
+          "url": "https://asfw-dakar.com/registration/"
+        }
+      ],
+      "cover": "assets/events/asfw-dakar-2027.webp",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ, созданная с помощью ИИ; не фотография мероприятия.",
+      "ics": "exhibitions/asfw-dakar-2027/event.ics",
+      "seriesId": "asfw-dakar",
+      "materials": [],
+      "hours": [
+        {
+          "label": "Ежедневно",
+          "open": "10:00",
+          "close": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "asfw-addis-ababa-2027",
+      "title": "ASFW Addis Ababa 2027",
+      "start": "2027-11-25",
+      "end": "2027-11-28",
+      "city": "Аддис-Абеба",
+      "country": "Эфиопия",
+      "venue": "Addis International Convention Center",
+      "venueId": "addis-convention-center",
+      "address": "Lemi Kura Sub City Woreda 13, Addis Ababa, Ethiopia",
+      "url": "https://www.asfw-online.com/",
+      "topic": "Текстиль и лёгкая промышленность",
+      "desc": "Международная выставка текстиля, одежды, кожи и технологий лёгкой промышленности.",
+      "summary": "Международная выставка текстиля, одежды, кожи и технологий лёгкой промышленности.",
+      "description": [
+        "Тринадцатая выставка ASFW Addis посвящена цепочкам поставок лёгкой промышленности: от тканей и кожи до готовой одежды и производственного оборудования. Проект объединяет поставщиков, закупщиков и дизайнеров; в предыдущих выпусках проходили конференции и модные показы.",
+        "Для подготовки к посещению полезно определить требования к материалам, объёмам поставок, сертификации и срокам производства. Состав участников и программу следует уточнить у организатора."
+      ],
+      "themes": [
+        "Ткани и хлопок",
+        "Одежда и аксессуары",
+        "Кожа и обувь",
+        "Производственное оборудование"
+      ],
+      "audience": "Закупщики, производители одежды, дизайнеры и специалисты лёгкой промышленности.",
+      "timezone": "Africa/Addis_Ababa",
+      "venueUrl": "https://www.asfw-online.com/",
+      "registrationNote": "Только для профессиональных посетителей. Стоимость уточняется.",
+      "registration": "https://www.asfw-online.com/registration/",
+      "organizerIds": [
+        "trade-and-fairs"
+      ],
+      "organizerSearch": "Trade and Fairs Group",
+      "organizerContact": "https://www.tradeandfairs-eastafrica.com/",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.asfw-online.com/"
+        },
+        {
+          "name": "Регистрация",
+          "url": "https://www.asfw-online.com/registration/"
+        }
+      ],
+      "cover": "assets/events/asfw-addis-ababa-2027.webp",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ, созданная с помощью ИИ; не фотография мероприятия.",
+      "ics": "exhibitions/asfw-addis-ababa-2027/event.ics",
+      "seriesId": "asfw-addis-ababa",
+      "materials": [],
+      "hours": [
+        {
+          "label": "Ежедневно",
+          "open": "10:00",
+          "close": "18:00"
+        }
+      ]
     }
   ],
   "organizers": [
@@ -5507,6 +5623,18 @@ window.Expo064 = {
         "https://uvk-expo.ru/"
       ],
       "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "trade-and-fairs",
+      "name": "Trade and Fairs Group",
+      "website": "https://www.tradeandfairs-eastafrica.com/",
+      "description": "Trade and Fairs Group — выставочная группа, работающая с международными отраслевыми мероприятиями. Организацию ASFW осуществляет Trade and Fairs East Africa Ltd. (Кения), международные продажи ведёт Trade and Fairs Consulting GmbH (Германия).",
+      "sources": [
+        "https://www.tradeandfairs-eastafrica.com/",
+        "https://asfw-dakar.com/contact",
+        "https://www.asfw-online.com/"
+      ],
+      "checkedAt": "2026-12-15"
     }
   ],
   "venues": [
@@ -5653,6 +5781,24 @@ window.Expo064 = {
       "address": "Новосибирск, ул. Станционная, 104",
       "url": "https://med-sib.proexpo.ru/",
       "timezone": "Asia/Novosibirsk"
+    },
+    {
+      "id": "diamniadio-expo",
+      "name": "Centre des Expositions de Diamniadio",
+      "city": "Дакар",
+      "country": "Сенегал",
+      "address": "Диамниадио, Дакар, Сенегал",
+      "url": "https://asfw-dakar.com/",
+      "timezone": "Africa/Dakar"
+    },
+    {
+      "id": "addis-convention-center",
+      "name": "Addis International Convention Center",
+      "city": "Аддис-Абеба",
+      "country": "Эфиопия",
+      "address": "Lemi Kura Sub City Woreda 13, Addis Ababa, Ethiopia",
+      "url": "https://www.asfw-online.com/",
+      "timezone": "Africa/Addis_Ababa"
     }
   ]
 };
