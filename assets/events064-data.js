@@ -4030,7 +4030,21 @@ window.Expo064 = {
       "seriesId": "ces",
       "organizerSearch": "Consumer Technology Association (CTA)",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 4100,
+        "visitors": 148392,
+        "visitorCountries": 141,
+        "exhibitionArea": 241548,
+        "lowerBounds": [
+          "exhibitors",
+          "exhibitionArea"
+        ],
+        "sourceUrl": "https://www.ces.tech/press-releases/ces-2026-audit-shows-four-percent-growth-in-participation-as-innovators-showed-up-in-las-vegas/",
+        "checkedAt": "2026-12-15",
+        "note": "Аудит 31 марта 2026: общий охват включает 86679 отраслевых посетителей, 54676 сотрудников экспонентов и 7037 медиа. 141 страна, регион и территория. Чистая площадь более 2,6 млн кв. футов, пересчитана в м² с округлением вниз. Площадь павильонов не указана."
+      }
     },
     {
       "id": "miami-boat-show-2027",
@@ -5280,7 +5294,18 @@ window.Expo064 = {
           "open": "10:00",
           "close": "16:00"
         }
-      ]
+      ],
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 253,
+        "visitors": 5174,
+        "countries": 4,
+        "halls": 2,
+        "scope": "Рудник, Электротехника. Энергетика и Евразийский промышленный форум — совместный контекст итогового релиза",
+        "sourceUrl": "https://mine.proexpo.ru/tpost/p6umg6uls1-resursi-bez-granits-vistavka-rudnik-2026?amp=true",
+        "checkedAt": "2026-12-15",
+        "note": "27–29 октября. Площади не указаны; посетители из России и восьми перечисленных зарубежных стран."
+      }
     },
     {
       "id": "asfw-dakar-2027",
