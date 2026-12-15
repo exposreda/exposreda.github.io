@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:metallurgiya-litmash-2027@exposreda.ru
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:Металлургия. Литмаш. Аддитивные технологии — 2027
+LOCATION:Екатеринбург\, ЭКСПО-бульвар 2
+URL:https://exposreda.ru/exhibitions/metallurgiya-litmash-2027/
+END:VEVENT
+END:VCALENDAR
