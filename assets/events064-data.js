@@ -5752,7 +5752,21 @@ window.Expo064 = {
       "materials": [],
       "seriesId": "jec-world",
       "organizerSearch": "JEC",
-      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 1400,
+        "visits": 45000,
+        "exhibitionArea": 78000,
+        "countries": 94,
+        "lowerBounds": [
+          "visits",
+          "exhibitors"
+        ],
+        "sourceUrl": "https://www.jec-world.events/",
+        "checkedAt": "2026-12-15",
+        "note": "94 страны общей географии; 27 национальных и региональных павильонов. Уникальные посетители и площадь павильонов отдельно не указаны."
+      }
     }
   ],
   "organizers": [
