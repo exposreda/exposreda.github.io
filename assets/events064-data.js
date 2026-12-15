@@ -2514,7 +2514,14 @@ window.Expo064 = {
       "seriesId": "ipheb",
       "organizerSearch": "РЕСТЭК RESTEC",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 154,
+        "sourceUrl": "https://gotoipheb.ru/eng/after-show/2019/uchastnikam/",
+        "checkedAt": "2026-12-15",
+        "note": "7–9 апреля 2026, павильон H. Архив: 3000+ посетителей и 15+ стран экспонентов; главная страница https://gotoipheb.ru/ указывает 2500+ и 11 стран. Спорные показатели оставлены незаполненными; площади не подтверждены."
+      }
     },
     {
       "id": "welding-2027",
@@ -2573,7 +2580,18 @@ window.Expo064 = {
       "seriesId": "welding",
       "organizerSearch": "ЭкспоФорум-Интернэшнл EXPOFORUM",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "visitors": 8000,
+        "visitorCountries": 11,
+        "lowerBounds": [
+          "visitors"
+        ],
+        "sourceUrl": "https://welding.expoforum.ru/ru/arhivy-foruma/",
+        "checkedAt": "2026-12-15",
+        "note": "9–11 апреля 2025, последний выпуск по архиву. Более 140 компаний совокупно в выставочной и конгрессной программах; отдельное число экспонентов и площади не указаны."
+      }
     },
     {
       "id": "corrosion-protection-2027",
@@ -2632,7 +2650,18 @@ window.Expo064 = {
       "seriesId": "corrosion-protection",
       "organizerSearch": "ЭкспоФорум-Интернэшнл EXPOFORUM",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "visitors": 5000,
+        "visitorCountries": 7,
+        "lowerBounds": [
+          "visitors"
+        ],
+        "sourceUrl": "https://corrosion.expoforum.ru/ru/arhivy-vystavki-kongressa/",
+        "checkedAt": "2026-12-15",
+        "note": "22–24 апреля 2026. 60 компаний совокупно в выставочной и деловой программах; отдельное число экспонентов и площади не указаны."
+      }
     },
     {
       "id": "ros-gas-expo-2027",
