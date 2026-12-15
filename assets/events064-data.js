@@ -2916,7 +2916,18 @@ window.Expo064 = {
       "seriesId": "kub-expo",
       "organizerSearch": "ЭкспоФорум-Интернэшнл EXPOFORUM",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitionArea": 2500,
+        "lowerBounds": [
+          "exhibitionArea"
+        ],
+        "halls": 1,
+        "sourceUrl": "https://kub-expo.expoforum.ru/ru/",
+        "checkedAt": "2026-12-15",
+        "note": "Организатор сообщает более 10 000 посетителей-специалистов в итогах проекта, проходящего в рамках Форума труда; отдельный охват выставки не выделен однозначно. Экспозиция в павильоне Е (https://kub-expo.expoforum.ru/ru/itogi-vystavki/). Площадь павильона отдельно не указана."
+      }
     },
     {
       "id": "agrorus-2027",
@@ -2979,7 +2990,19 @@ window.Expo064 = {
       "seriesId": "agrorus",
       "organizerSearch": "ЭкспоФорум-Интернэшнл EXPOFORUM",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 170,
+        "visitors": 5000,
+        "lowerBounds": [
+          "exhibitors",
+          "visitors"
+        ],
+        "sourceUrl": "https://agrorus.expoforum.ru/ru/",
+        "checkedAt": "2026-12-15",
+        "note": "16–18 сентября 2026. Экспоненты из России и СНГ; число стран и площади не указаны в опубликованной сводке."
+      }
     },
     {
       "id": "neva-2027",
@@ -3038,7 +3061,20 @@ window.Expo064 = {
       "seriesId": "neva",
       "organizerSearch": "ВК НЕВА NEVA",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": 671,
+        "visitors": 41300,
+        "visitorCountries": 38,
+        "exhibitionArea": 45000,
+        "lowerBounds": [
+          "exhibitionArea"
+        ],
+        "sourceUrl": "https://www.nevainter.com/upload/releases/2025/post_release.pdf",
+        "checkedAt": "2026-12-15",
+        "note": "23–26 сентября 2025. Посещаемость округлена организатором до 41,3 тыс.; экспозиция включает павильоны, пассаж и улицу. Отдельная площадь павильонов не указана."
+      }
     },
     {
       "id": "promediatech-2027",
