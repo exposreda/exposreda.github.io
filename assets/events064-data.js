@@ -670,7 +670,15 @@ window.Expo064 = {
       "seriesId": "metalloobrabotka-svarka-ekb",
       "organizerSearch": "ПРО ЭКСПО",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": "15:00"
+      "closingTime": "15:00",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitionArea": 38000,
+        "scope": "Совместно с выставкой Металлургия. Литмаш. Аддитивные технологии",
+        "sourceUrl": "https://metal-ekb.proexpo.ru/",
+        "checkedAt": "2026-12-15",
+        "note": "Три павильона совместно. Отдельные итоговые показатели не подтверждены; цифры анонса 2027 и пострелиза 2025 не перенесены."
+      }
     },
     {
       "id": "mosbuild-2027",
@@ -4952,7 +4960,15 @@ window.Expo064 = {
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
       "ics": "exhibitions/metallurgiya-litmash-2027/event.ics",
       "materials": [],
-      "seriesId": "metallurgiya-litmash"
+      "seriesId": "metallurgiya-litmash",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitionArea": 38000,
+        "scope": "Совместно с выставкой Металлообработка. Сварка",
+        "sourceUrl": "https://metalmash.proexpo.ru/",
+        "checkedAt": "2026-12-15",
+        "note": "Три павильона совместно; отдельные итоговые показатели не подтверждены."
+      }
     },
     {
       "id": "med-ural-2027",
@@ -5004,7 +5020,15 @@ window.Expo064 = {
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
       "ics": "exhibitions/med-ural-2027/event.ics",
       "materials": [],
-      "seriesId": "med-ural"
+      "seriesId": "med-ural",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 130,
+        "visitors": 4500,
+        "sourceUrl": "https://med-ural.proexpo.ru/",
+        "checkedAt": "2026-12-15",
+        "note": "Итоговый блок организатора за 2026 год: 130 участников выставки, 4500 посетителей-специалистов. Площадь павильона 22000 м² указана в анонсе 2026, не является подтвержденной итоговой площадью экспозиции."
+      }
     },
     {
       "id": "med-ug-2027",
