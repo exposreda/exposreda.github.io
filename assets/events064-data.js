@@ -1657,7 +1657,17 @@ window.Expo064 = {
     },
     {
       "id": "agravia-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":953,"visitors":27215,"exhibitionArea":57200,"countries":32,"scope":"AGRAVIA и iAGRI — совместные итоги","sourceUrl":"https://agravia.org/press-release-feb-2026","areaSourceUrl":"https://agravia.org/stat","checkedAt":"2026-12-14"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 953,
+        "visitors": 27215,
+        "exhibitionArea": 57200,
+        "countries": 32,
+        "scope": "AGRAVIA и iAGRI — совместные итоги",
+        "sourceUrl": "https://agravia.org/press-release-feb-2026",
+        "areaSourceUrl": "https://agravia.org/stat",
+        "checkedAt": "2026-12-14"
+      },
       "title": "AGRAVIA 2027",
       "start": "2027-01-20",
       "end": "2027-01-22",
@@ -1724,7 +1734,17 @@ window.Expo064 = {
     },
     {
       "id": "iagri-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":953,"visitors":27215,"exhibitionArea":57200,"countries":32,"scope":"AGRAVIA и iAGRI — совместные итоги","sourceUrl":"https://agravia.org/press-release-feb-2026","areaSourceUrl":"https://agravia.org/stat","checkedAt":"2026-12-14"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 953,
+        "visitors": 27215,
+        "exhibitionArea": 57200,
+        "countries": 32,
+        "scope": "AGRAVIA и iAGRI — совместные итоги",
+        "sourceUrl": "https://agravia.org/press-release-feb-2026",
+        "areaSourceUrl": "https://agravia.org/stat",
+        "checkedAt": "2026-12-14"
+      },
       "title": "iAGRI 2027",
       "start": "2027-01-20",
       "end": "2027-01-22",
@@ -1791,7 +1811,18 @@ window.Expo064 = {
     },
     {
       "id": "nais-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":200,"countries":3,"lowerBounds":["exhibitors"],"scope":"НАИС и ДРОНТЕХ — совместные итоги","sourceUrl":"https://naisrussia.ru/news/tpost/ga3hfvcix1-vistavki-nais-i-dronteh-2026-uspeshno-za","checkedAt":"2026-12-14","note":"На официальных страницах расходятся данные о посетителях: более 12 500 и более 15 000; показатель не внесён."},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 200,
+        "countries": 3,
+        "lowerBounds": [
+          "exhibitors"
+        ],
+        "scope": "НАИС и ДРОНТЕХ — совместные итоги",
+        "sourceUrl": "https://naisrussia.ru/news/tpost/ga3hfvcix1-vistavki-nais-i-dronteh-2026-uspeshno-za",
+        "checkedAt": "2026-12-14",
+        "note": "На официальных страницах расходятся данные о посетителях: более 12 500 и более 15 000; показатель не внесён."
+      },
       "title": "НАИС 2027",
       "start": "2027-02-10",
       "end": "2027-02-11",
@@ -1869,7 +1900,16 @@ window.Expo064 = {
     },
     {
       "id": "dronetech-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":60,"lowerBounds":["exhibitors"],"sourceUrl":"https://naisrussia.ru/news/tpost/ga3hfvcix1-vistavki-nais-i-dronteh-2026-uspeshno-za","checkedAt":"2026-12-14","note":"Более 60 профильных производителей и разработчиков ДРОНТЕХ; совместные показатели НАИС и ДРОНТЕХ не являются отдельной статистикой ДРОНТЕХ."},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 60,
+        "lowerBounds": [
+          "exhibitors"
+        ],
+        "sourceUrl": "https://naisrussia.ru/news/tpost/ga3hfvcix1-vistavki-nais-i-dronteh-2026-uspeshno-za",
+        "checkedAt": "2026-12-14",
+        "note": "Более 60 профильных производителей и разработчиков ДРОНТЕХ; совместные показатели НАИС и ДРОНТЕХ не являются отдельной статистикой ДРОНТЕХ."
+      },
       "title": "ДРОНТЕХ 2027",
       "start": "2027-02-10",
       "end": "2027-02-11",
@@ -1943,7 +1983,12 @@ window.Expo064 = {
     },
     {
       "id": "miof-spring-2027",
-      "previousEditionStats": {"year":2026,"sourceUrl":"https://www.optica-expo.ru/optica/press/detail_news.php?ELEMENT_ID=72726","checkedAt":"2026-12-14","note":"Последний выпуск 23–25 сентября 2026; в проверенном итоговом сообщении числовые показатели не подтверждены."},
+      "previousEditionStats": {
+        "year": 2026,
+        "sourceUrl": "https://www.optica-expo.ru/optica/press/detail_news.php?ELEMENT_ID=72726",
+        "checkedAt": "2026-12-14",
+        "note": "Последний выпуск 23–25 сентября 2026; в проверенном итоговом сообщении числовые показатели не подтверждены."
+      },
       "title": "MIOF 2027 — весенняя оптическая выставка",
       "start": "2027-02-16",
       "end": "2027-02-18",
@@ -2027,7 +2072,19 @@ window.Expo064 = {
     },
     {
       "id": "artdom-2027",
-      "previousEditionStats": {"year":2026,"exhibitionArea":32000,"sourceUrl":"https://artdom-expo.com/","areaSourceUrl":"https://www.kaluga-gov.ru/news/61651/","checkedAt":"2026-12-14","note":"Организатор указывает более 450 брендов (не обязательно отдельных экспонентов) и более 45 000 посетителей; пресс-служба сообщает более 46 000 посещений. Уникальные посетители не подтверждены.","visits":46000,"lowerBounds":["visits"],"visitorSourceUrl":"https://salon.ru/news/zavershilas-mezhdunarodnaya-vystavka-dizajna-artdom-2026-77442"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitionArea": 32000,
+        "sourceUrl": "https://artdom-expo.com/",
+        "areaSourceUrl": "https://www.kaluga-gov.ru/news/61651/",
+        "checkedAt": "2026-12-14",
+        "note": "Организатор указывает более 450 брендов (не обязательно отдельных экспонентов) и более 45 000 посетителей; пресс-служба сообщает более 46 000 посещений. Уникальные посетители не подтверждены.",
+        "visits": 46000,
+        "lowerBounds": [
+          "visits"
+        ],
+        "visitorSourceUrl": "https://salon.ru/news/zavershilas-mezhdunarodnaya-vystavka-dizajna-artdom-2026-77442"
+      },
       "title": "ARTDOM 2027",
       "start": "2027-02-18",
       "end": "2027-02-20",
@@ -2874,7 +2931,20 @@ window.Expo064 = {
       "seriesId": "promediatech",
       "organizerSearch": "Крокус Экспо БилдЭкспо",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": 190,
+        "visitors": 5000,
+        "exhibitionArea": 8000,
+        "lowerBounds": [
+          "exhibitors",
+          "visitors"
+        ],
+        "sourceUrl": "https://www.pmtf.ru/pmtf/press/press.php",
+        "note": "Последний подтверждённый выпуск 11–12 декабря 2025; число стран и площадь павильона не указаны. Площадь общая по пост-релизу.",
+        "checkedAt": "2026-12-15"
+      }
     },
     {
       "id": "composite-expo-2027",
@@ -2933,7 +3003,20 @@ window.Expo064 = {
       "seriesId": "composite-expo",
       "organizerSearch": "Выставочная компания «Мир-Экспо»",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 168,
+        "visitors": 6000,
+        "countries": 6,
+        "lowerBounds": [
+          "visitors"
+        ],
+        "sourceUrl": "https://www.composite-expo.ru/about/exhibition-archive/composite-expo-2026.html",
+        "areaSourceUrl": "https://www.composite-expo.ru/about/exhibition-archive.html",
+        "note": "Площадь не внесена: пост-релиз сообщает более 6500 м², архив — 10500 м². Совместно с Полиуретанэкс: 294 экспонента, около 15000 м², более 7000 посетителей; не суммировать.",
+        "checkedAt": "2026-12-15"
+      }
     },
     {
       "id": "polyurethanex-2027",
@@ -2992,7 +3075,17 @@ window.Expo064 = {
       "seriesId": "polyurethanex",
       "organizerSearch": "Выставочная компания «Мир-Экспо»",
       "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 126,
+        "countries": 6,
+        "exhibitionArea": 5600,
+        "sourceUrl": "https://www.polyurethanex.ru/about/exhibition-archive/polyurethanex-2026.html",
+        "areaSourceUrl": "https://www.polyurethanex.ru/about/exhibition-archive.html",
+        "note": "Отдельная посещаемость не опубликована. Совместно с Композит-Экспо: 294 экспонента, около 15000 м², более 7000 посетителей по итоговому отчёту; на обзорной странице более 7500. Не суммировать.",
+        "checkedAt": "2026-12-15"
+      }
     },
     {
       "id": "household-spring-2027",
@@ -3232,7 +3325,14 @@ window.Expo064 = {
     },
     {
       "id": "securika-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":306,"visitors":16190,"visitorType":"unique","countries":7,"sourceUrl":"https://securika-moscow.ru/ru/about/news/2026/may/05/post-reliz-securika-moscow-2026/"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 306,
+        "visitors": 16190,
+        "visitorType": "unique",
+        "countries": 7,
+        "sourceUrl": "https://securika-moscow.ru/ru/about/news/2026/may/05/post-reliz-securika-moscow-2026/"
+      },
       "title": "Securika Moscow 2027",
       "start": "2027-04-21",
       "end": "2027-04-23",
@@ -3297,7 +3397,17 @@ window.Expo064 = {
     },
     {
       "id": "worldfood-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":873,"visitors":21800,"lowerBounds":["visitors"],"countries":30,"sourceUrl":"https://world-food.ru/ru/media/news/worldfood-moscow-2026-post-reliz/","exhibitorSourceUrl":"https://world-food.ru/ru/media/news/vystavka-worldfood-moscow-2026-zavershilas/"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 873,
+        "visitors": 21800,
+        "lowerBounds": [
+          "visitors"
+        ],
+        "countries": 30,
+        "sourceUrl": "https://world-food.ru/ru/media/news/worldfood-moscow-2026-post-reliz/",
+        "exhibitorSourceUrl": "https://world-food.ru/ru/media/news/vystavka-worldfood-moscow-2026-zavershilas/"
+      },
       "title": "WorldFood Moscow 2027",
       "start": "2027-09-14",
       "end": "2027-09-17",
@@ -3357,7 +3467,17 @@ window.Expo064 = {
     },
     {
       "id": "cemat-2027",
-      "previousEditionStats": {"year":2026,"exhibitors":164,"visitors":9000,"lowerBounds":["visitors"],"exhibitionArea":13000,"countries":7,"sourceUrl":"https://www.cemat-russia.ru/en/news/cemat-russia-2026-key-figures-highlights/"},
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 164,
+        "visitors": 9000,
+        "lowerBounds": [
+          "visitors"
+        ],
+        "exhibitionArea": 13000,
+        "countries": 7,
+        "sourceUrl": "https://www.cemat-russia.ru/en/news/cemat-russia-2026-key-figures-highlights/"
+      },
       "title": "CeMAT RUSSIA 2027",
       "start": "2027-09-14",
       "end": "2027-09-16",
