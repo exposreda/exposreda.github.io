@@ -204,7 +204,19 @@ window.Expo064 = {
       "seriesId": "art-basel",
       "organizerSearch": "Art Basel",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 272,
+        "visitors": 76000,
+        "countries": 40,
+        "lowerBounds": [
+          "countries"
+        ],
+        "sourceUrl": "https://www.artbasel.com/stories/art-basel-miami-beach-concludes-its-24th-edition-with-strong-sales-and-widespread-acclaim-for-its-reimagined-showfloor",
+        "checkedAt": "2026-12-15",
+        "note": "2–6 декабря, включая VIP-дни. Страны и территории экспонентов; VIP из более 100 стран. Уникальность посетителей не уточнена."
+      }
     },
     {
       "id": "food-africa",
@@ -4095,7 +4107,17 @@ window.Expo064 = {
       "seriesId": "miami-boat-show",
       "organizerSearch": "Informa Markets",
       "coverCaption": "Иллюстрация создана с помощью ИИ, не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "visitors": 100000,
+        "lowerBounds": [
+          "visitors"
+        ],
+        "sourceUrl": "https://www.miamiboatshow.com/?source=ev",
+        "checkedAt": "2026-12-15",
+        "note": "Итоги 2026: более 100000 посетителей. Число брендов и продуктов не приравнено к числу экспонентов."
+      }
     },
     {
       "country": "Россия",
