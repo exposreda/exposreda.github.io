@@ -4120,7 +4120,18 @@ window.Expo064 = {
       "materials": [],
       "seriesId": "prodexpo",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": "16:00"
+      "closingTime": "16:00",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 2017,
+        "visitors": 66333,
+        "visits": 110113,
+        "exhibitionArea": 90296,
+        "countries": 37,
+        "sourceUrl": "https://www.prod-expo.ru/ru/media/press/index.php?id4=20743",
+        "checkedAt": "2026-12-15",
+        "note": "9–12 февраля 2026. Страны посетителей: 103 в пострелизе, 102 в новости от 28.10.2026; показатель не унифицирован. Площадь павильонов отдельно не подтверждена."
+      }
     },
     {
       "id": "textillegprom-2027",
@@ -4192,7 +4203,21 @@ window.Expo064 = {
       "materials": [],
       "seriesId": "textillegprom",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": "15:00"
+      "closingTime": "15:00",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 100,
+        "visitors": 10800,
+        "countries": 13,
+        "visitorCountries": 41,
+        "lowerBounds": [
+          "exhibitors",
+          "visitors"
+        ],
+        "sourceUrl": "https://textilexpo.ru/en/results_of_textillegprom_autumn2026",
+        "checkedAt": "2026-12-15",
+        "note": "15–17 сентября 2026. Организатор отмечает совместное проведение пяти выставок; посещаемость приведена в его отчёте о ТЕКСТИЛЬЛЕГПРОМ, отдельный аудит пересечений не указан. Площадь не подтверждена."
+      }
     },
     {
       "id": "skladtech-2027",
