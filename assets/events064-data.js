@@ -166,7 +166,13 @@ window.Expo064 = {
       "registrationLabel": "Билеты у организатора",
       "organizerSearch": "ООО «МДТС»",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": "19:00"
+      "closingTime": "19:00",
+      "previousEditionStats": {
+        "year": 2026,
+        "sourceUrl": "https://comiccon.ru/",
+        "checkedAt": "2026-12-15",
+        "note": "Официальный сайт подтверждает даты 3–6 декабря. СМИ цитируют итоги организатора: 45000 гостей и более 150 компаний (https://www.kinometro.ru/news/show/name/comicconigromir_itogi_07122026); прямой итоговый отчет не найден, показатели оставлены незаполненными."
+      }
     },
     {
       "id": "art-basel",
@@ -493,7 +499,13 @@ window.Expo064 = {
       "seriesId": "zodchestvo",
       "organizerSearch": "Союз архитекторов России",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "sourceUrl": "https://zodchestvo.com/media/news/41358/",
+        "checkedAt": "2026-12-15",
+        "note": "Официальные итоги завершившегося 6 ноября 2025 фестиваля посвящены награждению; агрегированные показатели не подтверждены."
+      }
     },
     {
       "id": "ladya",
@@ -4016,7 +4028,13 @@ window.Expo064 = {
       "seriesId": "canada-gateway-expo-2027",
       "organizerSearch": "World Trade Developers Inc.",
       "coverCaption": "Редакционная афиша ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "closingTime": ""
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "sourceUrl": "https://canadagatewayexpo.ca/",
+        "checkedAt": "2026-12-15",
+        "note": "Организатор подтверждает проведение 23 августа 2026 в Brampton; количественные итоги не опубликованы в проверенном обзоре. Пять стран сети организатора не являются географией участников."
+      }
     },
     {
       "id": "ces-2027",
