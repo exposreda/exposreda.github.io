@@ -6897,6 +6897,17 @@ window.Expo064 = {
         "https://bsf-summit.ru/"
       ],
       "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "avtometkhim",
+      "name": "АВТОМЕТХИМ",
+      "website": "https://www.amhim.ru/",
+      "description": "Ассоциация служб КИПиА предприятий химических отраслей промышленности, разработчиков и производителей приборов автоматизации и систем управления.",
+      "sources": [
+        "https://www.amhim.ru/",
+        "https://www.amhim.ru/about"
+      ],
+      "checkedAt": "2026-12-16"
     }
   ],
   "venues": [
