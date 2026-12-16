@@ -5990,6 +5990,66 @@ window.Expo064 = {
         "exhibitionArea": null,
         "note": "Ожидается подтверждение организатора."
       }
+    },
+    {
+      "id": "petfair-vietnam-2027",
+      "title": "Petfair Vietnam 2027",
+      "start": "2027-06-23",
+      "end": "2027-06-25",
+      "country": "Вьетнам",
+      "city": "Хошимин",
+      "venue": "Saigon Exhibition & Convention Center (SECC)",
+      "topic": "Зооиндустрия и товары для животных",
+      "url": "https://petfair-vietnam.com/",
+      "desc": "4-я международная выставка зооиндустрии во Вьетнаме. Объединяет производителей кормов, аксессуаров и товаров для домашних животных, поставщиков оборудования, дистрибьюторов и специалистов отрасли.",
+      "venueId": "secc-ho-chi-minh",
+      "organizerIds": [
+        "veas"
+      ],
+      "timezone": "Asia/Ho_Chi_Minh",
+      "address": "Хошимин, Вьетнам",
+      "venueUrl": "https://secc.com.vn/",
+      "cover": "assets/events/petfair-vietnam-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/petfair-vietnam-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://petfair-vietnam.com/"
+        },
+        {
+          "name": "Календарь VEAS",
+          "url": "https://veas.com.vn/event-calendar/"
+        }
+      ],
+      "summary": "4-я международная выставка зооиндустрии во Вьетнаме. Объединяет производителей кормов, аксессуаров и товаров для домашних животных, поставщиков оборудования, дистрибьюторов и специалистов отрасли.",
+      "description": [
+        "4-я международная выставка зооиндустрии во Вьетнаме. Объединяет производителей кормов, аксессуаров и товаров для домашних животных, поставщиков оборудования, дистрибьюторов и специалистов отрасли.",
+        "Основные направления: корма, уход и гигиена, аксессуары, оборудование для зообизнеса и услуги для домашних животных."
+      ],
+      "themes": [
+        "Корма",
+        "Аксессуары",
+        "Груминг",
+        "Гигиена",
+        "Зообизнес"
+      ],
+      "audience": "Производители, дистрибьюторы, закупщики и специалисты зооиндустрии",
+      "registration": "https://petfair-vietnam.com/",
+      "registrationNote": "Стоимость и часы работы уточняются.",
+      "hours": [],
+      "materials": [],
+      "seriesId": "petfair-vietnam",
+      "organizerSearch": "VEAS",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "countries": null,
+        "exhibitionArea": null,
+        "note": "Ожидается подтверждение организатора."
+      }
     }
   ],
   "organizers": [
