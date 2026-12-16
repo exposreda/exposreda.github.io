@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:kip-asutp-novokuznetsk-2027@exposreda.ru
+DTSTAMP:20261216T200000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:КИП и АСУТП: сделано в России — Новокузнецк
+LOCATION:Новокузнецк
+URL:https://exposreda.ru/exhibitions/kip-asutp-novokuznetsk-2027/
+END:VEVENT
+END:VCALENDAR
