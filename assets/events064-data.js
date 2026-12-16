@@ -6379,6 +6379,34 @@ window.Expo064 = {
       "registrationNote": "Стоимость по запросу.",
       "materials": [],
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
+    },
+    {
+      "id": "b2b-pr-forum-2027",
+      "title": "B2B PR+ FORUM 2027",
+      "eventType": "forum",
+      "start": "2027-02-10",
+      "end": "2027-02-10",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "Уточняется",
+      "topic": "PR, B2B, корпоративные коммуникации",
+      "url": "https://interforums.ru/",
+      "desc": "Профессиональный форум по связям с общественностью и корпоративным коммуникациям в B2B. Аудитория — руководители и специалисты PR, маркетинга и корпоративных коммуникаций. Программа и условия участия уточняются у организатора.",
+      "organizerIds": [
+        "interforum"
+      ],
+      "organizerSearch": "InterForum",
+      "timezone": "Europe/Moscow",
+      "cover": "assets/events/b2b-pr-forum-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/b2b-pr-forum-2027/event.ics",
+      "sources": [
+        "https://interforums.ru/"
+      ],
+      "checkedAt": "2026-12-16",
+      "registrationNote": "Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
     }
   ],
   "organizers": [
@@ -6808,6 +6836,16 @@ window.Expo064 = {
       "description": "Организатор профессиональных мероприятий пищевой промышленности и АПК.",
       "sources": [
         "https://sfm.events/"
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "interforum",
+      "name": "InterForum",
+      "website": "https://interforums.ru/",
+      "description": "Организатор профессиональных деловых форумов.",
+      "sources": [
+        "https://interforums.ru/"
       ],
       "checkedAt": "2026-12-16"
     }
