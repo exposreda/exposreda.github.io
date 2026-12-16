@@ -6177,6 +6177,30 @@ window.Expo064 = {
         "exhibitionArea": null,
         "note": "Подтверждённые итоговые показатели предыдущей выставки уточняются."
       }
+    },
+    {
+      "id": "food-brand-time-to-market-2027",
+      "title": "FOOD BRAND: TIME TO MARKET 2027",
+      "eventType": "conference",
+      "start": "2027-05-18",
+      "end": "2027-05-18",
+      "country": "Россия",
+      "city": "Онлайн",
+      "venue": "Онлайн",
+      "topic": "Маркетинг, FMCG, ритейл",
+      "url": "",
+      "desc": "Онлайн-конференция по запуску новых продуктов питания, проверке спроса и развитию брендов.",
+      "organizerIds": [],
+      "organizerSearch": "Глобал Форум",
+      "timezone": "Europe/Moscow",
+      "cover": "assets/events/food-brand-time-to-market-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/food-brand-time-to-market-2027/event.ics",
+      "checkedAt": "2026-12-15",
+      "registrationNote": "Платное участие, стоимость уточняется.",
+      "materials": [],
+      "sources": [],
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
     }
   ],
   "organizers": [
