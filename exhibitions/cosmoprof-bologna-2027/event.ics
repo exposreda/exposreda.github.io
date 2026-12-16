@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:cosmoprof-bologna-2027@exposreda.ru
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Cosmoprof Worldwide Bologna 2027
+LOCATION:BolognaFiere\, Italy
+URL:https://exposreda.ru/exhibitions/cosmoprof-bologna-2027/
+END:VEVENT
+END:VCALENDAR

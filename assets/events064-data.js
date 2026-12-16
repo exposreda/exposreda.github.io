@@ -5814,6 +5814,62 @@ window.Expo064 = {
       "seriesId": "medica",
       "organizerSearch": "Messe Düsseldorf",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
+    },
+    {
+      "id": "cosmoprof-bologna-2027",
+      "title": "Cosmoprof Worldwide Bologna 2027",
+      "start": "2027-03-18",
+      "end": "2027-03-21",
+      "country": "Италия",
+      "city": "Болонья",
+      "venue": "BolognaFiere",
+      "topic": "Косметика и индустрия красоты",
+      "url": "https://www.cosmoprof.com/",
+      "desc": "Международная профессиональная выставка косметики, парфюмерии и индустрии красоты. Объединяет производителей, поставщиков сырья и упаковки, дистрибьюторов и специалистов салонного бизнеса.",
+      "venueId": "bolognafiere",
+      "organizerIds": [
+        "bolognafiere-cosmoprof"
+      ],
+      "timezone": "Europe/Rome",
+      "address": "Болонья, Италия",
+      "venueUrl": "https://www.bolognafiere.it/",
+      "cover": "assets/events/cosmoprof-bologna-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/cosmoprof-bologna-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.cosmoprof.com/"
+        }
+      ],
+      "summary": "Международная профессиональная выставка косметики, парфюмерии и индустрии красоты. Объединяет производителей, поставщиков сырья и упаковки, дистрибьюторов и специалистов салонного бизнеса.",
+      "description": [
+        "Международная профессиональная выставка косметики, парфюмерии и индустрии красоты. Объединяет производителей, поставщиков сырья и упаковки, дистрибьюторов и специалистов салонного бизнеса.",
+        "Выставка охватывает готовую продукцию, профессиональную косметику и производственную цепочку индустрии красоты."
+      ],
+      "themes": [
+        "Косметика",
+        "Парфюмерия",
+        "Упаковка",
+        "Ингредиенты",
+        "Салонное оборудование"
+      ],
+      "audience": "Профессиональные посетители",
+      "registration": "https://www.cosmoprof.com/",
+      "registrationNote": "Стоимость и часы работы уточняются.",
+      "hours": [],
+      "materials": [],
+      "seriesId": "cosmoprof-bologna",
+      "organizerSearch": "BolognaFiere Cosmoprof",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "countries": null,
+        "exhibitionArea": null,
+        "note": "Ожидается подтверждение организатора."
+      }
     }
   ],
   "organizers": [
@@ -6190,6 +6246,15 @@ window.Expo064 = {
       "sources": [
         "https://www.jec-world.events/"
       ]
+    },
+    {
+      "id": "bolognafiere-cosmoprof",
+      "name": "BolognaFiere Cosmoprof S.p.A.",
+      "website": "https://www.cosmoprof.com/",
+      "description": "Организатор международных профессиональных выставок индустрии красоты под брендом Cosmoprof.",
+      "sources": [
+        "https://www.cosmoprof.com/"
+      ]
     }
   ],
   "venues": [
@@ -6399,6 +6464,15 @@ window.Expo064 = {
       "address": "Stockumer Kirchstraße 61, 40474 Düsseldorf, Germany",
       "url": "https://www.messe-duesseldorf.de/",
       "timezone": "Europe/Berlin"
+    },
+    {
+      "id": "bolognafiere",
+      "name": "BolognaFiere",
+      "city": "Болонья",
+      "country": "Италия",
+      "address": "Болонья, Италия",
+      "url": "https://www.bolognafiere.it/",
+      "timezone": "Europe/Rome"
     }
   ]
 };
