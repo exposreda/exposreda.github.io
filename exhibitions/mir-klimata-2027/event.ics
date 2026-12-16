@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+BEGIN:VEVENT
+UID:mir-klimata-2027@exposreda.ru
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:Мир Климата / CLIMATexpo 2027
+LOCATION:Красногорск\, Крокус Экспо
+URL:https://exposreda.ru/exhibitions/mir-klimata-2027/
+END:VEVENT
+END:VCALENDAR
