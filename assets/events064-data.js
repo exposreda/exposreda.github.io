@@ -6887,6 +6887,16 @@ window.Expo064 = {
         "https://rosconf.ru/"
       ],
       "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "bsf",
+      "name": "Business Summit of Future (BSF)",
+      "website": "https://bsf-summit.ru/",
+      "description": "Организатор деловых конференций, форумов и саммитов.",
+      "sources": [
+        "https://bsf-summit.ru/"
+      ],
+      "checkedAt": "2026-12-16"
     }
   ],
   "venues": [
