@@ -6169,7 +6169,16 @@ window.Expo064 = {
       "seriesId": "uzglass",
       "organizerSearch": "Y T International Enterprise Inc.",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "previousEditionStats": {"year":2026,"exhibitors":108,"visitors":3108,"countries":null,"exhibitionArea":null,"pavilionArea":null,"checkedAt":"2026-12-16","note":"Официальные данные организатора Y T International Enterprise Inc., получены по электронной почте 16.12.2026. Посетители — профессиональные."}
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 108,
+        "visitors": 3108,
+        "countries": null,
+        "exhibitionArea": null,
+        "pavilionArea": null,
+        "checkedAt": "2026-12-16",
+        "note": "Официальные данные организатора Y T International Enterprise Inc., получены по электронной почте 16.12.2026. Посетители — профессиональные."
+      }
     },
     {
       "id": "food-brand-time-to-market-2027",
@@ -6343,6 +6352,33 @@ window.Expo064 = {
         "exhibitionArea": null,
         "note": "Итоговая статистика ноябрьского выпуска 2026 года требует подтверждения."
       }
+    },
+    {
+      "id": "ryba-2027",
+      "title": "РЫБА 2027",
+      "eventType": "conference",
+      "start": "2027-02-09",
+      "end": "2027-02-11",
+      "country": "Россия",
+      "city": "Санкт-Петербург",
+      "venue": "Уточняется",
+      "topic": "Аквакультура",
+      "url": "https://sfm.events/ryba",
+      "desc": "XII Международная конференция «Технологии и практика полного цикла». Профессиональная площадка для специалистов аквакультуры, рыбоводческих предприятий, производителей оборудования и кормов, научных организаций и инвесторов.",
+      "organizerIds": [
+        "sfera-congress"
+      ],
+      "timezone": "Europe/Moscow",
+      "cover": "assets/events/ryba-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/ryba-2027/event.ics",
+      "sources": [
+        "https://sfm.events/ryba"
+      ],
+      "checkedAt": "2026-12-16",
+      "registrationNote": "Стоимость по запросу.",
+      "materials": [],
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
     }
   ],
   "organizers": [
@@ -6764,6 +6800,16 @@ window.Expo064 = {
       "name": "Ассоциация предприятий индустрии климата (АПИК)",
       "country": "Россия",
       "description": "Отраслевое объединение, указанное на официальном сайте выставки в качестве соорганизатора."
+    },
+    {
+      "id": "sfera-congress",
+      "name": "Сфера Конгресс",
+      "website": "https://sfm.events/",
+      "description": "Организатор профессиональных мероприятий пищевой промышленности и АПК.",
+      "sources": [
+        "https://sfm.events/"
+      ],
+      "checkedAt": "2026-12-16"
     }
   ],
   "venues": [
