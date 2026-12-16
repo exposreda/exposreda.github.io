@@ -5870,6 +5870,66 @@ window.Expo064 = {
         "exhibitionArea": null,
         "note": "Ожидается подтверждение организатора."
       }
+    },
+    {
+      "id": "rubber-tyre-vietnam-2027",
+      "title": "Rubber & Tyre Vietnam 2027",
+      "start": "2027-06-09",
+      "end": "2027-06-11",
+      "country": "Вьетнам",
+      "city": "Хошимин",
+      "venue": "Saigon Exhibition & Convention Center (SECC)",
+      "topic": "Резиновая промышленность и производство шин",
+      "url": "https://rubber-tyre.com.vn/",
+      "desc": "13-я международная выставка резиновой промышленности и производства шин во Вьетнаме. Объединяет поставщиков сырья, оборудования и технологий переработки резины, производителей шин и промышленных резинотехнических изделий.",
+      "venueId": "secc-ho-chi-minh",
+      "organizerIds": [
+        "veas"
+      ],
+      "timezone": "Asia/Ho_Chi_Minh",
+      "address": "Хошимин, Вьетнам",
+      "venueUrl": "https://secc.com.vn/",
+      "cover": "assets/events/rubber-tyre-vietnam-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/rubber-tyre-vietnam-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://rubber-tyre.com.vn/"
+        },
+        {
+          "name": "Календарь VEAS",
+          "url": "https://veas.com.vn/event-calendar/"
+        }
+      ],
+      "summary": "13-я международная выставка резиновой промышленности и производства шин во Вьетнаме. Объединяет поставщиков сырья, оборудования и технологий переработки резины, производителей шин и промышленных резинотехнических изделий.",
+      "description": [
+        "13-я международная выставка резиновой промышленности и производства шин во Вьетнаме. Объединяет поставщиков сырья, оборудования и технологий переработки резины, производителей шин и промышленных резинотехнических изделий.",
+        "Основные направления: сырьё и добавки, оборудование для смешивания и формования, вулканизация, испытания и контроль качества, производство и переработка шин."
+      ],
+      "themes": [
+        "Каучук и резина",
+        "Шины",
+        "Сырьё и добавки",
+        "Производственное оборудование",
+        "Контроль качества"
+      ],
+      "audience": "Производители, инженеры, закупщики и поставщики",
+      "registration": "https://rubber-tyre.com.vn/",
+      "registrationNote": "Стоимость и часы работы уточняются.",
+      "hours": [],
+      "materials": [],
+      "seriesId": "rubber-tyre-vietnam",
+      "organizerSearch": "VEAS",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "countries": null,
+        "exhibitionArea": null,
+        "note": "Ожидается подтверждение организатора."
+      }
     }
   ],
   "organizers": [
@@ -6255,6 +6315,15 @@ window.Expo064 = {
       "sources": [
         "https://www.cosmoprof.com/"
       ]
+    },
+    {
+      "id": "veas",
+      "name": "Minh Vi Exhibition and Advertisement Services Co., Ltd. (VEAS)",
+      "url": "https://veas.com.vn/",
+      "website": "https://veas.com.vn/",
+      "country": "Вьетнам",
+      "city": "Хошимин",
+      "description": "Организатор международных отраслевых выставок во Вьетнаме."
     }
   ],
   "venues": [
@@ -6473,6 +6542,15 @@ window.Expo064 = {
       "address": "Болонья, Италия",
       "url": "https://www.bolognafiere.it/",
       "timezone": "Europe/Rome"
+    },
+    {
+      "id": "secc-ho-chi-minh",
+      "name": "Saigon Exhibition & Convention Center (SECC)",
+      "city": "Хошимин",
+      "country": "Вьетнам",
+      "address": "Хошимин, Вьетнам",
+      "url": "https://secc.com.vn/",
+      "website": "https://secc.com.vn/"
     }
   ]
 };
