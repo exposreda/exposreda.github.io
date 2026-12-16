@@ -93,7 +93,18 @@
     else location.href = new URL(event.ics, document.baseURI).href;
   }
 
+  function fixOrganizerLinks(event) {
+    const orgs=(event.organizerIds||[]).map(id=>app.organizers.find(o=>o.id===id)).filter(Boolean);
+    if(!orgs.length)return;
+    const link=o=>{const a=document.createElement('a');a.href=new URL('organizers/'+encodeURIComponent(o.id)+'/',document.baseURI).href;a.textContent=o.name;return a;};
+    const top=document.querySelector('.event-org064');
+    if(top){top.replaceChildren(document.createTextNode('Организатор · '));orgs.forEach((o,i)=>{if(i)top.append(document.createTextNode(' · '));top.append(link(o));});}
+    const entries=[...document.querySelectorAll('.organizer-entry064')];
+    if(entries.length){const parent=entries[0].parentNode;entries.forEach(n=>n.remove());orgs.forEach(o=>{const entry=document.createElement('div');entry.className='organizer-entry064';const h=document.createElement('h3');h.append(link(o));const links=document.createElement('div');links.className='links064';const profile=link(o);profile.textContent='Профиль организатора';links.append(profile);const calendar=document.createElement('a');calendar.href=app.homeURL({section:'Афиша',period:'all',organizer:o.id});calendar.textContent='Выставки организатора';links.append(calendar);try{const u=new URL(o.website||o.url||'');if(u.protocol==='https:'||u.protocol==='http:'){const a=document.createElement('a');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Официальный сайт';links.append(a);}}catch(_){}entry.append(h,links);parent.insertBefore(entry,parent.querySelector('h2')?.nextSibling||null);});}
+  }
+
   if (event) {
+    fixOrganizerLinks(event);
     const about = document.querySelector('.about064');
     const lead = document.querySelector('.lead064');
     const normalizeText = value => String(value || '').replace(/\s+/g, ' ').trim();
