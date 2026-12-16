@@ -9,7 +9,7 @@ window.ExpoHome06811={select:selectHome06811,rubrics:window.ExpoHomeConfig06811}
 /* UI */
 (() => {
  const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;};
- function articleLink(item,cls,text){const a=el('a',cls,text);a.href='articles/'+item.id+'/';a.addEventListener('click',e=>{if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();openArticle(item.id);});return a;}
+ function articleLink(item,cls,text){const a=el('a',cls,text);a.href='articles/'+(item.slug||item.id)+'/';a.addEventListener('click',e=>{if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();openArticle(item.id);});return a;}
  function favorite(item){const b=el('button','home-heart06811');b.type='button';heart052(b,saved.includes(item.id));b.setAttribute('aria-label',(saved.includes(item.id)?'Убрать из избранного: ':'В избранное: ')+item.title);b.addEventListener('click',()=>{saved=saved.includes(item.id)?saved.filter(id=>id!==item.id):[...saved,item.id];put51('expoSaved',JSON.stringify(saved));render();});return b;}
  function cover(item,eager=false){const img=el('img','rubric-cover06811');img.src=item.cover;img.alt='Обложка: '+item.title;img.width=1920;img.height=1080;img.loading=eager?'eager':'lazy';if(eager)img.fetchPriority='high';return img;}
  function rubricLink(name){const a=el('a','rubric-name06811',name);a.href='./#'+new URLSearchParams({section:'Материалы',rubric:name});a.addEventListener('click',e=>{if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();go({section:'Материалы',rubric:name});window.scrollTo(0,0);});return a;}
