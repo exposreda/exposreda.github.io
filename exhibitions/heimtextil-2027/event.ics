@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//EXPO Calendar//RU
+BEGIN:VEVENT
+UID:heimtextil-2027@exposreda.ru
+DTSTAMP:20261216T060000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Heimtextil 2027
+LOCATION:Messe Frankfurt\, Frankfurt am Main\, Germany
+URL:https://exposreda.ru/exhibitions/heimtextil-2027/
+END:VEVENT
+END:VCALENDAR

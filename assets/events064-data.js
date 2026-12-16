@@ -6050,6 +6050,73 @@ window.Expo064 = {
         "exhibitionArea": null,
         "note": "Ожидается подтверждение организатора."
       }
+    },
+    {
+      "id": "heimtextil-2027",
+      "title": "Heimtextil 2027",
+      "start": "2027-01-12",
+      "end": "2027-01-15",
+      "country": "Германия",
+      "city": "Франкфурт-на-Майне",
+      "venue": "Messe Frankfurt",
+      "topic": "Домашний и контрактный текстиль",
+      "url": "https://heimtextil.messefrankfurt.com/frankfurt/en.html",
+      "desc": "Международная выставка домашнего и контрактного текстиля во Франкфурте-на-Майне. Представляет ткани для интерьера, готовые изделия, ковры, материалы для гостиничного бизнеса, текстильный дизайн и новые тенденции отрасли.",
+      "venueId": "messe-frankfurt",
+      "organizerIds": [
+        "messe-frankfurt"
+      ],
+      "timezone": "Europe/Berlin",
+      "address": "Ludwig-Erhard-Anlage 1, 60327 Frankfurt am Main",
+      "venueUrl": "https://ish.messefrankfurt.com/frankfurt/en/planning-preparation/arrival-stay.html",
+      "cover": "assets/events/heimtextil-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/heimtextil-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://heimtextil.messefrankfurt.com/frankfurt/en.html"
+        },
+        {
+          "name": "Посещение и часы работы",
+          "url": "https://heimtextil.messefrankfurt.com/frankfurt/en/planning-preparation/visitors.html"
+        },
+        {
+          "name": "Итоги 2026",
+          "url": "https://heimtextil.messefrankfurt.com/frankfurt/en/profile.html"
+        }
+      ],
+      "summary": "Международная выставка домашнего и контрактного текстиля во Франкфурте-на-Майне. Представляет ткани для интерьера, готовые изделия, ковры, материалы для гостиничного бизнеса, текстильный дизайн и новые тенденции отрасли.",
+      "description": [
+        "Международная выставка домашнего и контрактного текстиля во Франкфурте-на-Майне. Представляет ткани для интерьера, готовые изделия, ковры, материалы для гостиничного бизнеса, текстильный дизайн и новые тенденции отрасли.",
+        "Программа включает направления интерьерного дизайна, текстиля для гостиниц, систем сна и тренды Heimtextil 2027/28."
+      ],
+      "themes": [
+        "Домашний текстиль",
+        "Контрактный текстиль",
+        "Ковры",
+        "Интерьерные ткани",
+        "Текстильный дизайн"
+      ],
+      "audience": "Только профессиональные посетители",
+      "registration": "https://heimtextil.messefrankfurt.com/frankfurt/en/planning-preparation/visitors.html",
+      "registrationNote": "Платные билеты на официальном сайте. 12–14 января 09:00–18:00; 15 января 09:00–17:00.",
+      "hours": [],
+      "materials": [],
+      "seriesId": "heimtextil",
+      "organizerSearch": "Messe Frankfurt",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 3000,
+        "visitors": 48000,
+        "countries": null,
+        "exhibitionArea": null,
+        "sourceUrl": "https://heimtextil.messefrankfurt.com/frankfurt/en/profile.html",
+        "checkedAt": "2026-12-16",
+        "note": "Округлённые показатели официального профиля выставки."
+      },
+      "checkedAt": "2026-12-16"
     }
   ],
   "organizers": [
