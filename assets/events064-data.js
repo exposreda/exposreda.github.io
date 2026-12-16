@@ -6169,14 +6169,7 @@ window.Expo064 = {
       "seriesId": "uzglass",
       "organizerSearch": "Y T International Enterprise Inc.",
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
-      "previousEditionStats": {
-        "year": 2026,
-        "exhibitors": null,
-        "visitors": null,
-        "countries": null,
-        "exhibitionArea": null,
-        "note": "Подтверждённые итоговые показатели предыдущей выставки уточняются."
-      }
+      "previousEditionStats": {"year":2026,"exhibitors":108,"visitors":3108,"countries":null,"exhibitionArea":null,"pavilionArea":null,"checkedAt":"2026-12-16","note":"Официальные данные организатора Y T International Enterprise Inc., получены по электронной почте 16.12.2026. Посетители — профессиональные."}
     },
     {
       "id": "food-brand-time-to-market-2027",
