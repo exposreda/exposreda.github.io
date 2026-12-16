@@ -6407,6 +6407,35 @@ window.Expo064 = {
       "registrationNote": "Условия уточняются.",
       "materials": [],
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
+    },
+    {
+      "id": "eurasian-pharma-forum-2027",
+      "title": "Евразийский фармацевтический форум 2027",
+      "eventType": "forum",
+      "start": "2027-03-03",
+      "end": "2027-03-04",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "Сафмар Грандъ Москва",
+      "topic": "Фармацевтика",
+      "url": "https://eurasian-pharma.com/ru",
+      "desc": "Профессиональный деловой форум фармацевтической отрасли, посвящённый развитию рынка лекарственных средств в странах ЕАЭС, регулированию, производству и взаимодействию участников рынка.",
+      "organizerIds": [
+        "r-conf"
+      ],
+      "organizerSearch": "Р-Конф",
+      "timezone": "Europe/Moscow",
+      "cover": "assets/events/eurasian-pharma-forum-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/eurasian-pharma-forum-2027/event.ics",
+      "sources": [
+        "https://eurasian-pharma.com/ru",
+        "https://rosconf.ru/"
+      ],
+      "checkedAt": "2026-12-16",
+      "registrationNote": "Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
     }
   ],
   "organizers": [
@@ -6846,6 +6875,16 @@ window.Expo064 = {
       "description": "Организатор профессиональных деловых форумов.",
       "sources": [
         "https://interforums.ru/"
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "r-conf",
+      "name": "Р-Конф",
+      "website": "https://rosconf.ru/",
+      "description": "Организатор отраслевых деловых конференций и форумов.",
+      "sources": [
+        "https://rosconf.ru/"
       ],
       "checkedAt": "2026-12-16"
     }
