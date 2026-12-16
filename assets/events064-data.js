@@ -6190,7 +6190,9 @@ window.Expo064 = {
       "topic": "Маркетинг, FMCG, ритейл",
       "url": "",
       "desc": "Онлайн-конференция по запуску новых продуктов питания, проверке спроса и развитию брендов.",
-      "organizerIds": [],
+      "organizerIds": [
+        "global-forum"
+      ],
       "organizerSearch": "Глобал Форум",
       "timezone": "Europe/Moscow",
       "cover": "assets/events/food-brand-time-to-market-2027.webp",
@@ -6600,6 +6602,15 @@ window.Expo064 = {
       "id": "yt-international-enterprise",
       "name": "Y T International Enterprise Inc.",
       "description": "Организатор международных отраслевых выставок, включая UZGLASS, AfriGlass и Windex Africa, по информации организатора."
+    },
+    {
+      "id": "global-forum",
+      "name": "Глобал Форум",
+      "description": "«Глобал Форум» организует профессиональные конференции с 2007 года. Среди представленных направлений — маркетинг, продажи, FMCG, розничная торговля и развитие продуктов.",
+      "website": "",
+      "checkedAt": "2026-12-15",
+      "sources": [],
+      "email": "a.rozina@globalforums.ru"
     }
   ],
   "venues": [
