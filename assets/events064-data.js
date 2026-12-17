@@ -1,6 +1,71 @@
 window.Expo064 = {
   "events": [
     {
+  "id": "reklamny-hab-severnoy-stolitsy-2027",
+  "title": "Рекламный хаб Северной столицы 2027",
+  "start": "2027-02-04",
+  "end": "2027-02-05",
+  "topic": "Реклама, маркетинг и корпоративные закупки",
+  "url": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/",
+  "summary": "Деловое B2B-мероприятие для рекламной отрасли, маркетинга и корпоративных закупок.",
+  "description": [
+    "Рекламный хаб Северной столицы пройдёт 4–5 февраля 2027 года в КВЦ «Экспофорум». Формат предусматривает прямые деловые переговоры поставщиков рекламных услуг с представителями крупных компаний.",
+    "В мероприятии участвуют рекламные агентства, поставщики корпоративной продукции, операторы наружной и цифровой рекламы, медиакомпании и организаторы мероприятий.",
+    "Для специалистов по маркетингу это возможность сравнить предложения подрядчиков и обсудить условия сотрудничества. Актуальный состав участников и программу следует уточнять у организатора."
+  ],
+  "themes": [
+    "Рекламные услуги, продвижение брендов и цифровые коммуникации.",
+    "Корпоративные подарки, сувенирная продукция и B2B-переговоры."
+  ],
+  "audience": "Руководители маркетинга, рекламы и закупок, рекламные агентства и поставщики корпоративной продукции.",
+  "focus": "Рекомендация редакции: подготовьте перечень задач и вопросов к потенциальным подрядчикам, чтобы сравнить предложения по единым критериям.",
+  "country": "Россия",
+  "city": "Санкт-Петербург",
+  "venue": "КВЦ «Экспофорум»",
+  "venueId": "expoforum-spb",
+  "desc": "Деловое B2B-мероприятие для рекламной отрасли, маркетинга и корпоративных закупок.",
+  "practical": "",
+  "organizerIds": [
+    "expoforum-international"
+  ],
+  "organizerContact": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/",
+  "registration": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/",
+  "registrationLabel": "Официальный сайт",
+  "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+  "timezone": "Europe/Moscow",
+  "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
+  "venueUrl": "https://www.expoforum.ru/",
+  "checkedAt": "2026-12-17",
+  "sources": [
+    {
+      "name": "Официальный календарь Экспофорума",
+      "url": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/"
+    },
+    {
+      "name": "Новости организатора",
+      "url": "https://www.expoforum.ru/news/reklamnyj-dialog-2027-jekspoforum-soberjot-teh-kto-pokupaet-i-kto-sozdajot/"
+    }
+  ],
+  "sourcePresentation": "text",
+  "cover": "assets/events/reklamny-hab-severnoy-stolitsy-2027.webp",
+  "poster": "",
+  "ics": "exhibitions/reklamny-hab-severnoy-stolitsy-2027/event.ics",
+  "hours": [],
+  "age": "",
+  "override": null,
+  "materials": [],
+  "seriesId": "reklamny-hab-severnoy-stolitsy",
+  "organizerSearch": "ЭкспоФорум-Интернэшнл EXPOFORUM",
+  "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+  "closingTime": "",
+  "previousEditionStats": {
+    "year": null,
+    "exhibitors": null,
+    "visitors": null,
+    "exhibitionArea": null
+  }
+},
+    {
   "id": "kip-asutp-novy-urengoy-2027",
   "title": "КИП и АСУТП: сделано в России — Новый Уренгой",
   "eventType": "conference",
