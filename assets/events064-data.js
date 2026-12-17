@@ -7153,6 +7153,146 @@ window.Expo064 = {
       "registrationNote": "Условия уточняются.",
       "materials": [],
       "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
+    },
+    {
+      "id": "upakexpo-2027",
+      "title": "UPAKEXPO 2027",
+      "start": "2027-01-26",
+      "end": "2027-01-29",
+      "topic": "Упаковка и упаковочное оборудование",
+      "url": "https://upakexpo.ru/",
+      "summary": "Международная выставка упаковочных решений для пищевой и непищевой промышленности.",
+      "description": [
+        "UPAKEXPO 2027 пройдёт 26–29 января 2027 года в Москве, ВДНХ ЭКСПО. Организатор — EXPO FUSION.",
+        "Основная упаковочная экспозиция расположится в павильоне № 69. Бизнес-форум объединит производителей, дистрибьюторов и отраслевых экспертов.",
+        "В 2026 году совместный альянс собрал более 1 000 компаний и более 31 000 посетителей. Отдельные показатели выставки не подтверждены."
+      ],
+      "themes": [
+        "Упаковочные машины, фасовка и розлив.",
+        "Упаковочные материалы, маркировка и автоматизация."
+      ],
+      "audience": "Производители упаковки, технологи, инженеры, закупщики и специалисты пищевой и непищевой промышленности.",
+      "focus": "Сравните производительность линий, расход материалов и возможности интеграции с действующим производством.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "ВДНХ ЭКСПО",
+      "venueId": "vdnh",
+      "desc": "Международная выставка упаковочных решений для пищевой и непищевой промышленности.",
+      "practical": "",
+      "organizerIds": [
+        "expo-fusion"
+      ],
+      "organizerContact": "https://expo-fusion.ru/",
+      "registration": "https://upakexpo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Москва, проспект Мира, 119, павильоны № 69 и № 75",
+      "venueUrl": "https://expo.vdnh.ru/",
+      "checkedAt": "2026-12-17",
+      "sources": [
+        {
+          "name": "Официальный сайт UPAKEXPO 2027",
+          "url": "https://upakexpo.ru/"
+        },
+        {
+          "name": "Союз переработчиков пластмасс",
+          "url": "https://www.rusopp.org/pressa/novosti/ruplastica-2027-vedushhaya-polimernaya-vystavka-rossii-i-sng-otkryvaet-novuyu-glavu.html"
+        },
+        {
+          "name": "Календарь EUROMAP — статистика альянса",
+          "url": "https://www.euromap.org/exhibitions/global-exhibition-calendar?count=10&offset=56&order=name"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/upakexpo-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/upakexpo-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "upakexpo",
+      "organizerSearch": "EXPO FUSION Экспо Фьюжн",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null,
+        "countries": null
+      }
+    },
+    {
+      "id": "recycling-solutions-2027",
+      "title": "RECYCLING SOLUTIONS 2027",
+      "start": "2027-01-26",
+      "end": "2027-01-29",
+      "topic": "Переработка и утилизация отходов",
+      "url": "https://recycling-solutions.ru/",
+      "summary": "Международная выставка технологий переработки и утилизации отходов.",
+      "description": [
+        "RECYCLING SOLUTIONS 2027 пройдёт 26–29 января 2027 года в Москве, ВДНХ ЭКСПО. Организатор — EXPO FUSION.",
+        "Экспозиция представит оборудование и технологические решения для переработки отходов и получения вторичного сырья.",
+        "В 2026 году совместный альянс собрал более 1 000 компаний и более 31 000 посетителей. Отдельные показатели выставки не подтверждены."
+      ],
+      "themes": [
+        "Сортировка, измельчение и переработка отходов.",
+        "Вторичное сырьё и технологии ресурсосбережения."
+      ],
+      "audience": "Переработчики отходов, производители оборудования, экологические специалисты, инженеры и закупщики.",
+      "focus": "Сравните требования к входящему сырью, качество вторичных материалов и производительность оборудования.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "ВДНХ ЭКСПО",
+      "venueId": "vdnh",
+      "desc": "Международная выставка технологий переработки и утилизации отходов.",
+      "practical": "",
+      "organizerIds": [
+        "expo-fusion"
+      ],
+      "organizerContact": "https://expo-fusion.ru/",
+      "registration": "https://recycling-solutions.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Москва, проспект Мира, 119, павильоны № 69 и № 75",
+      "venueUrl": "https://expo.vdnh.ru/",
+      "checkedAt": "2026-12-17",
+      "sources": [
+        {
+          "name": "Официальный сайт RECYCLING SOLUTIONS 2027",
+          "url": "https://recycling-solutions.ru/"
+        },
+        {
+          "name": "Союз переработчиков пластмасс",
+          "url": "https://www.rusopp.org/pressa/novosti/ruplastica-2027-vedushhaya-polimernaya-vystavka-rossii-i-sng-otkryvaet-novuyu-glavu.html"
+        },
+        {
+          "name": "Календарь EUROMAP — статистика альянса",
+          "url": "https://www.euromap.org/exhibitions/global-exhibition-calendar?count=10&offset=56&order=name"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/recycling-solutions-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/recycling-solutions-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "recycling-solutions",
+      "organizerSearch": "EXPO FUSION Экспо Фьюжн",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null,
+        "countries": null
+      }
     }
   ],
   "organizers": [
