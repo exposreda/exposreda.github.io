@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:kip-asutp-vladivostok-2027@exposreda.ru
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:КИП и АСУТП: сделано в России — Владивосток
+LOCATION:Владивосток
+URL:https://exposreda.ru/exhibitions/kip-asutp-vladivostok-2027/
+END:VEVENT
+END:VCALENDAR
