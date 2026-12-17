@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:kip-asutp-volgograd-2027@exposreda.ru
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:КИП и АСУТП: сделано в России — Волгоград
+LOCATION:Волгоград
+URL:https://exposreda.ru/exhibitions/kip-asutp-volgograd-2027/
+END:VEVENT
+END:VCALENDAR
