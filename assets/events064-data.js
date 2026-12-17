@@ -1,398 +1,398 @@
 window.Expo064 = {
   "events": [
-{
-  "id": "ruplastica-2027",
-  "title": "RUPLASTICA 2027",
-  "start": "2027-01-26",
-  "end": "2027-01-29",
-  "topic": "Пластмассы, каучуки и полимерные технологии",
-  "url": "https://ruplastica.ru/",
-  "summary": "Международная специализированная выставка пластмасс и каучуков, оборудования и технологий переработки полимеров.",
-  "description": [
-    "RUPLASTICA пройдёт 26–29 января 2027 года в Москве на новой площадке ВДНХ ЭКСПО, павильоны № 69 и № 75. Организатор — EXPO FUSION.",
-    "Экспозиция объединяет производителей полимерного сырья, добавок, оборудования для переработки пластмасс и каучуков, оснастки и готовых изделий. Параллельно проходят UPAKEXPO и RECYCLING SOLUTIONS.",
-    "Профессиональная программа охватывает технологии производства и переработки, новые материалы и отраслевые решения. В 2026 году совместный выставочный альянс собрал 1 042 экспонента и 31 000 посетителей; отдельные показатели RUPLASTICA не подтверждены."
-  ],
-  "themes": [
-    "Полимерное сырьё, каучуки, добавки и компаунды.",
-    "Оборудование, оснастка и технологии переработки полимеров."
-  ],
-  "audience": "Производители и переработчики полимеров, технологи, инженеры, закупщики и поставщики оборудования.",
-  "focus": "Рекомендация редакции: сравните производительность оборудования, требования к сырью, энергопотребление и сервисную поддержку.",
-  "country": "Россия",
-  "city": "Москва",
-  "venue": "ВДНХ ЭКСПО",
-  "venueId": "vdnh",
-  "desc": "Международная специализированная выставка пластмасс и каучуков, оборудования и технологий переработки полимеров.",
-  "practical": "",
-  "organizerIds": [
-    "expo-fusion"
-  ],
-  "organizerContact": "https://expo-fusion.ru/",
-  "registration": "https://ruplastica.ru/",
-  "registrationLabel": "Официальный сайт",
-  "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
-  "timezone": "Europe/Moscow",
-  "address": "Москва, проспект Мира, 119, павильоны № 69 и № 75",
-  "venueUrl": "https://expo.vdnh.ru/",
-  "checkedAt": "2026-12-17",
-  "sources": [
     {
-      "name": "Официальный сайт RUPLASTICA",
-      "url": "https://ruplastica.ru/"
+      "id": "ruplastica-2027",
+      "title": "RUPLASTICA 2027",
+      "start": "2027-01-26",
+      "end": "2027-01-29",
+      "topic": "Пластмассы, каучуки и полимерные технологии",
+      "url": "https://ruplastica.ru/",
+      "summary": "Международная специализированная выставка пластмасс и каучуков, оборудования и технологий переработки полимеров.",
+      "description": [
+        "RUPLASTICA пройдёт 26–29 января 2027 года в Москве на новой площадке ВДНХ ЭКСПО, павильоны № 69 и № 75. Организатор — EXPO FUSION.",
+        "Экспозиция объединяет производителей полимерного сырья, добавок, оборудования для переработки пластмасс и каучуков, оснастки и готовых изделий. Параллельно проходят UPAKEXPO и RECYCLING SOLUTIONS.",
+        "Профессиональная программа охватывает технологии производства и переработки, новые материалы и отраслевые решения. В 2026 году совместный выставочный альянс собрал 1 042 экспонента и 31 000 посетителей; отдельные показатели RUPLASTICA не подтверждены."
+      ],
+      "themes": [
+        "Полимерное сырьё, каучуки, добавки и компаунды.",
+        "Оборудование, оснастка и технологии переработки полимеров."
+      ],
+      "audience": "Производители и переработчики полимеров, технологи, инженеры, закупщики и поставщики оборудования.",
+      "focus": "Рекомендация редакции: сравните производительность оборудования, требования к сырью, энергопотребление и сервисную поддержку.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "ВДНХ ЭКСПО",
+      "venueId": "vdnh",
+      "desc": "Международная специализированная выставка пластмасс и каучуков, оборудования и технологий переработки полимеров.",
+      "practical": "",
+      "organizerIds": [
+        "expo-fusion"
+      ],
+      "organizerContact": "https://expo-fusion.ru/",
+      "registration": "https://ruplastica.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Москва, проспект Мира, 119, павильоны № 69 и № 75",
+      "venueUrl": "https://expo.vdnh.ru/",
+      "checkedAt": "2026-12-17",
+      "sources": [
+        {
+          "name": "Официальный сайт RUPLASTICA",
+          "url": "https://ruplastica.ru/"
+        },
+        {
+          "name": "Календарь ВДНХ ЭКСПО",
+          "url": "https://expo.vdnh.ru/events/40"
+        },
+        {
+          "name": "Союз переработчиков пластмасс",
+          "url": "https://www.rusopp.org/pressa/novosti/ruplastica-2027-vedushhaya-polimernaya-vystavka-rossii-i-sng-otkryvaet-novuyu-glavu.html"
+        },
+        {
+          "name": "Календарь EUROMAP — статистика альянса",
+          "url": "https://www.euromap.org/exhibitions/global-exhibition-calendar?count=10&offset=56&order=name"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/ruplastica-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/ruplastica-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "ruplastica",
+      "organizerSearch": "EXPO FUSION Экспо Фьюжн",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     },
     {
-      "name": "Календарь ВДНХ ЭКСПО",
-      "url": "https://expo.vdnh.ru/events/40"
+      "id": "design-decor-2027",
+      "title": "Design&Decor 2027",
+      "start": "2027-04-07",
+      "end": "2027-04-09",
+      "topic": "Дизайн интерьера и декор",
+      "url": "https://www.designdecor-expo.ru/ru-RU/",
+      "summary": "Международная выставка предметов интерьера и декора для дизайнеров, архитекторов и профессиональных покупателей.",
+      "description": [
+        "Design&Decor состоится 7–9 апреля 2027 года в павильоне G КВЦ «Экспофорум» в Санкт-Петербурге. Организатор — международная выставочная компания МВК.",
+        "Экспозиция посвящена интерьерным материалам, мебели, освещению и декоративным изделиям. Деловая программа Designers Club включает лекции и профессиональный обмен опытом.",
+        "Посетителям полезно сравнить коллекции и условия работы с поставщиками. Актуальные сведения о программе и участниках следует уточнять на официальном сайте."
+      ],
+      "themes": [
+        "Мебель, освещение, текстиль и предметы декора.",
+        "Интерьерные и отделочные материалы, профессиональная деловая программа."
+      ],
+      "audience": "Дизайнеры интерьера, декораторы, архитекторы, комплектаторы и поставщики интерьерной продукции.",
+      "focus": "Рекомендация редакции: подготовьте перечень материалов и предметов для текущих проектов, сравните образцы, сроки поставки и условия работы с поставщиками.",
+      "country": "Россия",
+      "city": "Санкт-Петербург",
+      "venue": "КВЦ «Экспофорум»",
+      "venueId": "expoforum-spb",
+      "desc": "Международная выставка предметов интерьера и декора для дизайнеров, архитекторов и профессиональных покупателей.",
+      "practical": "",
+      "organizerIds": [
+        "mvk"
+      ],
+      "organizerContact": "https://mvk.ru/ru-RU/",
+      "registration": "https://www.designdecor-expo.ru/ru-RU/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
+      "venueUrl": "https://www.expoforum.ru/",
+      "checkedAt": "2026-12-17",
+      "sources": [
+        {
+          "name": "Официальный сайт Design&Decor: даты и программа",
+          "url": "https://www.designdecor-expo.ru/ru-RU/"
+        },
+        {
+          "name": "Международная выставочная компания МВК",
+          "url": "https://mvk.ru/ru-RU/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/design-decor-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/design-decor-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "design-decor",
+      "organizerSearch": "МВК MVK",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": null,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     },
     {
-      "name": "Союз переработчиков пластмасс",
-      "url": "https://www.rusopp.org/pressa/novosti/ruplastica-2027-vedushhaya-polimernaya-vystavka-rossii-i-sng-otkryvaet-novuyu-glavu.html"
+      "id": "interstroyexpo-2027",
+      "title": "ИнтерСтройЭкспо 2027",
+      "start": "2027-04-07",
+      "end": "2027-04-09",
+      "topic": "Строительство, реконструкция и реставрация",
+      "url": "https://www.interstroyexpo.com/ru-RU/",
+      "summary": "Международная строительная выставка для производителей, поставщиков и профессиональных покупателей строительных материалов и оборудования.",
+      "description": [
+        "33-я международная выставка «ИнтерСтройЭкспо: строительство, реконструкция, реставрация» состоится 7–9 апреля 2027 года в КВЦ «Экспофорум» в Санкт-Петербурге. Организатор — международная выставочная компания МВК.",
+        "Экспозиция объединяет поставщиков строительных и отделочных материалов, инженерного оборудования и технологий. В 2027 году заявлено развитие направления промышленного и инфраструктурного строительства.",
+        "Деловой формат позволяет специалистам сравнивать материалы, обсуждать технические требования и условия поставок. В рамках закупочной сессии предусмотрено взаимодействие производителей и покупателей. Актуальную программу необходимо сверять с официальным сайтом."
+      ],
+      "themes": [
+        "Строительные и отделочные материалы, технологии реконструкции и реставрации.",
+        "Инженерное оборудование, промышленное и инфраструктурное строительство."
+      ],
+      "audience": "Застройщики, подрядчики, проектировщики, архитекторы, производители строительных материалов, дистрибьюторы и закупщики.",
+      "focus": "Рекомендация редакции: заранее сформируйте список материалов и технических требований, сравнивайте предложения по характеристикам, срокам поставки и условиям сотрудничества.",
+      "country": "Россия",
+      "city": "Санкт-Петербург",
+      "venue": "КВЦ «Экспофорум»",
+      "venueId": "expoforum-spb",
+      "desc": "Международная строительная выставка для производителей, поставщиков и профессиональных покупателей строительных материалов и оборудования.",
+      "practical": "",
+      "organizerIds": [
+        "mvk"
+      ],
+      "organizerContact": "https://www.interstroyexpo.com/ru-RU/about/organiser.aspx",
+      "registration": "https://www.interstroyexpo.com/ru-RU/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
+      "venueUrl": "https://www.expoforum.ru/",
+      "checkedAt": "2026-12-17",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.interstroyexpo.com/ru-RU/"
+        },
+        {
+          "name": "Новости выставки: актуальные даты",
+          "url": "https://www.interstroyexpo.com/ru-RU/press/news/10840.aspx"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/interstroyexpo-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/interstroyexpo-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "interstroyexpo",
+      "organizerSearch": "МВК MVK",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": 3058,
+        "exhibitionArea": null,
+        "sourceUrl": "https://www.interstroyexpo.com/ru-RU/Documents/ISE_postrelease_27-%281%29.aspx",
+        "checkedAt": "2026-12-17"
+      }
     },
     {
-      "name": "Календарь EUROMAP — статистика альянса",
-      "url": "https://www.euromap.org/exhibitions/global-exhibition-calendar?count=10&offset=56&order=name"
-    }
-  ],
-  "sourcePresentation": "text",
-  "cover": "assets/events/ruplastica-2027.webp",
-  "poster": "",
-  "ics": "exhibitions/ruplastica-2027/event.ics",
-  "hours": [],
-  "age": "",
-  "override": null,
-  "materials": [],
-  "seriesId": "ruplastica",
-  "organizerSearch": "EXPO FUSION Экспо Фьюжн",
-  "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-  "closingTime": "",
-  "previousEditionStats": {
-    "year": 2026,
-    "exhibitors": null,
-    "visitors": null,
-    "exhibitionArea": null
-  }
-},
-    {
-  "id": "design-decor-2027",
-  "title": "Design&Decor 2027",
-  "start": "2027-04-07",
-  "end": "2027-04-09",
-  "topic": "Дизайн интерьера и декор",
-  "url": "https://www.designdecor-expo.ru/ru-RU/",
-  "summary": "Международная выставка предметов интерьера и декора для дизайнеров, архитекторов и профессиональных покупателей.",
-  "description": [
-    "Design&Decor состоится 7–9 апреля 2027 года в павильоне G КВЦ «Экспофорум» в Санкт-Петербурге. Организатор — международная выставочная компания МВК.",
-    "Экспозиция посвящена интерьерным материалам, мебели, освещению и декоративным изделиям. Деловая программа Designers Club включает лекции и профессиональный обмен опытом.",
-    "Посетителям полезно сравнить коллекции и условия работы с поставщиками. Актуальные сведения о программе и участниках следует уточнять на официальном сайте."
-  ],
-  "themes": [
-    "Мебель, освещение, текстиль и предметы декора.",
-    "Интерьерные и отделочные материалы, профессиональная деловая программа."
-  ],
-  "audience": "Дизайнеры интерьера, декораторы, архитекторы, комплектаторы и поставщики интерьерной продукции.",
-  "focus": "Рекомендация редакции: подготовьте перечень материалов и предметов для текущих проектов, сравните образцы, сроки поставки и условия работы с поставщиками.",
-  "country": "Россия",
-  "city": "Санкт-Петербург",
-  "venue": "КВЦ «Экспофорум»",
-  "venueId": "expoforum-spb",
-  "desc": "Международная выставка предметов интерьера и декора для дизайнеров, архитекторов и профессиональных покупателей.",
-  "practical": "",
-  "organizerIds": [
-    "mvk"
-  ],
-  "organizerContact": "https://mvk.ru/ru-RU/",
-  "registration": "https://www.designdecor-expo.ru/ru-RU/",
-  "registrationLabel": "Официальный сайт",
-  "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
-  "timezone": "Europe/Moscow",
-  "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
-  "venueUrl": "https://www.expoforum.ru/",
-  "checkedAt": "2026-12-17",
-  "sources": [
-    {
-      "name": "Официальный сайт Design&Decor: даты и программа",
-      "url": "https://www.designdecor-expo.ru/ru-RU/"
+      "id": "dental-expo-spb-2027",
+      "title": "Дентал-Экспо Санкт-Петербург 2027",
+      "start": "2027-04-06",
+      "end": "2027-04-08",
+      "topic": "Стоматология и медицинское оборудование",
+      "url": "https://dental-expo.com/despb",
+      "summary": "Выставка стоматологического оборудования, материалов и услуг с образовательной программой для врачей и зубных техников.",
+      "description": [
+        "Выставка состоится 6–8 апреля 2027 года в павильоне H КВЦ «Экспофорум». Организаторы — MVK и DENTALEXPO.",
+        "Экспозиция посвящена оснащению стоматологических кабинетов и лабораторий, медицинской технике, инструментам и расходным материалам. Деловая программа ориентирована на профессиональный обмен опытом и обучение.",
+        "Посетителям полезно сопоставить оборудование по функциональности, условиям обслуживания и требованиям к внедрению. Актуальный перечень экспонентов и программу следует уточнить на сайте выставки."
+      ],
+      "themes": [
+        "Стоматологическое оборудование, инструменты и материалы.",
+        "Медицинские технологии, зуботехнические лаборатории и профессиональное образование."
+      ],
+      "audience": "Стоматологи, зубные техники, руководители клиник, специалисты по закупкам и поставщики оборудования.",
+      "focus": "Рекомендация редакции: заранее определите требования к оборудованию и сравните предложения по комплектации, сервису и обучению персонала.",
+      "country": "Россия",
+      "city": "Санкт-Петербург",
+      "venue": "КВЦ «Экспофорум»",
+      "venueId": "expoforum-spb",
+      "desc": "Выставка стоматологического оборудования, материалов и услуг с образовательной программой для врачей и зубных техников.",
+      "practical": "",
+      "organizerIds": [
+        "mvk",
+        "dentalexpo"
+      ],
+      "organizerContact": "https://www.stomatology-expo.ru/en-GB/about/contacts.aspx",
+      "registration": "https://dental-expo.com/despb",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
+      "venueUrl": "https://www.expoforum.ru/",
+      "checkedAt": "2026-12-17",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://dental-expo.com/despb"
+        },
+        {
+          "name": "Календарь Экспофорума",
+          "url": "https://www.expoforum.ru/calendar/dental-ekspo-sankt-peterburg-2027/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/dental-expo-spb-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/dental-expo-spb-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "dental-expo-spb",
+      "organizerSearch": "МВК MVK DENTALEXPO ДЕНТАЛЭКСПО",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": null,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     },
     {
-      "name": "Международная выставочная компания МВК",
-      "url": "https://mvk.ru/ru-RU/"
-    }
-  ],
-  "sourcePresentation": "text",
-  "cover": "assets/events/design-decor-2027.webp",
-  "poster": "",
-  "ics": "exhibitions/design-decor-2027/event.ics",
-  "hours": [],
-  "age": "",
-  "override": null,
-  "materials": [],
-  "seriesId": "design-decor",
-  "organizerSearch": "МВК MVK",
-  "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-  "closingTime": "",
-  "previousEditionStats": {
-    "year": null,
-    "exhibitors": null,
-    "visitors": null,
-    "exhibitionArea": null
-  }
-},
-    {
-  "id": "interstroyexpo-2027",
-  "title": "ИнтерСтройЭкспо 2027",
-  "start": "2027-04-07",
-  "end": "2027-04-09",
-  "topic": "Строительство, реконструкция и реставрация",
-  "url": "https://www.interstroyexpo.com/ru-RU/",
-  "summary": "Международная строительная выставка для производителей, поставщиков и профессиональных покупателей строительных материалов и оборудования.",
-  "description": [
-    "33-я международная выставка «ИнтерСтройЭкспо: строительство, реконструкция, реставрация» состоится 7–9 апреля 2027 года в КВЦ «Экспофорум» в Санкт-Петербурге. Организатор — международная выставочная компания МВК.",
-    "Экспозиция объединяет поставщиков строительных и отделочных материалов, инженерного оборудования и технологий. В 2027 году заявлено развитие направления промышленного и инфраструктурного строительства.",
-    "Деловой формат позволяет специалистам сравнивать материалы, обсуждать технические требования и условия поставок. В рамках закупочной сессии предусмотрено взаимодействие производителей и покупателей. Актуальную программу необходимо сверять с официальным сайтом."
-  ],
-  "themes": [
-    "Строительные и отделочные материалы, технологии реконструкции и реставрации.",
-    "Инженерное оборудование, промышленное и инфраструктурное строительство."
-  ],
-  "audience": "Застройщики, подрядчики, проектировщики, архитекторы, производители строительных материалов, дистрибьюторы и закупщики.",
-  "focus": "Рекомендация редакции: заранее сформируйте список материалов и технических требований, сравнивайте предложения по характеристикам, срокам поставки и условиям сотрудничества.",
-  "country": "Россия",
-  "city": "Санкт-Петербург",
-  "venue": "КВЦ «Экспофорум»",
-  "venueId": "expoforum-spb",
-  "desc": "Международная строительная выставка для производителей, поставщиков и профессиональных покупателей строительных материалов и оборудования.",
-  "practical": "",
-  "organizerIds": [
-    "mvk"
-  ],
-  "organizerContact": "https://www.interstroyexpo.com/ru-RU/about/organiser.aspx",
-  "registration": "https://www.interstroyexpo.com/ru-RU/",
-  "registrationLabel": "Официальный сайт",
-  "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
-  "timezone": "Europe/Moscow",
-  "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
-  "venueUrl": "https://www.expoforum.ru/",
-  "checkedAt": "2026-12-17",
-  "sources": [
-    {
-      "name": "Официальный сайт выставки",
-      "url": "https://www.interstroyexpo.com/ru-RU/"
+      "id": "reklamny-hab-severnoy-stolitsy-2027",
+      "title": "Рекламный хаб Северной столицы 2027",
+      "start": "2027-02-04",
+      "end": "2027-02-05",
+      "topic": "Реклама, маркетинг и корпоративные закупки",
+      "url": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/",
+      "summary": "Деловое B2B-мероприятие для рекламной отрасли, маркетинга и корпоративных закупок.",
+      "description": [
+        "Рекламный хаб Северной столицы пройдёт 4–5 февраля 2027 года в КВЦ «Экспофорум». Формат предусматривает прямые деловые переговоры поставщиков рекламных услуг с представителями крупных компаний.",
+        "В мероприятии участвуют рекламные агентства, поставщики корпоративной продукции, операторы наружной и цифровой рекламы, медиакомпании и организаторы мероприятий.",
+        "Для специалистов по маркетингу это возможность сравнить предложения подрядчиков и обсудить условия сотрудничества. Актуальный состав участников и программу следует уточнять у организатора."
+      ],
+      "themes": [
+        "Рекламные услуги, продвижение брендов и цифровые коммуникации.",
+        "Корпоративные подарки, сувенирная продукция и B2B-переговоры."
+      ],
+      "audience": "Руководители маркетинга, рекламы и закупок, рекламные агентства и поставщики корпоративной продукции.",
+      "focus": "Рекомендация редакции: подготовьте перечень задач и вопросов к потенциальным подрядчикам, чтобы сравнить предложения по единым критериям.",
+      "country": "Россия",
+      "city": "Санкт-Петербург",
+      "venue": "КВЦ «Экспофорум»",
+      "venueId": "expoforum-spb",
+      "desc": "Деловое B2B-мероприятие для рекламной отрасли, маркетинга и корпоративных закупок.",
+      "practical": "",
+      "organizerIds": [
+        "expoforum-international"
+      ],
+      "organizerContact": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/",
+      "registration": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
+      "venueUrl": "https://www.expoforum.ru/",
+      "checkedAt": "2026-12-17",
+      "sources": [
+        {
+          "name": "Официальный календарь Экспофорума",
+          "url": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/"
+        },
+        {
+          "name": "Новости организатора",
+          "url": "https://www.expoforum.ru/news/reklamnyj-dialog-2027-jekspoforum-soberjot-teh-kto-pokupaet-i-kto-sozdajot/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/reklamny-hab-severnoy-stolitsy-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/reklamny-hab-severnoy-stolitsy-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "reklamny-hab-severnoy-stolitsy",
+      "organizerSearch": "ЭкспоФорум-Интернэшнл EXPOFORUM",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": null,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     },
     {
-      "name": "Новости выставки: актуальные даты",
-      "url": "https://www.interstroyexpo.com/ru-RU/press/news/10840.aspx"
-    }
-  ],
-  "sourcePresentation": "text",
-  "cover": "assets/events/interstroyexpo-2027.webp",
-  "poster": "",
-  "ics": "exhibitions/interstroyexpo-2027/event.ics",
-  "hours": [],
-  "age": "",
-  "override": null,
-  "materials": [],
-  "seriesId": "interstroyexpo",
-  "organizerSearch": "МВК MVK",
-  "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-  "closingTime": "",
-  "previousEditionStats": {
-    "year": 2026,
-    "exhibitors": null,
-    "visitors": 3058,
-    "exhibitionArea": null,
-    "sourceUrl": "https://www.interstroyexpo.com/ru-RU/Documents/ISE_postrelease_27-%281%29.aspx",
-    "checkedAt": "2026-12-17"
-  }
-},
-    {
-  "id": "dental-expo-spb-2027",
-  "title": "Дентал-Экспо Санкт-Петербург 2027",
-  "start": "2027-04-06",
-  "end": "2027-04-08",
-  "topic": "Стоматология и медицинское оборудование",
-  "url": "https://dental-expo.com/despb",
-  "summary": "Выставка стоматологического оборудования, материалов и услуг с образовательной программой для врачей и зубных техников.",
-  "description": [
-    "Выставка состоится 6–8 апреля 2027 года в павильоне H КВЦ «Экспофорум». Организаторы — MVK и DENTALEXPO.",
-    "Экспозиция посвящена оснащению стоматологических кабинетов и лабораторий, медицинской технике, инструментам и расходным материалам. Деловая программа ориентирована на профессиональный обмен опытом и обучение.",
-    "Посетителям полезно сопоставить оборудование по функциональности, условиям обслуживания и требованиям к внедрению. Актуальный перечень экспонентов и программу следует уточнить на сайте выставки."
-  ],
-  "themes": [
-    "Стоматологическое оборудование, инструменты и материалы.",
-    "Медицинские технологии, зуботехнические лаборатории и профессиональное образование."
-  ],
-  "audience": "Стоматологи, зубные техники, руководители клиник, специалисты по закупкам и поставщики оборудования.",
-  "focus": "Рекомендация редакции: заранее определите требования к оборудованию и сравните предложения по комплектации, сервису и обучению персонала.",
-  "country": "Россия",
-  "city": "Санкт-Петербург",
-  "venue": "КВЦ «Экспофорум»",
-  "venueId": "expoforum-spb",
-  "desc": "Выставка стоматологического оборудования, материалов и услуг с образовательной программой для врачей и зубных техников.",
-  "practical": "",
-  "organizerIds": [
-    "mvk",
-    "dentalexpo"
-  ],
-  "organizerContact": "https://www.stomatology-expo.ru/en-GB/about/contacts.aspx",
-  "registration": "https://dental-expo.com/despb",
-  "registrationLabel": "Официальный сайт",
-  "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
-  "timezone": "Europe/Moscow",
-  "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
-  "venueUrl": "https://www.expoforum.ru/",
-  "checkedAt": "2026-12-17",
-  "sources": [
-    {
-      "name": "Официальный сайт выставки",
-      "url": "https://dental-expo.com/despb"
+      "id": "kip-asutp-novy-urengoy-2027",
+      "title": "КИП и АСУТП: сделано в России — Новый Уренгой",
+      "eventType": "conference",
+      "start": "2027-06-23",
+      "end": "2027-06-23",
+      "country": "Россия",
+      "city": "Новый Уренгой",
+      "venue": "Уточняется",
+      "topic": "Промышленная автоматизация и КИПиА",
+      "url": "https://www.amhim.ru/",
+      "desc": "Региональная конференция серии «КИП и АСУТП: сделано в России» посвящена переходу от импортонезависимости к собственным решениям в области контрольно-измерительных приборов и автоматизированных систем управления технологическими процессами. Мероприятие ориентировано на инженерные службы предприятий, разработчиков программного обеспечения, производителей приборов и системных интеграторов. Для промышленности региона особенно актуальны вопросы автоматизации газодобычи, надёжности измерительных систем и интеграции отечественного оборудования. Площадка, подробная программа, состав участников и условия регистрации уточняются у организатора.",
+      "organizerIds": [
+        "avtometkhim"
+      ],
+      "organizerSearch": "АВТОМЕТХИМ",
+      "timezone": "Asia/Yekaterinburg",
+      "cover": "assets/events/kip-asutp-2027-novy-urengoy.webp",
+      "poster": "",
+      "ics": "exhibitions/kip-asutp-novy-urengoy-2027/event.ics",
+      "sources": [
+        "https://disk.360.yandex.ru/i/59fJZyb3f6bmAw",
+        "https://www.amhim.ru/"
+      ],
+      "checkedAt": "2026-12-17",
+      "registrationNote": "Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
     },
     {
-      "name": "Календарь Экспофорума",
-      "url": "https://www.expoforum.ru/calendar/dental-ekspo-sankt-peterburg-2027/"
-    }
-  ],
-  "sourcePresentation": "text",
-  "cover": "assets/events/dental-expo-spb-2027.webp",
-  "poster": "",
-  "ics": "exhibitions/dental-expo-spb-2027/event.ics",
-  "hours": [],
-  "age": "",
-  "override": null,
-  "materials": [],
-  "seriesId": "dental-expo-spb",
-  "organizerSearch": "МВК MVK DENTALEXPO ДЕНТАЛЭКСПО",
-  "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-  "closingTime": "",
-  "previousEditionStats": {
-    "year": null,
-    "exhibitors": null,
-    "visitors": null,
-    "exhibitionArea": null
-  }
-},
-    {
-  "id": "reklamny-hab-severnoy-stolitsy-2027",
-  "title": "Рекламный хаб Северной столицы 2027",
-  "start": "2027-02-04",
-  "end": "2027-02-05",
-  "topic": "Реклама, маркетинг и корпоративные закупки",
-  "url": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/",
-  "summary": "Деловое B2B-мероприятие для рекламной отрасли, маркетинга и корпоративных закупок.",
-  "description": [
-    "Рекламный хаб Северной столицы пройдёт 4–5 февраля 2027 года в КВЦ «Экспофорум». Формат предусматривает прямые деловые переговоры поставщиков рекламных услуг с представителями крупных компаний.",
-    "В мероприятии участвуют рекламные агентства, поставщики корпоративной продукции, операторы наружной и цифровой рекламы, медиакомпании и организаторы мероприятий.",
-    "Для специалистов по маркетингу это возможность сравнить предложения подрядчиков и обсудить условия сотрудничества. Актуальный состав участников и программу следует уточнять у организатора."
-  ],
-  "themes": [
-    "Рекламные услуги, продвижение брендов и цифровые коммуникации.",
-    "Корпоративные подарки, сувенирная продукция и B2B-переговоры."
-  ],
-  "audience": "Руководители маркетинга, рекламы и закупок, рекламные агентства и поставщики корпоративной продукции.",
-  "focus": "Рекомендация редакции: подготовьте перечень задач и вопросов к потенциальным подрядчикам, чтобы сравнить предложения по единым критериям.",
-  "country": "Россия",
-  "city": "Санкт-Петербург",
-  "venue": "КВЦ «Экспофорум»",
-  "venueId": "expoforum-spb",
-  "desc": "Деловое B2B-мероприятие для рекламной отрасли, маркетинга и корпоративных закупок.",
-  "practical": "",
-  "organizerIds": [
-    "expoforum-international"
-  ],
-  "organizerContact": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/",
-  "registration": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/",
-  "registrationLabel": "Официальный сайт",
-  "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
-  "timezone": "Europe/Moscow",
-  "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
-  "venueUrl": "https://www.expoforum.ru/",
-  "checkedAt": "2026-12-17",
-  "sources": [
-    {
-      "name": "Официальный календарь Экспофорума",
-      "url": "https://www.expoforum.ru/calendar/reklamnyj-hab-severnoj-stolicy-2027/"
+      "id": "promyshlennaya-avtomatizatsiya-nppa-2027",
+      "title": "IV форум «Промышленная автоматизация. Создание НППА»",
+      "eventType": "conference",
+      "start": "2027-10-19",
+      "end": "2027-10-20",
+      "country": "Россия",
+      "city": "Уточняется",
+      "venue": "Уточняется",
+      "topic": "Промышленная автоматизация",
+      "url": "https://www.amhim.ru/",
+      "desc": "IV форум посвящён промышленной автоматизации и созданию Национальной платформы промышленной автоматизации (НППА). Мероприятие представляет интерес для специалистов предприятий, разработчиков систем управления и производителей промышленного оборудования. Место проведения, программа, состав участников и условия регистрации уточняются у организатора.",
+      "organizerIds": [
+        "avtometkhim"
+      ],
+      "organizerSearch": "АВТОМЕТХИМ",
+      "cover": "assets/events/promyshlennaya-avtomatizatsiya-nppa-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/promyshlennaya-avtomatizatsiya-nppa-2027/event.ics",
+      "sources": [
+        "https://disk.360.yandex.ru/i/59fJZyb3f6bmAw",
+        "https://www.amhim.ru/"
+      ],
+      "checkedAt": "2026-12-17",
+      "registrationNote": "Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
     },
-    {
-      "name": "Новости организатора",
-      "url": "https://www.expoforum.ru/news/reklamnyj-dialog-2027-jekspoforum-soberjot-teh-kto-pokupaet-i-kto-sozdajot/"
-    }
-  ],
-  "sourcePresentation": "text",
-  "cover": "assets/events/reklamny-hab-severnoy-stolitsy-2027.webp",
-  "poster": "",
-  "ics": "exhibitions/reklamny-hab-severnoy-stolitsy-2027/event.ics",
-  "hours": [],
-  "age": "",
-  "override": null,
-  "materials": [],
-  "seriesId": "reklamny-hab-severnoy-stolitsy",
-  "organizerSearch": "ЭкспоФорум-Интернэшнл EXPOFORUM",
-  "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
-  "closingTime": "",
-  "previousEditionStats": {
-    "year": null,
-    "exhibitors": null,
-    "visitors": null,
-    "exhibitionArea": null
-  }
-},
-    {
-  "id": "kip-asutp-novy-urengoy-2027",
-  "title": "КИП и АСУТП: сделано в России — Новый Уренгой",
-  "eventType": "conference",
-  "start": "2027-06-23",
-  "end": "2027-06-23",
-  "country": "Россия",
-  "city": "Новый Уренгой",
-  "venue": "Уточняется",
-  "topic": "Промышленная автоматизация и КИПиА",
-  "url": "https://www.amhim.ru/",
-  "desc": "Региональная конференция серии «КИП и АСУТП: сделано в России» посвящена переходу от импортонезависимости к собственным решениям в области контрольно-измерительных приборов и автоматизированных систем управления технологическими процессами. Мероприятие ориентировано на инженерные службы предприятий, разработчиков программного обеспечения, производителей приборов и системных интеграторов. Для промышленности региона особенно актуальны вопросы автоматизации газодобычи, надёжности измерительных систем и интеграции отечественного оборудования. Площадка, подробная программа, состав участников и условия регистрации уточняются у организатора.",
-  "organizerIds": [
-    "avtometkhim"
-  ],
-  "organizerSearch": "АВТОМЕТХИМ",
-  "timezone": "Asia/Yekaterinburg",
-  "cover": "assets/events/kip-asutp-2027-novy-urengoy.webp",
-  "poster": "",
-  "ics": "exhibitions/kip-asutp-novy-urengoy-2027/event.ics",
-  "sources": [
-    "https://disk.360.yandex.ru/i/59fJZyb3f6bmAw",
-    "https://www.amhim.ru/"
-  ],
-  "checkedAt": "2026-12-17",
-  "registrationNote": "Условия уточняются.",
-  "materials": [],
-  "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
-},
-    {
-  "id": "promyshlennaya-avtomatizatsiya-nppa-2027",
-  "title": "IV форум «Промышленная автоматизация. Создание НППА»",
-  "eventType": "conference",
-  "start": "2027-10-19",
-  "end": "2027-10-20",
-  "country": "Россия",
-  "city": "Уточняется",
-  "venue": "Уточняется",
-  "topic": "Промышленная автоматизация",
-  "url": "https://www.amhim.ru/",
-  "desc": "IV форум посвящён промышленной автоматизации и созданию Национальной платформы промышленной автоматизации (НППА). Мероприятие представляет интерес для специалистов предприятий, разработчиков систем управления и производителей промышленного оборудования. Место проведения, программа, состав участников и условия регистрации уточняются у организатора.",
-  "organizerIds": [
-    "avtometkhim"
-  ],
-  "organizerSearch": "АВТОМЕТХИМ",
-  "cover": "assets/events/promyshlennaya-avtomatizatsiya-nppa-2027.webp",
-  "poster": "",
-  "ics": "exhibitions/promyshlennaya-avtomatizatsiya-nppa-2027/event.ics",
-  "sources": [
-    "https://disk.360.yandex.ru/i/59fJZyb3f6bmAw",
-    "https://www.amhim.ru/"
-  ],
-  "checkedAt": "2026-12-17",
-  "registrationNote": "Условия уточняются.",
-  "materials": [],
-  "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
-},
     {
       "id": "woodex",
       "title": "Woodex 2026",
@@ -6583,7 +6583,7 @@ window.Expo064 = {
       "city": "Онлайн",
       "venue": "Онлайн",
       "topic": "Маркетинг, FMCG, ритейл",
-      "url": "",
+      "url": "https://clck.ru/3Xhm7U",
       "desc": "Онлайн-конференция по запуску новых продуктов питания, проверке спроса и развитию брендов.",
       "organizerIds": [
         "global-forum"
@@ -6593,11 +6593,17 @@ window.Expo064 = {
       "cover": "assets/events/food-brand-time-to-market-2027.webp",
       "poster": "",
       "ics": "exhibitions/food-brand-time-to-market-2027/event.ics",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "registrationNote": "Платное участие, стоимость уточняется.",
       "materials": [],
-      "sources": [],
-      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
+      "sources": [
+        {
+          "name": "Ссылка предоставлена организатором",
+          "url": "https://clck.ru/3Xhm7U"
+        }
+      ],
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "registration": "https://clck.ru/3Xhm7U"
     },
     {
       "id": "afriglass-windex-africa-2027",
@@ -7150,28 +7156,28 @@ window.Expo064 = {
     }
   ],
   "organizers": [
-{
-  "id": "expo-fusion",
-  "name": "EXPO FUSION (Экспо Фьюжн)",
-  "website": "https://expo-fusion.ru/",
-  "description": "Российская выставочная компания, организующая отраслевые международные выставки RUPLASTICA, UPAKEXPO и RECYCLING SOLUTIONS.",
-  "sources": [
-    "https://expo-fusion.ru/",
-    "https://expo.vdnh.ru/events/40"
-  ],
-  "checkedAt": "2026-12-17"
-},
     {
-  "id": "dentalexpo",
-  "name": "DENTALEXPO",
-  "website": "https://dental-expo.com/",
-  "description": "Выставочная компания, специализирующаяся на стоматологических выставках и профессиональных форумах.",
-  "sources": [
-    "https://dental-expo.com/despb",
-    "https://dental-expo.com/team"
-  ],
-  "checkedAt": "2026-12-17"
-},
+      "id": "expo-fusion",
+      "name": "EXPO FUSION (Экспо Фьюжн)",
+      "website": "https://expo-fusion.ru/",
+      "description": "Российская выставочная компания, организующая отраслевые международные выставки RUPLASTICA, UPAKEXPO и RECYCLING SOLUTIONS.",
+      "sources": [
+        "https://expo-fusion.ru/",
+        "https://expo.vdnh.ru/events/40"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dentalexpo",
+      "name": "DENTALEXPO",
+      "website": "https://dental-expo.com/",
+      "description": "Выставочная компания, специализирующаяся на стоматологических выставках и профессиональных форумах.",
+      "sources": [
+        "https://dental-expo.com/despb",
+        "https://dental-expo.com/team"
+      ],
+      "checkedAt": "2026-12-17"
+    },
     {
       "id": "cta",
       "name": "Consumer Technology Association (CTA)",
