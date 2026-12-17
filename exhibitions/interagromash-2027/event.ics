@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//RU
+BEGIN:VEVENT
+UID:interagromash-2027@exposreda.ru
+DTSTAMP:20261217T190000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:Интерагромаш 2027
+LOCATION:ДонЭкспоцентр\, Ростов-на-Дону
+URL:https://exposreda.ru/exhibitions/interagromash-2027/
+END:VEVENT
+END:VCALENDAR
