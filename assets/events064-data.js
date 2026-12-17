@@ -1,5 +1,78 @@
 window.Expo064 = {
   "events": [
+{
+  "id": "ruplastica-2027",
+  "title": "RUPLASTICA 2027",
+  "start": "2027-01-26",
+  "end": "2027-01-29",
+  "topic": "Пластмассы, каучуки и полимерные технологии",
+  "url": "https://ruplastica.ru/",
+  "summary": "Международная специализированная выставка пластмасс и каучуков, оборудования и технологий переработки полимеров.",
+  "description": [
+    "RUPLASTICA пройдёт 26–29 января 2027 года в Москве на новой площадке ВДНХ ЭКСПО, павильоны № 69 и № 75. Организатор — EXPO FUSION.",
+    "Экспозиция объединяет производителей полимерного сырья, добавок, оборудования для переработки пластмасс и каучуков, оснастки и готовых изделий. Параллельно проходят UPAKEXPO и RECYCLING SOLUTIONS.",
+    "Профессиональная программа охватывает технологии производства и переработки, новые материалы и отраслевые решения. В 2026 году совместный выставочный альянс собрал 1 042 экспонента и 31 000 посетителей; отдельные показатели RUPLASTICA не подтверждены."
+  ],
+  "themes": [
+    "Полимерное сырьё, каучуки, добавки и компаунды.",
+    "Оборудование, оснастка и технологии переработки полимеров."
+  ],
+  "audience": "Производители и переработчики полимеров, технологи, инженеры, закупщики и поставщики оборудования.",
+  "focus": "Рекомендация редакции: сравните производительность оборудования, требования к сырью, энергопотребление и сервисную поддержку.",
+  "country": "Россия",
+  "city": "Москва",
+  "venue": "ВДНХ ЭКСПО",
+  "venueId": "vdnh",
+  "desc": "Международная специализированная выставка пластмасс и каучуков, оборудования и технологий переработки полимеров.",
+  "practical": "",
+  "organizerIds": [
+    "expo-fusion"
+  ],
+  "organizerContact": "https://expo-fusion.ru/",
+  "registration": "https://ruplastica.ru/",
+  "registrationLabel": "Официальный сайт",
+  "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+  "timezone": "Europe/Moscow",
+  "address": "Москва, проспект Мира, 119, павильоны № 69 и № 75",
+  "venueUrl": "https://expo.vdnh.ru/",
+  "checkedAt": "2026-12-17",
+  "sources": [
+    {
+      "name": "Официальный сайт RUPLASTICA",
+      "url": "https://ruplastica.ru/"
+    },
+    {
+      "name": "Календарь ВДНХ ЭКСПО",
+      "url": "https://expo.vdnh.ru/events/40"
+    },
+    {
+      "name": "Союз переработчиков пластмасс",
+      "url": "https://www.rusopp.org/pressa/novosti/ruplastica-2027-vedushhaya-polimernaya-vystavka-rossii-i-sng-otkryvaet-novuyu-glavu.html"
+    },
+    {
+      "name": "Календарь EUROMAP — статистика альянса",
+      "url": "https://www.euromap.org/exhibitions/global-exhibition-calendar?count=10&offset=56&order=name"
+    }
+  ],
+  "sourcePresentation": "text",
+  "cover": "assets/events/ruplastica-2027.webp",
+  "poster": "",
+  "ics": "exhibitions/ruplastica-2027/event.ics",
+  "hours": [],
+  "age": "",
+  "override": null,
+  "materials": [],
+  "seriesId": "ruplastica",
+  "organizerSearch": "EXPO FUSION Экспо Фьюжн",
+  "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+  "closingTime": "",
+  "previousEditionStats": {
+    "year": 2026,
+    "exhibitors": null,
+    "visitors": null,
+    "exhibitionArea": null
+  }
+},
     {
   "id": "design-decor-2027",
   "title": "Design&Decor 2027",
@@ -7077,6 +7150,17 @@ window.Expo064 = {
     }
   ],
   "organizers": [
+{
+  "id": "expo-fusion",
+  "name": "EXPO FUSION (Экспо Фьюжн)",
+  "website": "https://expo-fusion.ru/",
+  "description": "Российская выставочная компания, организующая отраслевые международные выставки RUPLASTICA, UPAKEXPO и RECYCLING SOLUTIONS.",
+  "sources": [
+    "https://expo-fusion.ru/",
+    "https://expo.vdnh.ru/events/40"
+  ],
+  "checkedAt": "2026-12-17"
+},
     {
   "id": "dentalexpo",
   "name": "DENTALEXPO",
