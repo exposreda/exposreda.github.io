@@ -7471,6 +7471,61 @@ window.Expo064 = {
         "exhibitionArea": null,
         "countries": null
       }
+    },
+    {
+      "id": "rozhdestvenskaya-yarmarka-2027",
+      "title": "Рождественская ярмарка 2027",
+      "start": "2027-01-13",
+      "end": "2027-01-18",
+      "country": "Россия",
+      "city": "Ростов-на-Дону",
+      "venue": "ДонЭкспоцентр",
+      "venueId": "donexpocentre-rostov",
+      "topic": "Народные промыслы",
+      "url": "https://www.donexpocentre.ru/ru/events/rozhdestvo/",
+      "desc": "Рождественская выставка-ярмарка подарков, народных промыслов и продукции местных производителей.",
+      "summary": "Рождественская выставка-ярмарка подарков, народных промыслов и продукции местных производителей.",
+      "description": [
+        "Рождественская выставка-ярмарка подарков, народных промыслов и продукции местных производителей.",
+        "Тематика включает фермерскую продукцию, товары для дома, подарки и православную продукцию.",
+        "Вход бесплатный. Время работы и программу следует уточнять на официальном сайте."
+      ],
+      "themes": [
+        "Народные промыслы",
+        "Подарки",
+        "Фермерская продукция",
+        "Товары для дома"
+      ],
+      "audience": "Посетители, мастера и местные производители.",
+      "organizerIds": [
+        "donexpocentre"
+      ],
+      "timezone": "Europe/Moscow",
+      "address": "Ростов-на-Дону, пр. Михаила Нагибина, 30",
+      "cover": "assets/events/rozhdestvenskaya-yarmarka-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/rozhdestvenskaya-yarmarka-2027/event.ics",
+      "registration": "",
+      "registrationNote": "Вход бесплатный.",
+      "checkedAt": "2026-12-17",
+      "sources": [
+        {
+          "name": "Официальная страница выставки",
+          "url": "https://www.donexpocentre.ru/ru/events/rozhdestvo/"
+        }
+      ],
+      "hours": [],
+      "materials": [],
+      "seriesId": "rozhdestvenskaya-yarmarka",
+      "coverCaption": "Редакционная обложка ЭКСПОСРЕДЫ.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 166,
+        "visitors": 8000,
+        "exhibitionArea": null,
+        "countries": null,
+        "sourceUrl": "https://www.donexpocentre.ru/ru/events/rozhdestvo/"
+      }
     }
   ],
   "organizers": [
@@ -8014,6 +8069,16 @@ window.Expo064 = {
       "description": "Организатор торгового фестиваля «Изобилие» в Казани.",
       "sources": [],
       "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "donexpocentre",
+      "name": "ДонЭкспоцентр",
+      "website": "https://www.donexpocentre.ru/",
+      "description": "Выставочный центр и организатор выставок в Ростове-на-Дону.",
+      "sources": [
+        "https://www.donexpocentre.ru/"
+      ],
+      "checkedAt": "2026-12-17"
     }
   ],
   "venues": [
@@ -8275,6 +8340,15 @@ window.Expo064 = {
       "address": "Казань, ул. Московская, 1",
       "timezone": "Europe/Moscow",
       "url": ""
+    },
+    {
+      "id": "donexpocentre-rostov",
+      "name": "ДонЭкспоцентр",
+      "city": "Ростов-на-Дону",
+      "country": "Россия",
+      "address": "Ростов-на-Дону, пр. Михаила Нагибина, 30",
+      "timezone": "Europe/Moscow",
+      "url": "https://www.donexpocentre.ru/"
     }
   ]
 };

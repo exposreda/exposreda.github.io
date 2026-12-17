@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//RU
+BEGIN:VEVENT
+UID:rozhdestvenskaya-yarmarka-2027@exposreda.ru
+DTSTAMP:20261217T180000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270119
+SUMMARY:Рождественская ярмарка 2027
+LOCATION:Ростов-на-Дону\, ДонЭкспоцентр
+URL:https://exposreda.ru/exhibitions/rozhdestvenskaya-yarmarka-2027/
+END:VEVENT
+END:VCALENDAR
