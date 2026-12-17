@@ -1,6 +1,34 @@
 window.Expo064 = {
   "events": [
     {
+  "id": "promyshlennaya-avtomatizatsiya-nppa-2027",
+  "title": "IV форум «Промышленная автоматизация. Создание НППА»",
+  "eventType": "conference",
+  "start": "2027-10-19",
+  "end": "2027-10-20",
+  "country": "Россия",
+  "city": "Уточняется",
+  "venue": "Уточняется",
+  "topic": "Промышленная автоматизация",
+  "url": "https://www.amhim.ru/",
+  "desc": "IV форум посвящён промышленной автоматизации и созданию Национальной платформы промышленной автоматизации (НППА). Мероприятие представляет интерес для специалистов предприятий, разработчиков систем управления и производителей промышленного оборудования. Место проведения, программа, состав участников и условия регистрации уточняются у организатора.",
+  "organizerIds": [
+    "avtometkhim"
+  ],
+  "organizerSearch": "АВТОМЕТХИМ",
+  "cover": "assets/events/promyshlennaya-avtomatizatsiya-nppa-2027.webp",
+  "poster": "",
+  "ics": "exhibitions/promyshlennaya-avtomatizatsiya-nppa-2027/event.ics",
+  "sources": [
+    "https://disk.360.yandex.ru/i/59fJZyb3f6bmAw",
+    "https://www.amhim.ru/"
+  ],
+  "checkedAt": "2026-12-17",
+  "registrationNote": "Условия уточняются.",
+  "materials": [],
+  "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия."
+},
+    {
       "id": "woodex",
       "title": "Woodex 2026",
       "start": "2026-12-01",
