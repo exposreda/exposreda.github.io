@@ -1,6 +1,72 @@
 window.Expo064 = {
   "events": [
     {
+  "id": "dental-expo-spb-2027",
+  "title": "Дентал-Экспо Санкт-Петербург 2027",
+  "start": "2027-04-06",
+  "end": "2027-04-08",
+  "topic": "Стоматология и медицинское оборудование",
+  "url": "https://dental-expo.com/despb",
+  "summary": "Выставка стоматологического оборудования, материалов и услуг с образовательной программой для врачей и зубных техников.",
+  "description": [
+    "Выставка состоится 6–8 апреля 2027 года в павильоне H КВЦ «Экспофорум». Организаторы — MVK и DENTALEXPO.",
+    "Экспозиция посвящена оснащению стоматологических кабинетов и лабораторий, медицинской технике, инструментам и расходным материалам. Деловая программа ориентирована на профессиональный обмен опытом и обучение.",
+    "Посетителям полезно сопоставить оборудование по функциональности, условиям обслуживания и требованиям к внедрению. Актуальный перечень экспонентов и программу следует уточнить на сайте выставки."
+  ],
+  "themes": [
+    "Стоматологическое оборудование, инструменты и материалы.",
+    "Медицинские технологии, зуботехнические лаборатории и профессиональное образование."
+  ],
+  "audience": "Стоматологи, зубные техники, руководители клиник, специалисты по закупкам и поставщики оборудования.",
+  "focus": "Рекомендация редакции: заранее определите требования к оборудованию и сравните предложения по комплектации, сервису и обучению персонала.",
+  "country": "Россия",
+  "city": "Санкт-Петербург",
+  "venue": "КВЦ «Экспофорум»",
+  "venueId": "expoforum-spb",
+  "desc": "Выставка стоматологического оборудования, материалов и услуг с образовательной программой для врачей и зубных техников.",
+  "practical": "",
+  "organizerIds": [
+    "mvk",
+    "dentalexpo"
+  ],
+  "organizerContact": "https://www.stomatology-expo.ru/en-GB/about/contacts.aspx",
+  "registration": "https://dental-expo.com/despb",
+  "registrationLabel": "Официальный сайт",
+  "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+  "timezone": "Europe/Moscow",
+  "address": "Санкт-Петербург, Петербургское шоссе, 64/1, лит. А",
+  "venueUrl": "https://www.expoforum.ru/",
+  "checkedAt": "2026-12-17",
+  "sources": [
+    {
+      "name": "Официальный сайт выставки",
+      "url": "https://dental-expo.com/despb"
+    },
+    {
+      "name": "Календарь Экспофорума",
+      "url": "https://www.expoforum.ru/calendar/dental-ekspo-sankt-peterburg-2027/"
+    }
+  ],
+  "sourcePresentation": "text",
+  "cover": "assets/events/dental-expo-spb-2027.webp",
+  "poster": "",
+  "ics": "exhibitions/dental-expo-spb-2027/event.ics",
+  "hours": [],
+  "age": "",
+  "override": null,
+  "materials": [],
+  "seriesId": "dental-expo-spb",
+  "organizerSearch": "МВК MVK DENTALEXPO ДЕНТАЛЭКСПО",
+  "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+  "closingTime": "",
+  "previousEditionStats": {
+    "year": null,
+    "exhibitors": null,
+    "visitors": null,
+    "exhibitionArea": null
+  }
+},
+    {
   "id": "reklamny-hab-severnoy-stolitsy-2027",
   "title": "Рекламный хаб Северной столицы 2027",
   "start": "2027-02-04",
@@ -6879,6 +6945,17 @@ window.Expo064 = {
     }
   ],
   "organizers": [
+    {
+  "id": "dentalexpo",
+  "name": "DENTALEXPO",
+  "website": "https://dental-expo.com/",
+  "description": "Выставочная компания, специализирующаяся на стоматологических выставках и профессиональных форумах.",
+  "sources": [
+    "https://dental-expo.com/despb",
+    "https://dental-expo.com/team"
+  ],
+  "checkedAt": "2026-12-17"
+},
     {
       "id": "cta",
       "name": "Consumer Technology Association (CTA)",
