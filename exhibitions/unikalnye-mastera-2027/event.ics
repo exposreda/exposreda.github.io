@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//RU
+BEGIN:VEVENT
+UID:unikalnye-mastera-2027@exposreda.ru
+DTSTAMP:20261217T180000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270208
+SUMMARY:Уникальные мастера и художники России 2027
+LOCATION:Москва\, Ильинка 4
+URL:https://exposreda.ru/exhibitions/unikalnye-mastera-2027/
+END:VEVENT
+END:VCALENDAR

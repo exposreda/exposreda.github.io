@@ -7293,6 +7293,76 @@ window.Expo064 = {
         "exhibitionArea": null,
         "countries": null
       }
+    },
+    {
+      "id": "unikalnye-mastera-2027",
+      "title": "Уникальные мастера и художники России 2027",
+      "start": "2027-01-22",
+      "end": "2027-02-07",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "ВК «Гостиный двор»",
+      "venueId": "gostiny-dvor",
+      "topic": "Народные промыслы",
+      "url": "https://uniquearts.ru/",
+      "desc": "VII художественно-промышленная выставка-форум авторского искусства, народных промыслов и дизайна.",
+      "summary": "VII художественно-промышленная выставка-форум авторского искусства, народных промыслов и дизайна.",
+      "description": [
+        "VII художественно-промышленная выставка-форум авторского искусства, народных промыслов и дизайна.",
+        "Экспозиция объединяет живопись, керамику, ювелирные изделия, текстиль и работы региональных мастеров. Заявленная площадь выпуска 2027 года — 10 000 м².",
+        "Программа включает мастер-классы, деловые встречи, конкурсы и показы мод. Посещение по стандартным билетам начинается 23 января; 27 января и 2 февраля выставка закрыта."
+      ],
+      "themes": [
+        "Народные промыслы",
+        "Живопись",
+        "Керамика",
+        "Ювелирное искусство",
+        "Мода и дизайн"
+      ],
+      "audience": "Мастера, дизайнеры, закупщики и ценители искусства.",
+      "organizerIds": [
+        "nasledie-tradicii",
+        "tshdpi",
+        "fond-hudprom"
+      ],
+      "timezone": "Europe/Moscow",
+      "address": "Москва, ул. Ильинка, 4",
+      "cover": "assets/events/unikalnye-mastera-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/unikalnye-mastera-2027/event.ics",
+      "registration": "https://uniquearts.ru/kupit-bilet/",
+      "registrationLabel": "Купить билет",
+      "registrationNote": "Стандартный билет — 500 ₽; обычное посещение с 23 января. 27 января и 2 февраля — выходные. Время закрытия 7 февраля уточняйте у организатора.",
+      "checkedAt": "2026-12-17",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://uniquearts.ru/"
+        },
+        {
+          "name": "Пресс-релиз",
+          "url": "https://uniquearts.ru/press-reliz/"
+        },
+        {
+          "name": "Организаторы",
+          "url": "https://uniquearts.ru/organizatory/"
+        },
+        {
+          "name": "Условия посещения",
+          "url": "https://uniquearts.ru/kupit-bilet/"
+        }
+      ],
+      "hours": [],
+      "materials": [],
+      "seriesId": "unikalnye-mastera-2027",
+      "coverCaption": "Редакционная обложка ЭКСПОСРЕДЫ.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null,
+        "countries": null
+      }
     }
   ],
   "organizers": [
@@ -7787,6 +7857,36 @@ window.Expo064 = {
         "https://www.amhim.ru/about"
       ],
       "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "nasledie-tradicii",
+      "name": "Ассоциация «Наследие и традиции»",
+      "website": "https://nhp-dpi.ru/",
+      "description": "Объединение предприятий народных промыслов, ремесленников и художников.",
+      "sources": [
+        "https://uniquearts.ru/organizatory/"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "tshdpi",
+      "name": "Творческий союз художников декоративно-прикладного искусства",
+      "website": "https://uniquearts.ru/organizatory/",
+      "description": "Профессиональное объединение мастеров декоративного искусства.",
+      "sources": [
+        "https://uniquearts.ru/organizatory/"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "fond-hudprom",
+      "name": "Фонд развития художественной промышленности и ювелирного искусства",
+      "website": "https://uniquearts.ru/organizatory/",
+      "description": "Фонд поддержки художественной промышленности и ювелирного искусства.",
+      "sources": [
+        "https://uniquearts.ru/organizatory/"
+      ],
+      "checkedAt": "2026-12-17"
     }
   ],
   "venues": [
