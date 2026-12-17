@@ -7423,6 +7423,54 @@ window.Expo064 = {
         "exhibitionArea": null,
         "countries": null
       }
+    },
+    {
+      "id": "izobilie-2027",
+      "title": "Изобилие. Январь 2027",
+      "start": "2027-01-27",
+      "end": "2027-01-31",
+      "country": "Россия",
+      "city": "Казань",
+      "venue": "Дворец спорта",
+      "venueId": "dvorets-sporta-kazan",
+      "topic": "Потребительские товары",
+      "url": "",
+      "desc": "Торговый фестиваль потребительских товаров и продукции местных производителей.",
+      "summary": "Торговый фестиваль потребительских товаров и продукции местных производителей.",
+      "description": [
+        "Торговый фестиваль потребительских товаров и продукции местных производителей.",
+        "Фестиваль ориентирован на покупателей, местных производителей и представителей малого бизнеса. Тематика включает продовольственные и непродовольственные товары, изделия народных промыслов.",
+        "Вход для посетителей заявлен бесплатным. Ассортимент участников и часы работы следует уточнять перед посещением."
+      ],
+      "themes": [
+        "Продукты питания",
+        "Потребительские товары",
+        "Народные промыслы"
+      ],
+      "audience": "Покупатели, производители и предприниматели.",
+      "organizerIds": [
+        "bayrak"
+      ],
+      "timezone": "Europe/Moscow",
+      "address": "Казань, ул. Московская, 1",
+      "cover": "assets/events/izobilie-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/izobilie-2027/event.ics",
+      "registration": "",
+      "registrationNote": "Вход бесплатный. Часы работы уточняются.",
+      "checkedAt": "2026-12-17",
+      "sources": [],
+      "hours": [],
+      "materials": [],
+      "seriesId": "izobilie",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null,
+        "countries": null
+      }
     }
   ],
   "organizers": [
@@ -7958,6 +8006,14 @@ window.Expo064 = {
         "https://www.gemworld.ru/raspisanie_uchastie"
       ],
       "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "bayrak",
+      "name": "ООО «Байрак»",
+      "website": "",
+      "description": "Организатор торгового фестиваля «Изобилие» в Казани.",
+      "sources": [],
+      "checkedAt": "2026-12-17"
     }
   ],
   "venues": [
@@ -8208,6 +8264,15 @@ window.Expo064 = {
       "city": "Санкт-Петербург",
       "country": "Россия",
       "address": "Санкт-Петербург, Невский проспект, 35, второй этаж",
+      "timezone": "Europe/Moscow",
+      "url": ""
+    },
+    {
+      "id": "dvorets-sporta-kazan",
+      "name": "Дворец спорта",
+      "city": "Казань",
+      "country": "Россия",
+      "address": "Казань, ул. Московская, 1",
       "timezone": "Europe/Moscow",
       "url": ""
     }
