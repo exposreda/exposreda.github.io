@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:kip-asutp-samara-2027@exposreda.ru
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:КИП и АСУТП: сделано в России — Самара
+LOCATION:Самара
+URL:https://exposreda.ru/exhibitions/kip-asutp-samara-2027/
+END:VEVENT
+END:VCALENDAR
