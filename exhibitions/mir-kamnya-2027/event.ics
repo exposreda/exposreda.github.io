@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//RU
+BEGIN:VEVENT
+UID:mir-kamnya-2027@exposreda.ru
+DTSTAMP:20261217T180000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270111
+SUMMARY:Мир камня. Январь 2027
+LOCATION:Санкт-Петербург\, Невский проспект 35
+URL:https://exposreda.ru/exhibitions/mir-kamnya-2027/
+END:VEVENT
+END:VCALENDAR

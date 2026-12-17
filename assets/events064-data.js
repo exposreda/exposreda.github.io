@@ -7363,6 +7363,66 @@ window.Expo064 = {
         "exhibitionArea": null,
         "countries": null
       }
+    },
+    {
+      "id": "mir-kamnya-2027",
+      "title": "Мир камня. Январь 2027",
+      "start": "2027-01-02",
+      "end": "2027-01-10",
+      "country": "Россия",
+      "city": "Санкт-Петербург",
+      "venue": "Большой Гостиный двор",
+      "venueId": "bolshoy-gostiny-dvor-spb",
+      "topic": "Ювелирные изделия и минералы",
+      "url": "https://www.gemworld.ru/",
+      "desc": "Рождественская выставка-ярмарка минералов, ювелирных изделий и авторских украшений.",
+      "summary": "Рождественская выставка-ярмарка минералов, ювелирных изделий и авторских украшений.",
+      "description": [
+        "Рождественская выставка-ярмарка минералов, ювелирных изделий и авторских украшений.",
+        "На ярмарках проекта представлены украшения из драгоценных металлов, коллекционные минералы, окаменелости, камнерезные изделия и материалы для изготовления украшений.",
+        "Январский выпуск заявлен как рождественская распродажа. Площадка находится на втором этаже Большого Гостиного двора; вход с Садовой улицы напротив Воронцовского дворца.",
+        "Проект также проводит тематические экскурсии, консультации геммолога и мастер-классы. Их расписание для конкретного выпуска следует уточнять отдельно."
+      ],
+      "themes": [
+        "Минералы",
+        "Ювелирные изделия",
+        "Авторские украшения",
+        "Камнерезное искусство"
+      ],
+      "audience": "Коллекционеры, ювелиры, мастера и любители натуральных камней.",
+      "organizerIds": [
+        "gemworld"
+      ],
+      "organizerContact": "vitalina_gemworld@mail.ru",
+      "timezone": "Europe/Moscow",
+      "address": "Санкт-Петербург, Невский проспект, 35, второй этаж",
+      "cover": "assets/events/mir-kamnya-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/mir-kamnya-2027/event.ics",
+      "registration": "",
+      "registrationNote": "10:00–20:00; 2 января с 14:00, 10 января до 18:00. Условия входа уточняйте у организатора.",
+      "checkedAt": "2026-12-17",
+      "sources": [
+        {
+          "name": "Официальное расписание",
+          "url": "https://www.gemworld.ru/raspisanie_uchastie"
+        },
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.gemworld.ru/"
+        }
+      ],
+      "hours": [],
+      "materials": [],
+      "seriesId": "mir-kamnya",
+      "coverCaption": "Иллюстрация ЭКСПОСРЕДЫ, не фотография мероприятия.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null,
+        "countries": null
+      }
     }
   ],
   "organizers": [
@@ -7887,6 +7947,17 @@ window.Expo064 = {
         "https://uniquearts.ru/organizatory/"
       ],
       "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gemworld",
+      "name": "Мир камня",
+      "website": "https://www.gemworld.ru/",
+      "description": "Организатор выставок-продаж натуральных камней, коллекционных минералов и украшений в Санкт-Петербурге.",
+      "sources": [
+        "https://www.gemworld.ru/",
+        "https://www.gemworld.ru/raspisanie_uchastie"
+      ],
+      "checkedAt": "2026-12-17"
     }
   ],
   "venues": [
@@ -8130,6 +8201,15 @@ window.Expo064 = {
       "country": "Кения",
       "address": "Найроби, Кения",
       "timezone": "Africa/Nairobi"
+    },
+    {
+      "id": "bolshoy-gostiny-dvor-spb",
+      "name": "Большой Гостиный двор",
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "address": "Санкт-Петербург, Невский проспект, 35, второй этаж",
+      "timezone": "Europe/Moscow",
+      "url": ""
     }
   ]
 };
