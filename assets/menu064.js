@@ -41,3 +41,8 @@
   window.addEventListener('pageshow', () => close());
   close();
 })();
+
+/* Classify navigation actions, preserving editorial and card links. */
+(()=>{const labels=/^(?:все (?:партнёры|партнеры|материалы(?: раздела.*)?|новости(?: и анонсы)?|выставки|подтверждения сотрудничества)|вся афиша|о проекте|наши партнёры|карточка (?:организатора|выставки)|перейти в афишу|открыть оригинал pdf|оригинал письма · pdf|читать(?: новость| материал)?|подробнее|назад|официальный сайт|регистрация у организатора)$/iu;
+function scan(){document.querySelectorAll('main a,footer a').forEach(a=>{if(a.closest('.sections064,.bottom064,.site-bottom064,.partner-track')||a.querySelector('img,svg'))return;const label=a.textContent.trim().replace(/\s*[→›»]\s*$/u,'');if(labels.test(label)||a.matches('.return064,.calendar-return064,.home-read06811,.home-more06811 a,.button064')){if(a.textContent.trim().match(/[→›»]$/u)&&!a.children.length)a.textContent=label;a.classList.add('expo-action-unified')}})}
+let pending=false;const queue=()=>{if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;scan()})};scan();new MutationObserver(queue).observe(document.body,{childList:true,subtree:true});window.addEventListener('hashchange',queue)})();
