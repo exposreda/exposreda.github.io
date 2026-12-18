@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:cyberfin-2027@exposreda.ru
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Кибербезопасность в финансах 2027
+LOCATION:Екатеринбург-ЭКСПО
+URL:https://exposreda.ru/exhibitions/cyberfin-2027/
+END:VEVENT
+END:VCALENDAR
