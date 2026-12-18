@@ -19,3 +19,8 @@ html body :is(a.return064,a.calendar-return064,a.button064,a.home-read06811,.hom
 html body :is(a.return064,a.calendar-return064){background:var(--control-bg);color:var(--fg)}
 html body :is(a.return064,a.calendar-return064,a.button064,a.home-read06811,.home-more06811 a,.expik-links06815>a):hover:not(.primary064):not(.primary){background:var(--control-hover)!important}
 html body :is(a.return064,a.calendar-return064,a.button064,a.home-read06811):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* Uniform action links across static and dynamically rendered pages. */
+html body a.expo-action-unified:not(.primary):not(.primary064){display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;min-height:44px!important;padding:10px 16px!important;border:1px solid var(--control-line)!important;border-radius:10px!important;background:var(--control-bg)!important;color:var(--fg)!important;font-family:inherit!important;font-size:14px!important;font-weight:600!important;line-height:1.4!important;text-decoration:none!important;text-align:center!important;white-space:normal!important;max-width:100%;width:auto;box-shadow:none!important}
+html body a.expo-action-unified:hover:not(.primary):not(.primary064){background:var(--control-hover)!important}
+html body a.expo-action-unified:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
