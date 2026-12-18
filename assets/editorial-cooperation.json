@@ -5,5 +5,31 @@
     "exhibitions": [],
     "organizerPath": null,
     "pdf": "documents/cooperation/ccf-shanghai-2027-2026-12-18.pdf"
+  },
+  {
+    "title": "ADFEST 2027 — Confirmation of Editorial Cooperation",
+    "date": "2026-12-16",
+    "exhibitions": [],
+    "organizerPath": null,
+    "pdf": "documents/cooperation/adfest-2027.pdf"
+  },
+  {
+    "title": "UZGLASS 2027 — Confirmation of Editorial Cooperation",
+    "date": "2026-12-16",
+    "dateNote": "Дата получения; в оригинале указано 16.12.2027",
+    "exhibitions": [
+      "/exhibitions/uzglass-2027"
+    ],
+    "organizerPath": null,
+    "pdf": "documents/cooperation/uzglass-2027.pdf"
+  },
+  {
+    "title": "AfriGlass & Windex Africa 2027 — Confirmation of Editorial Cooperation",
+    "date": "2026-12-16",
+    "exhibitions": [
+      "/exhibitions/afriglass-windex-africa-2027"
+    ],
+    "organizerPath": null,
+    "pdf": "documents/cooperation/afriglass-windex-africa-2027.pdf"
   }
 ]
