@@ -225,7 +225,7 @@
 /* Editorial cooperation: shared registry, event-specific scope. */
 (() => {
   const main = document.querySelector('main');
-  if (!main) return;
+  if (!main || document.getElementById('editorial-cooperation064')) return;
   const route = location.pathname.replace(/\/index\.html$/, '/').replace(/\/$/, '');
   fetch(new URL('assets/editorial-cooperation.json', document.baseURI))
     .then(response => { if (!response.ok) throw Error('Registry unavailable'); return response.json(); })
