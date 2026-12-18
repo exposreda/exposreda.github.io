@@ -13,6 +13,7 @@
   }
 
   function status(event, now = new Date()) {
+    if (/^\d{4}-\d{2}$/.test(event.start)) return 'Даты уточняются';
     const override = event.override || event.status;
     if (['Перенесена', 'Отменена'].includes(override)) return override;
     const today = dateInZone(event.timezone || 'Europe/Moscow', now);
@@ -130,7 +131,7 @@
       equals('topic', event.topic) && equals('venue', event.venueId) &&
       (ignore === 'rec' || state.rec !== '1' || !!recSupport(event)) &&
       (ignore === 'organizer' || !state.organizer || event.organizerIds.includes(state.organizer)) &&
-      (!interval || event.start <= interval[1] && event.end >= interval[0]);
+      (!interval || (/^\d{4}-\d{2}$/.test(event.start) ? !state.day && !['today','week','next-week'].includes(state.period) && event.start >= interval[0].slice(0,7) && event.start <= interval[1].slice(0,7) : event.start <= interval[1] && event.end >= interval[0]));
   }
 
   function optionLabel(key, value) {
@@ -213,6 +214,7 @@
   }
 
   function dateRange(start, end) {
+    if (/^\d{4}-\d{2}$/.test(start)) return new Date(start+'-01T12:00:00Z').toLocaleDateString('ru-RU',{month:'long',year:'numeric',timeZone:'UTC'})+' · даты уточняются';
     if (start === end) return readableDate(start);
     if (start.slice(0, 7) === end.slice(0, 7)) return Number(start.slice(8)) + '–' + readableDate(end);
     return readableDate(start) + ' — ' + readableDate(end);
