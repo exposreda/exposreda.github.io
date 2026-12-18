@@ -220,3 +220,44 @@
     }
   });
 })();
+
+
+/* Editorial cooperation: shared registry, event-specific scope. */
+(() => {
+  const main = document.querySelector('main');
+  if (!main) return;
+  const route = location.pathname.replace(/\/index\.html$/, '/').replace(/\/$/, '');
+  fetch(new URL('assets/editorial-cooperation.json', document.baseURI))
+    .then(response => { if (!response.ok) throw Error('Registry unavailable'); return response.json(); })
+    .then(records => {
+      const matches = records.filter(record => record.exhibitions.includes(route) || record.organizerPath === route);
+      if (!matches.length) return;
+      const section = document.createElement('section');
+      section.className = 'profile-events064';
+      section.setAttribute('aria-label', 'Редакционное сотрудничество');
+      const title = document.createElement('h2');
+      title.textContent = 'Сотрудничество с ЭКСПОСРЕДОЙ';
+      section.append(title);
+      const status = document.createElement('p');
+      status.textContent = '✓ Редакционное сотрудничество подтверждено';
+      status.style.fontWeight = '700';
+      section.append(status);
+      matches.forEach(record => {
+        const p = document.createElement('p');
+        p.textContent = record.title + ' · ' + record.date;
+        if (record.pdf) {
+          const link = document.createElement('a');
+          link.href = new URL(record.pdf, document.baseURI).href;
+          link.textContent = 'Открыть оригинал PDF';
+          p.append(document.createElement('br'), link);
+        }
+        section.append(p);
+      });
+      const all = document.createElement('a');
+      all.href = new URL('partners/', document.baseURI).href;
+      all.textContent = 'Все подтверждения сотрудничества';
+      section.append(all);
+      const anchor = main.querySelector('#profile-upcoming064, .sources064');
+      if (anchor) anchor.before(section); else main.append(section);
+    }).catch(() => {});
+})();
