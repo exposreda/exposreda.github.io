@@ -268,7 +268,7 @@
       const value = state.month + '-' + String(day).padStart(2, '0');
       const button = element('button', String(day));
       button.type = 'button';
-      button.classList.toggle('has-event', dayPool.some(event => event.start <= value && event.end >= value));
+      button.classList.toggle('has-event', dayPool.some(event => event.start.length === 10 && event.start <= value && event.end >= value));
       button.classList.toggle('today-cell', value === today);
       button.classList.toggle('chosen', value === state.day);
       button.classList.toggle('range54', !!state.period && !!interval && value >= interval[0] && value <= interval[1]);
