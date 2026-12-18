@@ -35,8 +35,10 @@
   {
     "title": "FCC SHANGHAI 2027 — Confirmation of Editorial Cooperation",
     "date": "2026-12-18",
-    "exhibitions": [],
-    "organizerPath": null,
+    "exhibitions": [
+      "/exhibitions/fcc-shanghai-2027"
+    ],
+    "organizerPath": "/organizers/shanghai-dattor-exhibition",
     "pdf": "documents/cooperation/fcc-shanghai-2027.pdf"
   }
 ]
