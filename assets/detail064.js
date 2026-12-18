@@ -248,6 +248,7 @@
         if (record.pdf) {
           const link = document.createElement('a');
           link.href = new URL(record.pdf, document.baseURI).href;
+          link.classList.add('button064');
           link.textContent = 'Открыть оригинал PDF';
           p.append(document.createElement('br'), link);
         }
@@ -255,6 +256,7 @@
       });
       const all = document.createElement('a');
       all.href = new URL('partners/', document.baseURI).href;
+      all.classList.add('button064');
       all.textContent = 'Все подтверждения сотрудничества';
       section.append(all);
       const anchor = main.querySelector('#profile-upcoming064, .sources064');
