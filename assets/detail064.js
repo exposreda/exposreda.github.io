@@ -188,6 +188,18 @@
     window.setInterval(updateStatus, 60000);
   }
 
+  // Organizer profiles already list every linked event; remove redundant calendar links.
+  if (organizerId) {
+    document.querySelectorAll('main > a.return064, main .actions064 > a').forEach(anchor => {
+      const label = anchor.textContent.trim();
+      if (/^(К выставкам организатора|К мероприятиям организатора|Все мероприятия в календаре|Все выставки в календаре|Конференции в календаре)$/i.test(label)) {
+        const parent = anchor.parentElement;
+        anchor.remove();
+        if (parent?.classList.contains('actions064') && !parent.children.length) parent.remove();
+      }
+    });
+  }
+
   function refreshOrganizer() {
     if(!organizerId)return;
     const rows = app.events.filter(item => item.organizerIds.includes(organizerId))
@@ -204,7 +216,8 @@
     }
     upcoming.forEach(item => upcomingRoot.append(app.eventCard(item)));
     past.reverse().forEach(item => document.getElementById('past-events064').append(app.eventCard(item)));
-    document.getElementById('profile-archive064').hidden = past.length === 0;
+    const archive = document.getElementById('profile-archive064');
+    if (archive) { archive.hidden = past.length === 0; if (past.length) archive.open = true; }
   }
 
   refreshOrganizer();
