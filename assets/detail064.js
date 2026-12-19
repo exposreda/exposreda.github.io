@@ -42,12 +42,15 @@
     });
   };
 
+  // Initialize favorite icons before optional event sections can interrupt rendering.
+  app.refreshFavorites();
+  window.addEventListener('pageshow', () => app.refreshFavorites());
+
   function updateStatus() {
     if (!event) return;
     const status = app.status(event);
     const badge = document.querySelector('[data-event-status]');
-    badge.textContent = status;
-    badge.dataset.status = status;
+    if (badge) { badge.textContent = status; badge.dataset.status = status; }
     if (['Завершена', 'Отменена', 'Перенесена'].includes(status)) {
       document.querySelectorAll('[data-registration064]').forEach(anchor => {
         anchor.href = event.url;
@@ -163,12 +166,13 @@
       .sort((a, b) => relevance(b) - relevance(a) || a.start.localeCompare(b.start))
       .slice(0, 3);
     const root = document.getElementById('related064');
-    recommendations.forEach(item => root.append(app.eventCard(item)));
-    document.getElementById('related-section064').hidden = recommendations.length === 0;
+    if (root) recommendations.forEach(item => root.append(app.eventCard(item)));
+    const relatedSection = document.getElementById('related-section064');
+    if (relatedSection) relatedSection.hidden = !root || recommendations.length === 0;
 
     const materials = (event.materials || []).filter(item => item.status === 'published' && item.eventId === event.id);
     const materialRoot = document.getElementById('material-links064');
-    materials.forEach(item => {
+    if (materialRoot) materials.forEach(item => {
       const url = new URL(item.url, document.baseURI);
       if (url.origin !== location.origin) return;
       const anchor = document.createElement('a');
@@ -178,7 +182,8 @@
       paragraph.append(anchor);
       materialRoot.append(paragraph);
     });
-    document.getElementById('materials064').hidden = !materialRoot.children.length;
+    const materialsSection = document.getElementById('materials064');
+    if (materialsSection) materialsSection.hidden = !materialRoot || !materialRoot.children.length;
     updateStatus();
     window.setInterval(updateStatus, 60000);
   }
