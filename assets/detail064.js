@@ -200,6 +200,47 @@
     });
   }
 
+  // Consolidate editorial sources and contact details on organizer profiles only.
+  if (organizerId) {
+    const main = document.querySelector('main');
+    const sections = [...main.querySelectorAll(':scope > section.sources064')];
+    if (sections.length && !main.querySelector('#organizer-sources-unified064')) {
+      const make = (tag, text) => {const node=document.createElement(tag);if(text)node.textContent=text;return node;};
+      const merged=make('section');merged.className='sources064 organizer-sources-unified064';merged.id='organizer-sources-unified064';
+      const details=make('details');details.append(make('summary','Источники информации и контакты'));
+      const dates=new Set(), links=new Map(), notes=new Set(), contacts=new Map();
+      for(const section of sections){
+        for(const m of section.textContent.matchAll(/\b\d{2}\.\d{2}\.\d{4}\b/g)) dates.add(m[0]);
+        for(const a of section.querySelectorAll('a[href]')){
+          const raw=a.getAttribute('href');if(!raw)continue;
+          let url;try{url=new URL(raw,document.baseURI)}catch(_){continue}
+          if(!['http:','https:','mailto:','tel:'].includes(url.protocol))continue;
+          const key=url.href.replace(/\/$/,'');
+          const clone=a.cloneNode(true);const label=clone.textContent.trim();
+          if(url.protocol==='mailto:'||url.protocol==='tel:'){if(!contacts.has(key))contacts.set(key,clone);continue;}
+          const generic=/^https?:\/\/|^[\w.-]+\.[a-z]+\s*(?:— источник)?$|^Источник информации$/i.test(label);
+          if(generic)clone.textContent=url.hostname+(url.pathname==='/'?'':url.pathname);
+          if(!links.has(key)||(!generic&&links.get(key).generic))links.set(key,{node:clone,generic});
+        }
+        for(const p of section.querySelectorAll('p')){
+          if(p.querySelector('a'))continue;
+          const t=p.textContent.trim();if(t&&!/^(Редакция ЭКСПОСРЕДЫ|Сведения проверены|Источники редакционного дополнения|Источник:)/i.test(t))notes.add(t);
+        }
+      }
+      if(contacts.size||notes.size){details.append(make('h3','Контакты и дополнительные сведения'));for(const n of notes)details.append(make('p',n));const list=make('ul');for(const a of contacts.values()){const li=make('li');li.append(a);list.append(li);}if(list.children.length)details.append(list);}
+      if(links.size){details.append(make('h3','Источники'));const list=make('ul');for(const {node} of links.values()){const li=make('li');li.append(node);list.append(li);}details.append(list);}
+      // Keep original dates without claiming that every source was verified together.
+      if(dates.size){const ordered=[...dates].sort((a,b)=>a.split('.').reverse().join('').localeCompare(b.split('.').reverse().join('')));details.append(make('p','Даты проверки и обновления сведений: '+ordered.join(', ')));}
+      if(links.size||contacts.size||notes.size){
+        merged.append(details);
+        sections[sections.length-1].before(merged);
+        // Preserve existing fragment targets for contact links.
+        for(const section of sections){if(section.id){const target=make('span');target.id=section.id;merged.before(target);}section.remove();}
+      }
+    }
+  }
+
+  let organizerRenderKey = null;
   function refreshOrganizer() {
     if(!organizerId)return;
     const rows = app.events.filter(item => item.organizerIds.includes(organizerId))
@@ -207,8 +248,13 @@
     const past = rows.filter(item => app.isArchived(item));
     const upcoming = rows.filter(item => !app.isArchived(item));
     const upcomingRoot = document.getElementById('upcoming-events064');
+    const pastRoot = document.getElementById('past-events064');
+    if (!upcomingRoot || !pastRoot) return;
+    const renderKey = JSON.stringify(rows.map(item=>[item.id,app.isArchived(item),app.status(item)]));
+    if (organizerRenderKey === renderKey) return;
+    organizerRenderKey = renderKey;
     upcomingRoot.replaceChildren();
-    document.getElementById('past-events064').replaceChildren();
+    pastRoot.replaceChildren();
     if (!upcoming.length) {
       const empty = document.createElement('p');
       empty.textContent = 'В текущей афише пока нет выставок организатора.';
@@ -217,7 +263,8 @@
     upcoming.forEach(item => upcomingRoot.append(app.eventCard(item)));
     past.reverse().forEach(item => document.getElementById('past-events064').append(app.eventCard(item)));
     const archive = document.getElementById('profile-archive064');
-    if (archive) { archive.hidden = past.length === 0; if (past.length) archive.open = true; }
+    if (archive) { const wasHidden=archive.hidden; archive.hidden = past.length === 0; if (past.length && (wasHidden || !archive.dataset.ready)) archive.open = true; archive.dataset.ready='1'; }
+    app.refreshFavorites();
   }
 
   refreshOrganizer();
