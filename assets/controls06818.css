@@ -32,3 +32,7 @@ html body a.expo-action-unified:focus-visible{outline:2px solid var(--accent);ou
   .event064 .actions064>.favorite064>svg~span{display:none}
 }
 .event064 .actions064>.favorite064>svg{display:block;flex-shrink:0;visibility:visible;opacity:1}
+
+/* Hide redundant calendar actions even before profile JavaScript initializes. */
+body.organizer064 main > a.return064[href*="organizer="],body.organizer064 main .actions064 > a[href*="organizer="][href*="period=all"]{display:none!important}
+body.organizer064 main .actions064:not(:has(> :not(a[href*="organizer="][href*="period=all"]))){display:none!important}
