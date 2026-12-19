@@ -30,3 +30,14 @@ html[data-theme=dark] .expik06815{background:linear-gradient(120deg,#182c49,#203
 html[data-theme=dark] .expik-copy06815{background:linear-gradient(120deg,#182c49,#203e62);border-color:#375d85}
 html[data-theme=dark] .expik-copy06815:before{background:#182c49;border-color:#375d85}
 @media(max-width:650px){.expik06815,html[data-theme=dark] .expik06815{grid-template-columns:120px minmax(0,1fr);gap:10px;margin:18px 0}.expik06815>img{width:120px;height:120px;align-self:center;grid-column:auto;grid-row:auto}.expik-copy06815{padding:12px;border-radius:18px}.expik-copy06815>strong{font-size:15px}.expik-copy06815>p{font-size:14px;grid-column:auto}.expik-links06815{display:flex;grid-column:auto;gap:6px}.expik06815 .expik-links06815>a{font-size:13px;width:auto;max-width:100%;text-align:left;justify-content:flex-start}}
+
+/* Organizer advice: use the same compact speech bubble as the home page. */
+body.organizer064 .organizer-tip-source064[hidden]{display:none!important}
+body.organizer064 .expik-organizer064{margin:20px 0 24px;padding:0;gap:18px;align-items:center}
+body.organizer064 .expik-organizer064>img{transform:scale(1.25);transform-origin:center;max-width:none;object-fit:contain}
+body.organizer064 .expik-organizer064 .expik-copy06815>p{margin:6px 0 0;font-size:15px;line-height:1.5}
+@media(max-width:650px){
+ body.organizer064 .expik-organizer064{grid-template-columns:clamp(90px,30vw,120px) minmax(0,1fr);gap:10px;margin:18px 0 22px}
+ body.organizer064 .expik-organizer064>img{width:100%;height:auto;aspect-ratio:1;transform:scale(1.25)}
+ body.organizer064 .expik-organizer064 .expik-copy06815>p{font-size:14px;line-height:1.45}
+}
