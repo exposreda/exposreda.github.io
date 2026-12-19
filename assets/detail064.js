@@ -393,7 +393,9 @@
   fetch(new URL('assets/editorial-cooperation.json', document.baseURI))
     .then(response => { if (!response.ok) throw Error('Registry unavailable'); return response.json(); })
     .then(records => {
-      const matches = records.filter(record => record.exhibitions.includes(route) || record.organizerPath === route);
+      const organizerId=document.body.dataset.organizerId;
+      const linkedEvents=new Set((window.Expo064?.events||[]).filter(e=>organizerId&&e.organizerIds?.includes(organizerId)).map(e=>'/exhibitions/'+e.id));
+      const matches = records.filter(record => (record.exhibitions||[]).includes(route) || record.organizerPath === route || (organizerId&&(record.exhibitions||[]).some(p=>linkedEvents.has(p))));
       if (!matches.length) return;
       const section = document.createElement('section');
       section.className = 'profile-events064';
@@ -402,12 +404,12 @@
       title.textContent = 'Сотрудничество с ЭКСПОСРЕДОЙ';
       section.append(title);
       const status = document.createElement('p');
-      status.textContent = '✓ Редакционное сотрудничество подтверждено';
+      status.textContent = organizerId ? '✓ Подтверждения по указанным выставочным проектам' : '✓ Редакционное сотрудничество подтверждено';
       status.style.fontWeight = '700';
       section.append(status);
       matches.forEach(record => {
         const p = document.createElement('p');
-        p.textContent = record.title + ' · ' + record.date;
+        p.textContent = record.title + ' · ' + record.date + (record.dateNote ? ' (' + record.dateNote + ')' : '');
         if (record.pdf) {
           const link = document.createElement('a');
           link.href = new URL(record.pdf, document.baseURI).href;
