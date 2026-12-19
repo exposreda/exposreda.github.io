@@ -61,7 +61,40 @@
    ['Перенеси совет в свой проект','Выбери одну проверку из материала и назначь ответственного. Условия и сроки сверяй с документами своего мероприятия.','build'];
   const custom=window.ExpoExpikTips06819?.[currentArticle];const tip=custom?[custom.title,custom.text,custom.pose]:defaults;related.prepend(helper(tip[0],tip[1],[],tip[2]));
  }
- function staticHelp(){const main=document.querySelector('main');if(!main||!enabled())return;let title='Перед поездкой',copy='Проверь дату, площадку и условия посещения. Регистрация и доступ могут зависеть от правил конкретного мероприятия.',pose='map',links=[['План подготовки',{article:47}]];
+ function staticHelp(){const main=document.querySelector('main');if(!main)return;
+  // Organizer profiles use the existing editorial advice, not a second generic hint.
+  const orgId=document.body.dataset.organizerId;
+  if(orgId){
+    const original=[...main.querySelectorAll('.event-section064')].find(n=>n.querySelector('h2')?.textContent.trim()==='Совет Экспика');
+    if(original){
+      original.classList.add('organizer-tip-source064');
+      original.hidden=true;
+      if(!enabled())return;
+      const copy=original.querySelector('p')?.textContent.trim();
+      if(!copy)return;
+      const poses={
+        'expo-fusion':'build','dentalexpo':'checklist','cta':'laptop','isg':'book','ind':'map',
+        'ite':'map','pro-expo':'talk','expocentr':'search','messe-frankfurt':'checklist','deutsche-messe':'laptop',
+        'ifp':'talk','konzept':'search','messe-duesseldorf':'book','mdts':'idea','art-basel':'heart',
+        'uar':'idea','nkhp':'book','agros-expo':'calculator','expovisionrus':'search','crocus-expo':'map',
+        'informa-artdom':'idea','expoforum-international':'map','restec':'checklist','farexpo':'calculator','vk-neva':'talk',
+        'buildexpo':'build','mir-expo':'book','mokka-expo':'checklist','mayer-jco':'calculator','mvk':'map',
+        'okto':'laptop','world-trade-developers':'search','informa-markets':'map','uvk':'talk','trade-and-fairs':'checklist',
+        'china-foreign-trade-centre':'map','koelnmesse':'checklist','dwtc':'search','jec':'book','bolognafiere-cosmoprof':'map',
+        'veas':'talk','yt-international-enterprise':'search','global-forum':'laptop','euroexpo':'calculator','apik':'book',
+        'sfera-congress':'checklist','interforum':'talk','r-conf':'book','bsf':'search','avtometkhim':'laptop',
+        'nasledie-tradicii':'heart','tshdpi':'idea','fond-hudprom':'archive','gemworld':'search','bayrak':'talk',
+        'donexpocentre':'map','shanghai-dattor-exhibition':'checklist','aspol':'book','soud':'map','business-global-expo':'calculator',
+        'poolmarket':'build','sport-casual-moscow':'checklist','bank-rossii':'laptop','shoesstar':'calculator'
+      };
+      const box=helper('Совет Экспика',copy,[],poses[orgId]||'search');
+      box.classList.add('expik-organizer064');
+      const img=box.querySelector('img');
+      img.addEventListener('error',()=>{if(!img.dataset.fallback){img.dataset.fallback='1';img.src='assets/expik/hello.webp';}});
+      original.after(box);return;
+    }
+  }
+  if(!enabled())return;let title='Перед поездкой',copy='Проверь дату, площадку и условия посещения. Регистрация и доступ могут зависеть от правил конкретного мероприятия.',pose='map',links=[['План подготовки',{article:47}]];
   const app=window.Expo064,event=app?.events.find(e=>e.id===document.body.dataset.eventId);
   if(event){const status=app.status(event);title=event.title;copy='Для '+app.dateRange(event.start,event.end)+' проверь условия посещения и регистрации у организатора.';if(['Завершена','Отменена','Перенесена'].includes(status)){title='Проверь актуальный выпуск';copy='Статус этой выставки: '+status.toLowerCase()+'. В афише можно выбрать другое событие и уточнить его даты.';links=[calendar];pose='search';}}
   else if(document.body.dataset.organizerId){title='У одного организатора — разные проекты';copy='Сравни тематику, аудиторию и даты конкретных выставок. Само имя организатора не заменяет проверку нужного выпуска.';links=[calendar];pose='search';}
