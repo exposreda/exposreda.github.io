@@ -91,7 +91,11 @@
       box.classList.add('expik-organizer064');
       const img=box.querySelector('img');
       img.addEventListener('error',()=>{if(!img.dataset.fallback){img.dataset.fallback='1';img.src='assets/expik/hello.webp';}});
-      original.after(box);return;
+      const sources=main.querySelector('#organizer-sources-unified064')||main.querySelector(':scope > section.sources064');
+      const archive=main.querySelector('#profile-archive064');
+      const upcoming=main.querySelector('#profile-upcoming064');
+      if(sources)sources.before(box);else if(archive)archive.after(box);else if(upcoming)upcoming.after(box);else original.after(box);
+      return;
     }
   }
   if(!enabled())return;let title='Перед поездкой',copy='Проверь дату, площадку и условия посещения. Регистрация и доступ могут зависеть от правил конкретного мероприятия.',pose='map',links=[['План подготовки',{article:47}]];
@@ -99,7 +103,9 @@
   if(event){const status=app.status(event);title=event.title;copy='Для '+app.dateRange(event.start,event.end)+' проверь условия посещения и регистрации у организатора.';if(['Завершена','Отменена','Перенесена'].includes(status)){title='Проверь актуальный выпуск';copy='Статус этой выставки: '+status.toLowerCase()+'. В афише можно выбрать другое событие и уточнить его даты.';links=[calendar];pose='search';}}
   else if(document.body.dataset.organizerId){title='У одного организатора — разные проекты';copy='Сравни тематику, аудиторию и даты конкретных выставок. Само имя организатора не заменяет проверку нужного выпуска.';links=[calendar];pose='search';}
   else{title='Наш принцип — полезность';copy='Я подсказываю по теме страницы и не перекрываю чтение. Отключить подсказки можно в меню основного сайта.';pose='hello';links=[];}
-  main.append(helper(title,copy,links,pose));
+  const box=helper(title,copy,links,pose);
+  const sources=orgId&&main.querySelector('#organizer-sources-unified064');
+  if(sources)sources.before(box);else main.append(box);
  }
  if(typeof render==='function'){
   helper51=function(){}; // Contextual links below the content replace the old focus hint.
