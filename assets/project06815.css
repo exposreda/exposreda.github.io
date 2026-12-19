@@ -52,3 +52,27 @@ body.organizer064 .organizer-sources-unified064 ul{margin:6px 0 12px}
 body.organizer064 .organizer-sources-unified064 a{overflow-wrap:anywhere}
 body.organizer064 main .actions064:empty{display:none!important}
 body.organizer064 main .organizer-heading064{margin-top:16px}
+
+/* Compact organizer profile layout, scoped to organizer pages only. */
+body.organizer064 main .organizer-history064[hidden],body.organizer064 main .organizer-stats064[hidden]{display:none!important}
+body.organizer064 main .organizer-geo064{margin:8px 0 20px;font-size:14px;line-height:1.55;color:var(--muted)}
+body.organizer064 main .organizer-geo064 strong{color:var(--fg)}
+body.organizer064 main .organizer-metrics064{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:10px 0}
+body.organizer064 main .organizer-metrics064>div{box-sizing:border-box;min-width:0;padding:14px 12px;border:1px solid #c5dcf8;border-radius:12px;background:#eef6ff}
+html[data-theme=dark] body.organizer064 main .organizer-metrics064>div{border-color:#375d85;background:#20354f}
+body.organizer064 main .organizer-metrics064 strong{display:block;color:var(--accent);font-size:clamp(20px,3vw,27px);line-height:1.2;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+body.organizer064 main .organizer-metrics064 span{display:block;margin-top:6px;color:var(--fg);font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+body.organizer064 main .organizer-metrics-scope064,body.organizer064 main .organizer-metrics-note064{font-size:13px;line-height:1.5;color:var(--muted);margin:8px 0}
+body.organizer064 main .profile-events064{margin-top:22px;margin-bottom:16px}
+body.organizer064 main #editorial-cooperation064{padding:16px;border:1px solid #c5dcf8;background:#eef6ff;border-radius:14px}
+html[data-theme=dark] body.organizer064 main #editorial-cooperation064{border-color:#375d85;background:#182c49}
+body.organizer064 main #editorial-cooperation064 h2{margin-top:0}
+body.organizer064 main #upcoming-events064>article,body.organizer064 main #past-events064>article{margin:10px 0!important}
+body.organizer064 main :is(#upcoming-events064,#past-events064)>article p{margin:5px 0}
+@media(max-width:650px){
+ body.organizer064 main .organizer-metrics064{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ body.organizer064 main .organizer-metrics064>div{padding:12px 10px}
+ body.organizer064 main .organizer-metrics064 strong{font-size:21px}
+ body.organizer064 main .organizer-metrics064 span{font-size:12px}
+ body.organizer064 main .profile-events064{margin-top:18px;margin-bottom:12px}
+}
