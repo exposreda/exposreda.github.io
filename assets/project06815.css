@@ -41,3 +41,14 @@ body.organizer064 .expik-organizer064 .expik-copy06815>p{margin:6px 0 0;font-siz
  body.organizer064 .expik-organizer064>img{width:100%;height:auto;aspect-ratio:1;transform:scale(1.25)}
  body.organizer064 .expik-organizer064 .expik-copy06815>p{font-size:14px;line-height:1.45}
 }
+
+/* Compact organizer source disclosure; preserve long URLs without horizontal scroll. */
+body.organizer064 .organizer-sources-unified064{margin-top:24px;padding-top:16px}
+body.organizer064 .organizer-sources-unified064 details{padding:12px 14px}
+body.organizer064 .organizer-sources-unified064 summary{font-weight:600;line-height:1.45}
+body.organizer064 .organizer-sources-unified064 h3{font-size:15px;margin:14px 0 6px}
+body.organizer064 .organizer-sources-unified064 p{margin:8px 0;line-height:1.5}
+body.organizer064 .organizer-sources-unified064 ul{margin:6px 0 12px}
+body.organizer064 .organizer-sources-unified064 a{overflow-wrap:anywhere}
+body.organizer064 main .actions064:empty{display:none!important}
+body.organizer064 main .organizer-heading064{margin-top:16px}
