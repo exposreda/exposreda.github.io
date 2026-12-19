@@ -307,6 +307,21 @@
         body.before(scope,grid);body.classList.add('organizer-metrics-note064');
       }
     }
+    // Every organizer has clearly labelled live catalog figures, separate from corporate metrics.
+    const host=profile||main;
+    if(!main.querySelector('#organizer-catalog-metrics064')){
+      const section=document.createElement('section');section.id='organizer-catalog-metrics064';section.className='organizer-catalog-metrics064';
+      const title=document.createElement('h2');title.textContent='В афише ЭКСПОСРЕДЫ';
+      const grid=document.createElement('div');grid.className='organizer-metrics064';
+      for(const [key,label] of [['upcoming','Текущих и предстоящих'],['archive','Завершённых мероприятий']]){
+        const tile=document.createElement('div');const number=document.createElement('strong');number.dataset.catalogMetric=key;
+        const caption=document.createElement('span');caption.textContent=label;tile.append(number,caption);grid.append(tile);
+      }
+      const note=document.createElement('p');note.className='organizer-metrics-note064';note.textContent='По данным нашего каталога. Не общая статистика деятельности организатора.';
+      section.append(title,grid,note);
+      if(profile)host.append(section);else if(upcoming)upcoming.before(section);else host.append(section);
+    }
+
     // Keep official site and documents ahead of the event list.
     const action=main.querySelector(':scope > .actions064');
     const documents=main.querySelector('#cooperation-documents064');
@@ -323,6 +338,13 @@
       .sort((a, b) => a.start.localeCompare(b.start));
     const past = rows.filter(item => app.isArchived(item));
     const upcoming = rows.filter(item => !app.isArchived(item));
+    const catalog=document.getElementById('organizer-catalog-metrics064');
+    if(catalog){
+      const current=catalog.querySelector('[data-catalog-metric="upcoming"]');
+      const completed=catalog.querySelector('[data-catalog-metric="archive"]');
+      if(current)current.textContent=String(upcoming.length);
+      if(completed)completed.textContent=String(past.length);
+    }
     const upcomingRoot = document.getElementById('upcoming-events064');
     const pastRoot = document.getElementById('past-events064');
     if (!upcomingRoot || !pastRoot) return;
