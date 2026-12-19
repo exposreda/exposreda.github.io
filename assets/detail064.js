@@ -240,6 +240,68 @@
     }
   }
 
+
+  // Compact organizer profile layout; retain source text and factual qualifications.
+  if (organizerId) {
+    const main=document.querySelector('main');
+    const profile=[...main.querySelectorAll(':scope > section.profile-events064')].find(n=>n.querySelector('.lead064'));
+    const upcoming=main.querySelector('#profile-upcoming064');
+    const sources=main.querySelector('#organizer-sources-unified064');
+    if(profile){
+      const heading=[...profile.children].find(n=>n.tagName==='H2'&&/^(О компании|Об организаторе)$/.test(n.textContent.trim()));
+      if(heading)heading.textContent='Об организаторе';
+      const geo=[...profile.children].find(n=>n.tagName==='H2'&&n.textContent.trim()==='География деятельности');
+      const lead=profile.querySelector('.lead064');
+      if(geo&&geo.nextElementSibling?.tagName==='P'&&lead){
+        const p=geo.nextElementSibling;const label=document.createElement('strong');label.textContent='География: ';
+        p.prepend(label);p.classList.add('organizer-geo064');lead.after(p);geo.remove();
+      }
+      const history=profile.querySelector('.organizer-history064');
+      if(history){
+        const copy=history.querySelector('p')?.textContent.trim()||'';
+        if(!copy||/^(Дата основания и этапы развития требуют подтверждения непосредственно у организатора|Дата основания требует документального подтверждения|Точная дата основания оператора в доступных материалах не установлена)\.?$/i.test(copy))history.hidden=true;
+      }
+    }
+    const explicitMetrics={
+      'pro-expo':{scope:'По данным компании на 14.12.2026',rows:[['35 лет','Опыт работы'],['11','Выставок в год'],['≈ 1 500','Компаний-участников в год'],['≈ 100 000','Посетителей в год']]},
+      'cta':{scope:'CTA и CES 2026 — разные показатели',rows:[['1924','Основание CTA'],['150+','Стандартов CTA'],['148 392','Посетителей CES 2026'],['4 100+','Экспонентов CES 2026']]},
+      'isg':{scope:'Итоги QUBE EXPO 2026',rows:[['20 000+','Посетителей'],['265','Компаний-участников']]},
+      'agros-expo':{scope:'Совместные итоги проектов 2026 года',rows:[['27 215','Посетителей'],['953','Компании'],['788','Спикеров']]},
+      'crocus-expo':{scope:'Характеристики выставочного комплекса',rows:[['3','Павильона'],['19','Выставочных залов'],['16','Конференц-залов']]},
+      'informa-artdom':{scope:'ARTDOM 2026',rows:[['450','Компаний'],['25','Стран']]},
+      'informa-markets':{scope:'По корпоративному профилю',rows:[['450+','Мероприятий и брендов'],['3 500+','Сотрудников'],['30+','Стран']]},
+      'koelnmesse':{scope:'Финансовые итоги 2025 года',rows:[['455,5 млн €','Оборот'],['62 млн €','Консолидированный финансовый результат']]},
+      'dwtc':{scope:'Итоги площадок за 2025 год',rows:[['2,97 млн','Участников мероприятий'],['+12%','Рост за год']]},
+      'jec':{scope:'JEC World 2026',rows:[['45 000+','Профессиональных посещений'],['1 400+','Экспонентов'],['94','Страны аудитории']]},
+      'donexpocentre':{scope:'Характеристики площадки',rows:[['8 400 м²','Площадь павильонов'],['15 000 м²','Открытая территория'],['3','Павильона'],['12','Конференц-залов']]},
+      'interforum':{scope:'По данным оператора',rows:[['120+','Конференций за 10 лет'],['16','Форумов в календаре 2027']]},
+      'aspol':{scope:'По данным организатора форума 2026',rows:[['26','Региональных отделений']]}
+    };
+    let stats=profile?.querySelector('.organizer-stats064');
+    if(!stats&&organizerId==='pro-expo'){
+      const h=[...main.querySelectorAll(':scope > section.event-section064 > h2')].find(n=>n.textContent.trim()==='ПРО ЭКСПО в цифрах');
+      if(h){stats=document.createElement('div');stats.className='organizer-stats064';const p=h.nextElementSibling;const note=p?.nextElementSibling;stats.append(h);if(p?.tagName==='P')stats.append(p);if(note?.tagName==='P')stats.append(note);profile?.append(stats);}
+    }
+    if(stats){
+      const body=stats.querySelector('p');const copy=body?.textContent.trim()||'';
+      if(!copy||/^(?:Подтверждённая статистика отсутствует|Сводная статистика оператора не установлена|Сводные показатели[^.!?]*не установлены|Подтверждённая сводная статистика юридического лица — отсутствует|Подтверждённых мероприятий в базе пока нет|Сводные актуальные показатели оператора: —)\.?$/i.test(copy))stats.hidden=true;
+      const metrics=explicitMetrics[organizerId];
+      if(metrics&&body&&!stats.querySelector('.organizer-metrics064')){
+        const grid=document.createElement('div');grid.className='organizer-metrics064';
+        for(const [value,label] of metrics.rows){const tile=document.createElement('div');const number=document.createElement('strong');number.textContent=value;const caption=document.createElement('span');caption.textContent=label;tile.append(number,caption);grid.append(tile);}
+        const scope=document.createElement('p');scope.className='organizer-metrics-scope064';scope.textContent=metrics.scope;
+        body.before(scope,grid);body.classList.add('organizer-metrics-note064');
+      }
+    }
+    // Keep official site and documents ahead of the event list.
+    const action=main.querySelector(':scope > .actions064');
+    const documents=main.querySelector('#cooperation-documents064');
+    if(documents&&action)action.before(documents);
+    if(sources)main.append(sources);
+    // Remove only redundant navigation, never official or document links.
+    for(const a of main.querySelectorAll(':scope > a.return064'))if(/^К афише$/i.test(a.textContent.trim()))a.remove();
+  }
+
   let organizerRenderKey = null;
   function refreshOrganizer() {
     if(!organizerId)return;
@@ -324,7 +386,8 @@
       all.classList.add('button064');
       all.textContent = 'Все подтверждения сотрудничества';
       section.append(all);
-      const anchor = main.querySelector('#profile-upcoming064, .sources064');
+      section.id='editorial-cooperation064';
+      const anchor = main.querySelector('body.organizer064 main > .actions064') || main.querySelector('#profile-upcoming064, .sources064');
       if (anchor) anchor.before(section); else main.append(section);
     }).catch(() => {});
 })();
