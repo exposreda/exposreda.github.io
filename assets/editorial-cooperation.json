@@ -4,14 +4,27 @@
     "date": "2026-12-18",
     "exhibitions": [],
     "organizerPath": null,
-    "pdf": "documents/cooperation/ccf-shanghai-2027-2026-12-18.pdf"
+    "pdf": "documents/cooperation/ccf-shanghai-2027-2026-12-18.pdf",
+    "status": "document_confirmed",
+    "publicationPermission": true,
+    "permissionScope": "Только указанные выставочные проекты; не распространяется автоматически на корпоративный логотип или другие мероприятия.",
+    "originalReviewedAt": "2026-12-19",
+    "byteIdentityVerified": false,
+    "logoPermission": "official_event_assets_provided",
+    "logoScope": "Оригинальные материалы соответствующей выставки предоставлены организатором для редакционного размещения"
   },
   {
     "title": "ADFEST 2027 — Confirmation of Editorial Cooperation",
     "date": "2026-12-16",
     "exhibitions": [],
     "organizerPath": null,
-    "pdf": "documents/cooperation/adfest-2027.pdf"
+    "pdf": "documents/cooperation/adfest-2027.pdf",
+    "status": "document_confirmed",
+    "publicationPermission": true,
+    "permissionScope": "Только указанные выставочные проекты; не распространяется автоматически на корпоративный логотип или другие мероприятия.",
+    "originalReviewedAt": "2026-12-19",
+    "byteIdentityVerified": false,
+    "logoPermission": "not_confirmed"
   },
   {
     "title": "UZGLASS 2027 — Confirmation of Editorial Cooperation",
@@ -21,7 +34,14 @@
       "/exhibitions/uzglass-2027"
     ],
     "organizerPath": null,
-    "pdf": "documents/cooperation/uzglass-2027.pdf"
+    "pdf": "documents/cooperation/uzglass-2027.pdf",
+    "status": "document_confirmed",
+    "publicationPermission": true,
+    "permissionScope": "Только указанные выставочные проекты; не распространяется автоматически на корпоративный логотип или другие мероприятия.",
+    "originalReviewedAt": "2026-12-19",
+    "byteIdentityVerified": false,
+    "logoPermission": "explicit",
+    "logoScope": "UZGLASS и DoorsWindows & Aluminum Uzbekistan 2027; сохранение фирменной идентичности"
   },
   {
     "title": "AfriGlass & Windex Africa 2027 — Confirmation of Editorial Cooperation",
@@ -30,7 +50,14 @@
       "/exhibitions/afriglass-windex-africa-2027"
     ],
     "organizerPath": null,
-    "pdf": "documents/cooperation/afriglass-windex-africa-2027.pdf"
+    "pdf": "documents/cooperation/afriglass-windex-africa-2027.pdf",
+    "status": "document_confirmed",
+    "publicationPermission": true,
+    "permissionScope": "Только указанные выставочные проекты; не распространяется автоматически на корпоративный логотип или другие мероприятия.",
+    "originalReviewedAt": "2026-12-19",
+    "byteIdentityVerified": false,
+    "logoPermission": "confirmed_by_email",
+    "logoScope": "AfriGlass и Windex Africa: выставочные логотипы предоставлены организатором, оформление согласовано"
   },
   {
     "title": "FCC SHANGHAI 2027 — Confirmation of Editorial Cooperation",
@@ -39,6 +66,13 @@
       "/exhibitions/fcc-shanghai-2027"
     ],
     "organizerPath": "/organizers/shanghai-dattor-exhibition",
-    "pdf": "documents/cooperation/fcc-shanghai-2027.pdf"
+    "pdf": "documents/cooperation/fcc-shanghai-2027.pdf",
+    "status": "document_confirmed",
+    "publicationPermission": true,
+    "permissionScope": "Только указанные выставочные проекты; не распространяется автоматически на корпоративный логотип или другие мероприятия.",
+    "originalReviewedAt": "2026-12-19",
+    "byteIdentityVerified": false,
+    "logoPermission": "official_event_assets_provided",
+    "logoScope": "Оригинальные материалы соответствующей выставки предоставлены организатором для редакционного размещения"
   }
 ]
