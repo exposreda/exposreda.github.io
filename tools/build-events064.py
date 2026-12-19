@@ -125,16 +125,24 @@ def static_profile_events(org,archived=False):
  return ''.join(rows)
 
 def organizer_page(org):
- id=org['id'];checked=date.fromisoformat(org['checkedAt']).strftime('%d.%m.%Y')
- return head(org['name'],org['description'],f'organizers/{id}/')+f'<body class="organizer064" data-organizer-id="{id}">'+header()+f'''<main><a class="return064" href="{E(calendar_link(organizer=id))}">К выставкам организатора</a><h1>{E(org['name'])}</h1><p class="lead064">{E(org['description'])}</p><div class="actions064">{link(calendar_link(organizer=id),'Все мероприятия в календаре',False,'button064 primary064')}{link(org['website'],'Официальный сайт',True,'button064')}</div><section class="profile-events064" id="profile-upcoming064"><h2>Выставки в афише</h2><div id="upcoming-events064">{static_profile_events(org)}</div></section><details id="profile-archive064" {"" if static_profile_events(org,True) else "hidden"}><summary>Архив выставок</summary><div id="past-events064">{static_profile_events(org,True)}</div></details><section class="sources064"><p>Редакция ЭКСПОСРЕДЫ · Проверено {E(checked)}</p><details><summary>Источники информации и контакты</summary><ul>{''.join('<li>'+link(u,'Официальный источник и контакты',True)+'</li>' for u in org['sources'])}</ul></details></section></main>'''+footer()+'''<script src="assets/detail064.js?v=06820archive1"></script><link rel="stylesheet" href="assets/search064.css?v=065content1"><script src="assets/search064.js?v=065content1"></script><link rel="stylesheet" href="assets/layout064.css?v=065content1"><link rel="stylesheet" href="assets/shell064.css?v=065content1"><script src="assets/menu064.js?v=0661seo1"></script><script src="assets/metrika0661-config.js?v=0661seo1"></script><script src="assets/metrika0661.js?v=0661seo1"></script><link rel="stylesheet" href="assets/project06815.css?v=06818expik1"><script src="assets/about06815.js?v=06815project1"></script><script src="assets/expik06819-tips.js?v=06820tips1"></script><script src="assets/project06815.js?v=06819expik1"></script><link rel="stylesheet" href="assets/controls06818.css?v=06820controls1"></body></html>'''
+ id=org['id'];checked=date.fromisoformat(org['checkedAt']).strftime('%d.%m.%Y') if org.get('checkedAt') else ''
+ website=link(org['website'],'Официальный сайт',True,'button064') if org.get('website') else ''
+ checked_label='Редакция ЭКСПОСРЕДЫ · Проверено '+checked if checked else 'Дата редакционной проверки пока не указана.'
+ upcoming=static_profile_events(org);past=static_profile_events(org,True)
+ tip=org.get('tip') or 'Перед участием уточните актуальные даты, программу и условия регистрации у организатора.'
+ return head(org['name'],org['description'],f'organizers/{id}/')+f'<body class="organizer064" data-organizer-id="{id}">'+header()+f'''<main><div class="organizer-heading064"><h1>{E(org['name'])}</h1></div><section class="profile-events064"><h2>Об организаторе</h2><p class="lead064">{E(org['description'])}</p><div class="event-section064"><h2>Совет Экспика</h2><p>{E(tip)}</p></div></section><div class="actions064">{website}</div><section class="profile-events064" id="profile-upcoming064"><h2>Выставки в афише</h2><div id="upcoming-events064">{upcoming or paragraph('В текущей афише пока нет мероприятий организатора.')}</div></section><details id="profile-archive064" {"open" if past else "hidden"}><summary>Архив выставок</summary><div id="past-events064">{past}</div></details><section class="sources064"><p>{E(checked_label)}</p><details><summary>Источники информации и контакты</summary><ul>{''.join('<li>'+link(u,'Официальный источник и контакты',True)+'</li>' for u in org.get('sources',[]))}</ul></details></section></main>'''+footer()+'''<script src="assets/detail064.js?v=06820archive1"></script><link rel="stylesheet" href="assets/search064.css?v=065content1"><script src="assets/search064.js?v=065content1"></script><link rel="stylesheet" href="assets/layout064.css?v=065content1"><link rel="stylesheet" href="assets/shell064.css?v=065content1"><script src="assets/menu064.js?v=0661seo1"></script><script src="assets/metrika0661-config.js?v=0661seo1"></script><script src="assets/metrika0661.js?v=0661seo1"></script><link rel="stylesheet" href="assets/project06815.css?v=06818expik1"><script src="assets/about06815.js?v=06815project1"></script><script src="assets/expik06819-tips.js?v=06820tips1"></script><script src="assets/project06815.js?v=06819expik1"></script><link rel="stylesheet" href="assets/controls06818.css?v=06820controls1"></body></html>'''
 
 for e in EVENTS:
  folder=DEST/'exhibitions'/e['id'];folder.mkdir(parents=True,exist_ok=True)
- (folder/'index.html').write_text(event_page(e))
+ # Existing event pages may contain manually curated editorial content.
+ if not (folder/'index.html').exists():
+  (folder/'index.html').write_text(event_page(e),encoding='utf-8')
  (folder/'event.ics').write_bytes(ics(e))
 for o in DATA['organizers']:
  folder=DEST/'organizers'/o['id'];folder.mkdir(parents=True,exist_ok=True)
- (folder/'index.html').write_text(organizer_page(o))
+ # Existing profiles are editorial records; never regenerate over them.
+ if not (folder/'index.html').exists():
+  (folder/'index.html').write_text(organizer_page(o),encoding='utf-8')
 # Preserve old article and other sitemap entries; append the edition/profile paths.
 p=DEST/'sitemap.xml';s=p.read_text()
 known=set(re.findall(r'<loc>(.*?)</loc>',s))
@@ -144,4 +152,4 @@ for section,rows in [('exhibitions',EVENTS),('organizers',DATA['organizers'])]:
   url=f'https://exposreda.ru/{section}/{x["id"]}/'
   if url not in known:new.append('<url><loc>'+xml_escape(url)+'</loc></url>')
 p.write_text(s.replace('</urlset>',''.join(new)+'</urlset>'))
-print('Wrote event pages, calendar downloads and organizer profiles.')
+print('Created missing pages only; preserved existing editorial HTML, updated calendar downloads and sitemap.')
