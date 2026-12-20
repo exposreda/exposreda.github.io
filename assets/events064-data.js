@@ -9722,6 +9722,78 @@ window.Expo064 = {
         "visitors": 33078,
         "exhibitionArea": 16539
       }
+    },
+    {
+      "id": "ccbec-shenzhen-2027",
+      "title": "CCBEC Shenzhen 2027",
+      "start": "2027-08-18",
+      "end": "2027-08-20",
+      "topic": "Электронная коммерция",
+      "url": "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en.html",
+      "summary": "Международная выставка трансграничной электронной коммерции.",
+      "description": [
+        "CCBEC объединяет производителей товаров, международные маркетплейсы, закупщиков и поставщиков логистических услуг.",
+        "В павильонах 9–12 представлены 14 товарных категорий. Планируемая площадь 2027 года — 80 000 м², ожидается около 1 500 экспонентов. Деловая программа охватывает маркетинг, регулирование, финансирование и развитие международной торговли."
+      ],
+      "themes": [
+        "Маркетплейсы",
+        "Логистика",
+        "Международная торговля"
+      ],
+      "audience": "Производители, закупщики и специалисты электронной коммерции.",
+      "focus": "Изучите возможности выхода на зарубежные маркетплейсы и сравните логистические решения.",
+      "country": "Китай",
+      "city": "Шэньчжэнь",
+      "venue": "Shenzhen World Exhibition & Convention Center",
+      "venueId": "shenzhen-world",
+      "desc": "Международная выставка трансграничной электронной коммерции.",
+      "practical": "",
+      "organizerIds": [
+        "messe-frankfurt",
+        "china-merchants-exhibition",
+        "shenzhen-oct-exhibition",
+        "beijing-talent-expo"
+      ],
+      "organizerContact": "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en/contact.html",
+      "registration": "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en.html",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Shanghai",
+      "address": "No. 1 Zhancheng Road, Fuhai Street, Bao’an District, Shenzhen",
+      "venueUrl": "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en.html",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Messe Frankfurt — официальный сайт",
+          "url": "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en.html"
+        },
+        {
+          "name": "Даты и показатели",
+          "url": "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en/facts-figures.html"
+        },
+        {
+          "name": "Организаторы",
+          "url": "https://en.szhzfw.cn/zhanhui_147/7543.html"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/ccbec-shenzhen-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/ccbec-shenzhen-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "ccbec-shenzhen",
+      "organizerSearch": "Messe Frankfurt China Merchants Exhibition Management (Shenzhen) Co Ltd Shenzhen OCT Exhibition & Convention Management Co Ltd Beijing Talent-Expo Co Ltd",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -10418,6 +10490,36 @@ window.Expo064 = {
       "description": "Японская ассоциация поставщиков систем допечатной подготовки и цифровой печати.",
       "sources": [
         "https://www.igas-tokyo.jp/2027/f2/en/about/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "china-merchants-exhibition",
+      "name": "China Merchants Exhibition Management (Shenzhen) Co Ltd",
+      "website": "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en/contact.html",
+      "description": "Соорганизатор международной выставки CCBEC в Шэньчжэне.",
+      "sources": [
+        "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en/contact.html"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "shenzhen-oct-exhibition",
+      "name": "Shenzhen OCT Exhibition & Convention Management Co Ltd",
+      "website": "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en/contact.html",
+      "description": "Соорганизатор международной выставки CCBEC в Шэньчжэне.",
+      "sources": [
+        "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en/contact.html"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "beijing-talent-expo",
+      "name": "Beijing Talent-Expo Co Ltd",
+      "website": "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en/contact.html",
+      "description": "Соорганизатор международной выставки CCBEC в Шэньчжэне.",
+      "sources": [
+        "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en/contact.html"
       ],
       "checkedAt": "2026-12-20"
     }
