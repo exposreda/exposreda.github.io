@@ -10985,6 +10985,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "fachpack-2027",
+      "title": "FACHPACK 2027",
+      "start": "2027-09-21",
+      "end": "2027-09-23",
+      "topic": "Упаковка и технологии",
+      "url": "https://www.fachpack.de/en",
+      "summary": "Международная профессиональная выставка упаковки и упаковочных технологий.",
+      "description": [
+        "Международная профессиональная выставка упаковки и упаковочных технологий.",
+        "Экспозиция охватывает упаковочные материалы, оборудование, маркировку, автоматизацию и логистику.",
+        "Выставка объединяет производителей упаковки, поставщиков оборудования и промышленных заказчиков."
+      ],
+      "themes": [
+        "Упаковочные материалы",
+        "Оборудование",
+        "Автоматизация"
+      ],
+      "audience": "Производители упаковки, поставщики оборудования и промышленные заказчики.",
+      "focus": "Сравните решения для переработки материалов, автоматизации и ресурсосбережения.",
+      "country": "Германия",
+      "city": "Нюрнберг",
+      "venue": "Exhibition Centre Nuremberg",
+      "venueId": "nuremberg-exhibition-centre",
+      "desc": "Международная профессиональная выставка упаковки и упаковочных технологий.",
+      "practical": "",
+      "organizerIds": [
+        "nuernbergmesse"
+      ],
+      "organizerContact": "https://www.fachpack.de/en",
+      "registration": "https://www.fachpack.de/en",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Messezentrum 1, 90471 Nürnberg",
+      "venueUrl": "https://www.nuernbergmesse.de/en",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.fachpack.de/en"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/fachpack-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/fachpack-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "fachpack",
+      "organizerSearch": "NürnbergMesse GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -11814,6 +11876,16 @@ window.Expo064 = {
         "https://www.maison-objet.com/en/pulse/practical-info"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "nuernbergmesse",
+      "name": "NürnbergMesse GmbH",
+      "website": "https://www.nuernbergmesse.de/en",
+      "description": "Выставочный организатор в Нюрнберге, Германия.",
+      "sources": [
+        "https://www.fachpack.de/en"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "venues": [
@@ -12129,6 +12201,15 @@ window.Expo064 = {
       "country": "Россия",
       "address": "Ростовская область, Зерноградский район, трасса Р269",
       "timezone": "Europe/Moscow"
+    },
+    {
+      "id": "nuremberg-exhibition-centre",
+      "name": "Exhibition Centre Nuremberg",
+      "city": "Нюрнберг",
+      "country": "Германия",
+      "address": "Messezentrum 1, 90471 Nürnberg",
+      "url": "https://www.nuernbergmesse.de/en",
+      "timezone": "Europe/Berlin"
     }
   ]
 };
