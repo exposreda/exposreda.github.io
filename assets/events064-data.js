@@ -11109,6 +11109,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "anuga-2027",
+      "title": "Anuga 2027",
+      "start": "2027-10-09",
+      "end": "2027-10-13",
+      "topic": "Продукты питания и напитки",
+      "url": "https://www.anuga.com/",
+      "summary": "Международная профессиональная выставка продуктов питания и напитков.",
+      "description": [
+        "Международная профессиональная выставка продуктов питания и напитков.",
+        "Экспозиция охватывает молочные и мясные продукты, хлебобулочные изделия, замороженные продукты, напитки и инновационные пищевые продукты.",
+        "Выставка ориентирована на производителей продуктов питания, импортёров, дистрибьюторов, закупщиков розничной торговли и специалистов общественного питания."
+      ],
+      "themes": [
+        "Продукты питания",
+        "Напитки",
+        "Пищевые инновации"
+      ],
+      "audience": "Производители, импортёры, дистрибьюторы и закупщики.",
+      "focus": "Изучите новые продукты, тенденции потребления и возможности сотрудничества с поставщиками.",
+      "country": "Германия",
+      "city": "Кёльн",
+      "venue": "Koelnmesse",
+      "venueId": "koelnmesse",
+      "desc": "Международная профессиональная выставка продуктов питания и напитков.",
+      "practical": "",
+      "organizerIds": [
+        "koelnmesse"
+      ],
+      "organizerContact": "https://www.anuga.com/",
+      "registration": "https://www.anuga.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Условия профессионального посещения и регистрации уточняйте на официальном сайте.",
+      "timezone": "Europe/Berlin",
+      "address": "Messeplatz 1, 50679 Köln",
+      "venueUrl": "https://www.koelnmesse.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.anuga.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/anuga-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/anuga-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "anuga",
+      "organizerSearch": "Koelnmesse GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
