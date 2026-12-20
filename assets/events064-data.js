@@ -9034,6 +9034,71 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "intertextile-shanghai-home-textiles-2027",
+      "title": "Intertextile Shanghai Home Textiles 2027",
+      "start": "2027-08-25",
+      "end": "2027-08-27",
+      "topic": "Домашний текстиль и интерьерные ткани",
+      "url": "https://intertextile-shanghai-hometextiles-autumn.hk.messefrankfurt.com/shanghai/en.html",
+      "summary": "Международная выставка домашнего текстиля, интерьерных тканей и решений для оформления помещений.",
+      "description": [
+        "Международная выставка домашнего текстиля, интерьерных тканей и решений для оформления помещений.",
+        "Экспозиция объединяет поставщиков мебельных и декоративных тканей, штор, постельного белья и текстильных аксессуаров. Посетители могут познакомиться с коллекциями и обсудить условия поставок.",
+        "Выставка ориентирована на профессиональных покупателей, дизайнеров интерьера, производителей и дистрибьюторов."
+      ],
+      "themes": [
+        "Интерьерные ткани",
+        "Домашний текстиль"
+      ],
+      "audience": "Дизайнеры, производители, дистрибьюторы и закупщики текстиля.",
+      "focus": "Сравните состав тканей, износостойкость, условия поставки и минимальные объёмы заказа.",
+      "country": "Китай",
+      "city": "Шанхай",
+      "venue": "National Exhibition and Convention Center (Shanghai)",
+      "venueId": "necc-shanghai",
+      "desc": "Международная выставка домашнего текстиля, интерьерных тканей и решений для оформления помещений.",
+      "practical": "",
+      "organizerIds": [
+        "messe-frankfurt"
+      ],
+      "organizerContact": "https://ish.messefrankfurt.com/",
+      "registration": "https://intertextile-shanghai-hometextiles-autumn.hk.messefrankfurt.com/shanghai/en.html",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Shanghai",
+      "address": "168 East Yinggang Road, Qingpu, Shanghai",
+      "venueUrl": "https://intertextile-shanghai-hometextiles-autumn.hk.messefrankfurt.com/shanghai/en.html",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://intertextile-shanghai-hometextiles-autumn.hk.messefrankfurt.com/shanghai/en.html"
+        },
+        {
+          "name": "Статистика выставки",
+          "url": "https://intertextile-shanghai-hometextiles-autumn.hk.messefrankfurt.com/shanghai/en/facts-figures.html"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/intertextile-shanghai-home-textiles-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/intertextile-shanghai-home-textiles-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "intertextile-shanghai-home-textiles",
+      "organizerSearch": "Messe Frankfurt",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": "900+",
+        "visitors": "≈36 000",
+        "exhibitionArea": 100000
+      }
     }
   ],
   "organizers": [
