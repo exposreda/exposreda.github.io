@@ -10666,6 +10666,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "world-of-quantum-2027",
+      "title": "World of Quantum 2027",
+      "start": "2027-06-22",
+      "end": "2027-06-25",
+      "topic": "Квантовые технологии",
+      "url": "https://world-of-quantum.com/en/",
+      "summary": "Международная выставка квантовых технологий и их применения.",
+      "description": [
+        "Международная выставка квантовых технологий и их применения.",
+        "Экспозиция охватывает квантовые вычисления, коммуникации, сенсоры и измерительные технологии.",
+        "Мероприятие объединяет исследователей, разработчиков оборудования и представителей промышленности."
+      ],
+      "themes": [
+        "Квантовые вычисления",
+        "Квантовые коммуникации",
+        "Сенсоры"
+      ],
+      "audience": "Исследователи, инженеры и разработчики оборудования.",
+      "focus": "Изучите практические применения квантовых технологий и возможности сотрудничества.",
+      "country": "Германия",
+      "city": "Мюнхен",
+      "venue": "Messe München",
+      "venueId": "messe-muenchen",
+      "desc": "Международная выставка квантовых технологий и их применения.",
+      "practical": "",
+      "organizerIds": [
+        "messe-muenchen"
+      ],
+      "organizerContact": "https://world-of-quantum.com/en/",
+      "registration": "https://world-of-quantum.com/en/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Am Messesee 2, 81829 München",
+      "venueUrl": "https://messe-muenchen.de/en/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://world-of-quantum.com/en/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/world-of-quantum-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/world-of-quantum-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "world-of-quantum",
+      "organizerSearch": "Messe München GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
