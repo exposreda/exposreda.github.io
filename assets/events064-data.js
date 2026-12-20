@@ -8896,6 +8896,75 @@ window.Expo064 = {
         "exhibitionArea": null,
         "countries": null
       }
+    },
+    {
+      "id": "innoprom-2027",
+      "title": "ИННОПРОМ 2027",
+      "start": "2027-07-05",
+      "end": "2027-07-08",
+      "topic": "Промышленность, машиностроение и автоматизация",
+      "url": "https://expo.innoprom.com/",
+      "summary": "Международная промышленная выставка, объединяющая производителей, поставщиков технологий и профессиональных покупателей.",
+      "description": [
+        "ИННОПРОМ пройдёт 5–8 июля 2027 года в МВЦ «Екатеринбург-ЭКСПО». Выставка объединяет промышленные предприятия, разработчиков технологий и профессиональных покупателей.",
+        "Особое внимание уделяется промышленному оборудованию, автоматизации, цифровизации производства и промышленной кооперации. Деловая программа позволяет обсудить внедрение технологий и перспективы сотрудничества.",
+        "Посетителям полезно заранее определить задачи модернизации, сравнить технические решения, условия поставки, сервис и обучение персонала. Актуальный перечень участников и программу следует уточнить на официальном сайте."
+      ],
+      "themes": [
+        "Промышленное оборудование и машиностроение.",
+        "Автоматизация, цифровизация и промышленная кооперация."
+      ],
+      "audience": "Руководители промышленных предприятий, инженеры, технологи, закупщики и поставщики оборудования.",
+      "focus": "Рекомендация редакции: сравните технологии по производительности, совместимости с действующим оборудованием, стоимости внедрения и сервисной поддержке.",
+      "country": "Россия",
+      "city": "Екатеринбург",
+      "venue": "МВЦ «Екатеринбург-ЭКСПО»",
+      "venueId": "ekaterinburg-expo",
+      "desc": "Международная промышленная выставка, объединяющая производителей, поставщиков технологий и профессиональных покупателей.",
+      "practical": "",
+      "organizerIds": [
+        "formika-event"
+      ],
+      "organizerContact": "https://formika-event.com/",
+      "registration": "https://expo.innoprom.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Yekaterinburg",
+      "address": "Екатеринбург, ЭКСПО-бульвар, 2",
+      "venueUrl": "https://ekaterinburgexpo.ru/contacts",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт ИННОПРОМ",
+          "url": "https://expo.innoprom.com/"
+        },
+        {
+          "name": "Об ИННОПРОМ",
+          "url": "https://expo.innoprom.com/about/general-information/"
+        },
+        {
+          "name": "Formika Event",
+          "url": "https://formika-event.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/innoprom-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/innoprom-2027/event.ics",
+      "hours": [],
+      "age": "14+",
+      "override": null,
+      "materials": [],
+      "seriesId": "innoprom",
+      "organizerSearch": "Formika Event Формика",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -9498,6 +9567,17 @@ window.Expo064 = {
       "url": "https://shoesstar.ru/",
       "email": "shoesstar@mail.ru",
       "country": "Россия"
+    },
+    {
+      "id": "formika-event",
+      "name": "Formika Event",
+      "website": "https://formika-event.com/",
+      "description": "Выставочный оператор, организующий промышленные и деловые мероприятия, в том числе международные выставки серии ИННОПРОМ в России и за рубежом.",
+      "sources": [
+        "https://formika-event.com/",
+        "https://expo.innoprom.com/"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "venues": [
