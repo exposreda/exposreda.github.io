@@ -10480,6 +10480,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "comvex-2027",
+      "title": "COMvex 2027",
+      "start": "2027-05-25",
+      "end": "2027-05-28",
+      "topic": "Коммерческий транспорт",
+      "url": "https://www.comvex.ru/",
+      "summary": "Международная выставка коммерческого транспорта и технологий перевозок.",
+      "description": [
+        "Международная выставка коммерческого транспорта и технологий перевозок.",
+        "Экспозиция посвящена грузовым автомобилям, прицепам, полуприцепам, специальному транспорту и решениям для эксплуатации автопарков.",
+        "Выставка представляет интерес для перевозчиков, производителей транспорта, логистических компаний и закупщиков."
+      ],
+      "themes": [
+        "Грузовые автомобили",
+        "Прицепы и полуприцепы",
+        "Управление автопарком"
+      ],
+      "audience": "Перевозчики, логистические компании и закупщики.",
+      "focus": "Сравните транспорт по грузоподъёмности, стоимости эксплуатации и условиям обслуживания.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международная выставка коммерческого транспорта и технологий перевозок.",
+      "practical": "",
+      "organizerIds": [
+        "sigma-expo-group"
+      ],
+      "organizerContact": "https://www.comvex.ru/",
+      "registration": "https://www.comvex.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Московская область, Красногорск, Международная улица, 18",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.comvex.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/comvex-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/comvex-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "comvex",
+      "organizerSearch": "Сигма Экспо Груп",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
