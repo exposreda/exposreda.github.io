@@ -10790,6 +10790,77 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "iaa-mobility-2027",
+      "title": "IAA MOBILITY 2027",
+      "start": "2027-09-07",
+      "end": "2027-09-12",
+      "topic": "Автомобили и мобильность",
+      "url": "https://www.iaa-mobility.com/en",
+      "summary": "Международная выставка и деловая площадка автомобильной индустрии и технологий мобильности.",
+      "description": [
+        "Международная выставка и деловая площадка автомобильной индустрии и технологий мобильности.",
+        "IAA Summit и конференция пройдут 7–10 сентября в Messe München для профессиональной аудитории.",
+        "IAA Open Space пройдёт 7–12 сентября в центре Мюнхена с бесплатным входом."
+      ],
+      "themes": [
+        "Автомобили",
+        "Электротранспорт",
+        "Цифровая мобильность"
+      ],
+      "audience": "Производители транспорта, поставщики технологий, специалисты и широкая публика.",
+      "focus": "Сравните решения для электротранспорта, цифровой мобильности и городского транспорта.",
+      "country": "Германия",
+      "city": "Мюнхен",
+      "venue": "Messe München и центр города",
+      "venueId": "messe-muenchen",
+      "desc": "Международная выставка и деловая площадка автомобильной индустрии и технологий мобильности.",
+      "practical": "",
+      "organizerIds": [
+        "vda",
+        "messe-muenchen"
+      ],
+      "organizerContact": "https://www.iaa-mobility.com/en",
+      "registration": "https://www.iaa-mobility.com/en",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "IAA Summit — по билету; продажи весной 2027 года. IAA Open Space — бесплатный вход.",
+      "timezone": "Europe/Berlin",
+      "address": "Am Messesee 2, 81829 München",
+      "venueUrl": "https://messe-muenchen.de/en/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.iaa-mobility.com/en"
+        },
+        {
+          "name": "Итоги 2025 года",
+          "url": "https://www.iaa-mobility.com/en/visitors"
+        },
+        {
+          "name": "Условия посещения",
+          "url": "https://www.iaa-mobility.com/en/faq"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/iaa-mobility-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/iaa-mobility-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "iaa-mobility",
+      "organizerSearch": "VDA, Messe München GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": 750,
+        "visitors": 500000,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -11596,6 +11667,17 @@ window.Expo064 = {
       "description": "Организатор выставки IFA Berlin.",
       "sources": [
         "https://www.ifa-berlin.com/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "vda",
+      "name": "VDA",
+      "website": "https://www.vda.de/en",
+      "description": "Объединение автомобильной промышленности Германии, организатор IAA MOBILITY совместно с Messe München.",
+      "sources": [
+        "https://www.iaa-mobility.com/en/faq",
+        "https://www.vda.de/en"
       ],
       "checkedAt": "2026-12-20"
     }
