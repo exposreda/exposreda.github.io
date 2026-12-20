@@ -10728,6 +10728,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "ifa-berlin-2027",
+      "title": "IFA Berlin 2027",
+      "start": "2027-09-03",
+      "end": "2027-09-07",
+      "topic": "Потребительская электроника",
+      "url": "https://www.ifa-berlin.com/",
+      "summary": "Международная выставка потребительской электроники и бытовой техники.",
+      "description": [
+        "Международная выставка потребительской электроники и бытовой техники.",
+        "Экспозиция охватывает бытовую технику, аудио- и видеоустройства, компьютеры и технологии умного дома.",
+        "Мероприятие объединяет производителей, дистрибьюторов и специалистов розничной торговли."
+      ],
+      "themes": [
+        "Электроника",
+        "Бытовая техника",
+        "Умный дом"
+      ],
+      "audience": "Производители, дистрибьюторы и специалисты розничной торговли.",
+      "focus": "Сравните новые устройства, технологии умного дома и предложения поставщиков.",
+      "country": "Германия",
+      "city": "Берлин",
+      "venue": "Messe Berlin",
+      "venueId": "messe-berlin",
+      "desc": "Международная выставка потребительской электроники и бытовой техники.",
+      "practical": "",
+      "organizerIds": [
+        "ifa-management"
+      ],
+      "organizerContact": "https://www.ifa-berlin.com/",
+      "registration": "https://www.ifa-berlin.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Messedamm 22, 14055 Berlin",
+      "venueUrl": "https://www.messe-berlin.de/en/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.ifa-berlin.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/ifa-berlin-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/ifa-berlin-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "ifa-berlin",
+      "organizerSearch": "IFA Management GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -11524,6 +11586,16 @@ window.Expo064 = {
       "description": "Messe München GmbH — выставочный оператор в Мюнхене, Германия.",
       "sources": [
         "https://messe-muenchen.de/en/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "ifa-management",
+      "name": "IFA Management GmbH",
+      "website": "https://www.ifa-berlin.com/",
+      "description": "Организатор выставки IFA Berlin.",
+      "sources": [
+        "https://www.ifa-berlin.com/"
       ],
       "checkedAt": "2026-12-20"
     }
