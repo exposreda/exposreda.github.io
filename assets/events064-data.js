@@ -9164,6 +9164,71 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "foodtech-sydney-2027",
+      "title": "FoodTech Sydney 2027",
+      "start": "2027-08-17",
+      "end": "2027-08-18",
+      "topic": "Технологии пищевого производства",
+      "url": "https://foodtechsydney.com.au/",
+      "summary": "Профессиональная выставка оборудования и технологий для пищевого производства.",
+      "description": [
+        "Профессиональная выставка оборудования и технологий для пищевого производства.",
+        "В 2027 году выставка проводится впервые. Основные направления — переработка продуктов, упаковка, автоматизация и ингредиенты.",
+        "Организаторы рассчитывают привлечь более 100 экспонентов и 2 000 посетителей. Это прогноз, а не фактические результаты."
+      ],
+      "themes": [
+        "Пищевое оборудование",
+        "Упаковка и автоматизация"
+      ],
+      "audience": "Производители продуктов питания, технологи и закупщики оборудования.",
+      "focus": "Сравните решения по производительности, безопасности пищевого производства и стоимости обслуживания.",
+      "country": "Австралия",
+      "city": "Сидней",
+      "venue": "ICC Sydney",
+      "venueId": "icc-sydney",
+      "desc": "Профессиональная выставка оборудования и технологий для пищевого производства.",
+      "practical": "",
+      "organizerIds": [
+        "diversified-australia"
+      ],
+      "organizerContact": "https://divcom.net.au/",
+      "registration": "https://foodtechsydney.com.au/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Australia/Sydney",
+      "address": "14 Darling Drive, Sydney",
+      "venueUrl": "https://iccsydney.com.au/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://foodtechsydney.com.au/"
+        },
+        {
+          "name": "Diversified Australia",
+          "url": "https://divcom.net.au/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/foodtech-sydney-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/foodtech-sydney-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "foodtech-sydney",
+      "organizerSearch": "Diversified Australia",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": null,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -9797,6 +9862,17 @@ window.Expo064 = {
       "sources": [
         "https://tso-int.co.jp/",
         "https://hakkoexpo.jp/en/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "diversified-australia",
+      "name": "Diversified Australia",
+      "website": "https://divcom.net.au/",
+      "description": "Австралийский организатор профессиональных выставок и деловых мероприятий.",
+      "sources": [
+        "https://divcom.net.au/",
+        "https://foodtechsydney.com.au/"
       ],
       "checkedAt": "2026-12-20"
     }
