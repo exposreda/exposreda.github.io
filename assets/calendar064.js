@@ -299,7 +299,7 @@
         style.textContent='.calendar-pagination064 button::before,.calendar-pagination064 button::after{content:none!important;display:none!important}.calendar-pagination064 button{background-image:none!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;padding-inline:12px!important;text-indent:0!important}';
         document.head.append(style);
       }
-      nav.style.cssText='display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:20px 0';
+      nav.style.cssText='display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:8px;margin:20px 0';
       const jump = target => {
         updateState(state,{eventPage:target>1?String(target):''},false);
         requestAnimationFrame(()=>document.getElementById('calendar-results-start')?.scrollIntoView({block:'start'}));
