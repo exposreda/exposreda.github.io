@@ -10604,6 +10604,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "laser-world-of-photonics-2027",
+      "title": "Laser World of Photonics 2027",
+      "start": "2027-06-22",
+      "end": "2027-06-25",
+      "topic": "Лазеры, оптика и фотоника",
+      "url": "https://world-of-photonics.com/en/",
+      "summary": "Международная выставка лазерных технологий, оптики и фотоники.",
+      "description": [
+        "Международная выставка лазерных технологий, оптики и фотоники.",
+        "Экспозиция охватывает лазерные источники, оптические компоненты, измерительные системы, технологии обработки материалов и научные приборы.",
+        "Мероприятие ориентировано на инженеров, исследователей и производителей оптического оборудования."
+      ],
+      "themes": [
+        "Лазеры",
+        "Оптика",
+        "Фотоника"
+      ],
+      "audience": "Инженеры, исследователи и производители оптического оборудования.",
+      "focus": "Сравните характеристики лазерных источников, оптических систем и измерительного оборудования.",
+      "country": "Германия",
+      "city": "Мюнхен",
+      "venue": "Messe München",
+      "venueId": "messe-muenchen",
+      "desc": "Международная выставка лазерных технологий, оптики и фотоники.",
+      "practical": "",
+      "organizerIds": [
+        "messe-muenchen"
+      ],
+      "organizerContact": "https://world-of-photonics.com/en/",
+      "registration": "https://world-of-photonics.com/en/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Am Messesee 2, 81829 München",
+      "venueUrl": "https://messe-muenchen.de/en/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://world-of-photonics.com/en/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/laser-world-of-photonics-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/laser-world-of-photonics-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "laser-world-of-photonics",
+      "organizerSearch": "Messe München GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
