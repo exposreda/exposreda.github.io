@@ -10043,6 +10043,68 @@ window.Expo064 = {
         "countries": 103,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "sije-2027",
+      "title": "SIJE 2027 — Singapore International Jewelry Expo",
+      "start": "2027-07-08",
+      "end": "2027-07-11",
+      "topic": "Ювелирная промышленность",
+      "url": "https://sije.com.sg/",
+      "summary": "Международная выставка ювелирных изделий и драгоценных камней.",
+      "description": [
+        "SIJE объединяет ювелирные бренды, дизайнеров и поставщиков драгоценных камней. Экспозиция знакомит посетителей с коллекциями украшений, часами и тенденциями ювелирного рынка.",
+        "Выставка представляет интерес для закупщиков, розничных продавцов, коллекционеров и специалистов отрасли. Условия посещения уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Ювелирные изделия",
+        "Драгоценные камни",
+        "Часы"
+      ],
+      "audience": "Ювелиры, закупщики, дизайнеры и коллекционеры.",
+      "focus": "Изучите способы презентации ювелирных коллекций и организации витрин.",
+      "country": "Сингапур",
+      "city": "Сингапур",
+      "venue": "Sands Expo & Convention Centre",
+      "venueId": "sands-expo-convention-centre",
+      "desc": "Международная выставка ювелирных изделий и драгоценных камней.",
+      "practical": "",
+      "organizerIds": [
+        "ieg-asia"
+      ],
+      "organizerContact": "https://sije.com.sg/",
+      "registration": "https://sije.com.sg/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Singapore",
+      "address": "10 Bayfront Avenue, Singapore",
+      "venueUrl": "https://www.marinabaysands.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://sije.com.sg/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/sije-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/sije-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "sije",
+      "organizerSearch": "IEG Asia",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "countries": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -10799,6 +10861,16 @@ window.Expo064 = {
       "description": "Организатор Cosmoprof North America в США.",
       "sources": [
         "https://cosmoprofnorthamerica.com/las-vegas/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "ieg-asia",
+      "name": "IEG Asia",
+      "website": "https://sije.com.sg/",
+      "description": "Организатор выставок в Сингапуре.",
+      "sources": [
+        "https://sije.com.sg/"
       ],
       "checkedAt": "2026-12-20"
     }
