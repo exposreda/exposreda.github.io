@@ -9477,6 +9477,66 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "cemat-australia-2027",
+      "title": "CeMAT AUSTRALIA 2027",
+      "start": "2027-07-27",
+      "end": "2027-07-29",
+      "topic": "Складская логистика и автоматизация",
+      "url": "https://www.cemat.com.au/",
+      "summary": "Международная выставка интралогистики, складских технологий и автоматизации в Австралии.",
+      "description": [
+        "CeMAT Australia объединяет поставщиков складского оборудования, систем автоматизации и решений для управления цепочками поставок.",
+        "Посетителям полезно сравнить технологии обработки грузов, роботизации и управления складом. Программу и условия посещения уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Складские технологии",
+        "Робототехника и автоматизация"
+      ],
+      "audience": "Специалисты по логистике, операторы складов и поставщики оборудования.",
+      "focus": "Сравните решения по производительности, интеграции и стоимости обслуживания.",
+      "country": "Австралия",
+      "city": "Сидней",
+      "venue": "The Dome, Sydney Showground",
+      "venueId": "sydney-showground",
+      "desc": "Международная выставка интралогистики, складских технологий и автоматизации в Австралии.",
+      "practical": "",
+      "organizerIds": [
+        "deutsche-messe"
+      ],
+      "organizerContact": "https://www.cemat.com.au/",
+      "registration": "https://www.cemat.com.au/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Australia/Sydney",
+      "address": "Sydney Showground, Sydney Olympic Park",
+      "venueUrl": "https://www.sydneyshowground.com.au/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.cemat.com.au/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/cemat-australia-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/cemat-australia-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "cemat-australia",
+      "organizerSearch": "Hannover Fairs Australia",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
