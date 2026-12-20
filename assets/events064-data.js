@@ -11295,6 +11295,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "sps-2027",
+      "title": "SPS 2027",
+      "start": "2027-11-23",
+      "end": "2027-11-25",
+      "topic": "Промышленная автоматизация",
+      "url": "https://sps.mesago.com/",
+      "summary": "Международная выставка промышленной автоматизации.",
+      "description": [
+        "Международная выставка промышленной автоматизации.",
+        "Экспозиция охватывает системы управления, датчики, приводы, промышленную связь, роботизацию и цифровые производственные решения.",
+        "Выставка ориентирована на инженеров, интеграторов и специалистов промышленных предприятий."
+      ],
+      "themes": [
+        "Системы управления",
+        "Промышленная связь",
+        "Роботизация"
+      ],
+      "audience": "Инженеры, интеграторы и специалисты промышленных предприятий.",
+      "focus": "Сравните решения для автоматизации, управления и цифровизации производства.",
+      "country": "Германия",
+      "city": "Нюрнберг",
+      "venue": "Exhibition Centre Nuremberg",
+      "venueId": "nuremberg-exhibition-centre",
+      "desc": "Международная выставка промышленной автоматизации.",
+      "practical": "",
+      "organizerIds": [
+        "mesago"
+      ],
+      "organizerContact": "https://sps.mesago.com/",
+      "registration": "https://sps.mesago.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Messezentrum 1, 90471 Nürnberg",
+      "venueUrl": "https://www.nuernbergmesse.de/en",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://sps.mesago.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/sps-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/sps-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "sps",
+      "organizerSearch": "Mesago Messe Frankfurt GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -12152,6 +12214,16 @@ window.Expo064 = {
       "description": "Организатор профессиональных промышленных выставок в Германии.",
       "sources": [
         "https://www.blechexpo-messe.de/en/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "mesago",
+      "name": "Mesago Messe Frankfurt GmbH",
+      "website": "https://mesago.com/",
+      "description": "Организатор профессиональных технологических выставок.",
+      "sources": [
+        "https://sps.mesago.com/"
       ],
       "checkedAt": "2026-12-20"
     }
