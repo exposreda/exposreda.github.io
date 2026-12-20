@@ -9979,6 +9979,70 @@ window.Expo064 = {
         "visitors": 259000,
         "exhibitionArea": 250000
       }
+    },
+    {
+      "id": "cosmoprof-north-america-2027",
+      "title": "Cosmoprof North America 2027",
+      "start": "2027-07-13",
+      "end": "2027-07-15",
+      "topic": "Косметика и индустрия красоты",
+      "url": "https://cosmoprofnorthamerica.com/las-vegas/",
+      "summary": "Международная профессиональная выставка косметики и индустрии красоты.",
+      "description": [
+        "Cosmoprof North America объединяет производителей косметики, парфюмерии, средств ухода, упаковки и поставщиков технологий для индустрии красоты.",
+        "Выставка ориентирована на владельцев брендов, дистрибьюторов, закупщиков и специалистов салонного бизнеса. Условия посещения и программу уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Косметика",
+        "Уход",
+        "Парфюмерия",
+        "Упаковка",
+        "Технологии"
+      ],
+      "audience": "Владельцы брендов, дистрибьюторы и специалисты индустрии красоты.",
+      "focus": "Сравните предложения производителей, возможности контрактного производства и условия выхода на новые рынки.",
+      "country": "США",
+      "city": "Лас-Вегас",
+      "venue": "Mandalay Bay Convention Center",
+      "venueId": "mandalay-bay-convention-center",
+      "desc": "Международная профессиональная выставка косметики и индустрии красоты.",
+      "practical": "",
+      "organizerIds": [
+        "usa-beauty"
+      ],
+      "organizerContact": "https://cosmoprofnorthamerica.com/las-vegas/",
+      "registration": "https://cosmoprofnorthamerica.com/las-vegas/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "America/Los_Angeles",
+      "address": "3950 S Las Vegas Blvd, Las Vegas, Nevada, USA",
+      "venueUrl": "https://mandalaybay.mgmresorts.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://cosmoprofnorthamerica.com/las-vegas/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/cosmoprof-north-america-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/cosmoprof-north-america-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "cosmoprof-north-america",
+      "organizerSearch": "USA Beauty LLC",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 952,
+        "visitors": 26500,
+        "countries": 103,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -10725,6 +10789,16 @@ window.Expo064 = {
       "description": "Южноафриканское подразделение Messe Frankfurt, организующее отраслевые выставки.",
       "sources": [
         "https://festivalofmotoring.za.messefrankfurt.com/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "usa-beauty",
+      "name": "USA Beauty LLC",
+      "website": "https://cosmoprofnorthamerica.com/las-vegas/",
+      "description": "Организатор Cosmoprof North America в США.",
+      "sources": [
+        "https://cosmoprofnorthamerica.com/las-vegas/"
       ],
       "checkedAt": "2026-12-20"
     }
