@@ -10923,6 +10923,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "maison-objet-pulse-2027",
+      "title": "Maison&Objet Pulse 2027",
+      "start": "2027-09-09",
+      "end": "2027-09-13",
+      "topic": "Дизайн и интерьер",
+      "url": "https://www.maison-objet.com/en/pulse/practical-info",
+      "summary": "Международная профессиональная выставка дизайна, интерьера и декора.",
+      "description": [
+        "Международная профессиональная выставка дизайна, интерьера и декора.",
+        "Экспозиция объединяет мебель, освещение, текстиль, декоративные аксессуары и предметы интерьера.",
+        "Выставка ориентирована на дизайнеров, архитекторов, закупщиков и представителей розничной торговли."
+      ],
+      "themes": [
+        "Мебель",
+        "Освещение",
+        "Декор"
+      ],
+      "audience": "Дизайнеры, архитекторы, закупщики и представители розничной торговли.",
+      "focus": "Изучите интерьерные коллекции, новые материалы и решения для оформления пространств.",
+      "country": "Франция",
+      "city": "Париж",
+      "venue": "Paris Nord Villepinte",
+      "venueId": "paris-nord-villepinte",
+      "desc": "Международная профессиональная выставка дизайна, интерьера и декора.",
+      "practical": "",
+      "organizerIds": [
+        "safi"
+      ],
+      "organizerContact": "https://www.maison-objet.com/en/pulse/practical-info",
+      "registration": "https://www.maison-objet.com/en/pulse/practical-info",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Paris",
+      "address": "Paris Nord Villepinte, France",
+      "venueUrl": "https://www.viparis.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.maison-objet.com/en/pulse/practical-info"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/maison-objet-pulse-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/maison-objet-pulse-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "maison-objet-pulse",
+      "organizerSearch": "SAFI",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -11740,6 +11802,16 @@ window.Expo064 = {
       "sources": [
         "https://www.iaa-mobility.com/en/faq",
         "https://www.vda.de/en"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "safi",
+      "name": "SAFI",
+      "website": "https://www.maison-objet.com/",
+      "description": "Организатор выставки Maison&Objet во Франции.",
+      "sources": [
+        "https://www.maison-objet.com/en/pulse/practical-info"
       ],
       "checkedAt": "2026-12-20"
     }
