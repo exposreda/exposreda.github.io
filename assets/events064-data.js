@@ -8965,6 +8965,75 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "interauto-mechanica-2027",
+      "title": "ИнтерАвтоМеханика 2027",
+      "start": "2027-08-23",
+      "end": "2027-08-26",
+      "topic": "Автомобильная индустрия и автосервис",
+      "url": "https://interauto-mechanica.ru/",
+      "summary": "Профессиональная выставка автокомпонентов, оборудования и технологий обслуживания автомобилей.",
+      "description": [
+        "Выставка объединяет производителей и дистрибьюторов автозапчастей, поставщиков сервисного оборудования и специалистов автомобильного рынка.",
+        "Экспозиция охватывает кузовной ремонт, электронику, аккумуляторы, шины, гаражное оборудование и цифровые решения. Предусмотрены практические мастер-классы и отраслевой форум.",
+        "Мероприятие входит в АвтоКластер вместе с выставками коммерческого транспорта и автобусов. Организатор объявил новые даты 23–26 августа 2027 года 9 декабря 2026 года."
+      ],
+      "themes": [
+        "Автокомпоненты и запчасти",
+        "Диагностика, ремонт и сервис"
+      ],
+      "audience": "Производители, дистрибьюторы, автосервисы и закупщики.",
+      "focus": "Сравните поставщиков по ассортименту, гарантийным условиям, срокам поставки и технической поддержке.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Профессиональная выставка автокомпонентов, оборудования и технологий обслуживания автомобилей.",
+      "practical": "",
+      "organizerIds": [
+        "sigma-expo-group"
+      ],
+      "organizerContact": "https://interauto-mechanica.ru/contacts",
+      "registration": "https://interauto-mechanica.ru/visitors/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Московская область, Красногорск, Международная улица, 18",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки и объявление новых дат",
+          "url": "https://interauto-mechanica.ru/"
+        },
+        {
+          "name": "Информация для посетителей",
+          "url": "https://interauto-mechanica.ru/visitors/"
+        },
+        {
+          "name": "Контакты организатора",
+          "url": "https://interauto-mechanica.ru/contacts"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/interauto-mechanica-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/interauto-mechanica-2027/event.ics",
+      "hours": [],
+      "age": "16+",
+      "override": null,
+      "materials": [],
+      "seriesId": "interauto-mechanica",
+      "organizerSearch": "Сигма Экспо Груп",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -9576,6 +9645,17 @@ window.Expo064 = {
       "sources": [
         "https://formika-event.com/",
         "https://expo.innoprom.com/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "sigma-expo-group",
+      "name": "Сигма Экспо Груп",
+      "website": "https://sigma-expo.ru/",
+      "description": "Российский выставочный оператор, специализирующийся на промышленных и транспортных B2B-мероприятиях, логистике, автокомпонентах и сервисном оборудовании.",
+      "sources": [
+        "https://sigma-expo.ru/",
+        "https://interauto-mechanica.ru/"
       ],
       "checkedAt": "2026-12-20"
     }
