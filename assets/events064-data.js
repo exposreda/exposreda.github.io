@@ -10303,6 +10303,59 @@ window.Expo064 = {
         "exhibitionArea": null,
         "countries": 100
       }
+    },
+    {
+      "id": "china-beauty-expo-2027",
+      "title": "China Beauty Expo 2027",
+      "start": "2027-05-12",
+      "end": "2027-05-14",
+      "country": "Китай",
+      "city": "Шанхай",
+      "venue": "Shanghai New International Expo Centre (SNIEC)",
+      "venueId": "sniec-shanghai",
+      "topic": "Косметика и индустрия красоты",
+      "url": "https://www.chinabeautyexpo.com/",
+      "desc": "Международная выставка косметики, парфюмерии и индустрии красоты.",
+      "summary": "Международная выставка косметики, парфюмерии и индустрии красоты.",
+      "description": [
+        "Международная выставка косметики, парфюмерии и индустрии красоты.",
+        "Экспозиция объединяет производителей косметики, поставщиков ингредиентов, упаковки и оборудования, дистрибьюторов и специалистов индустрии красоты.",
+        "Условия регистрации и деловая программа уточняются на официальном сайте."
+      ],
+      "organizerIds": [
+        "informa-markets"
+      ],
+      "organizerSearch": "Informa Markets",
+      "timezone": "Asia/Shanghai",
+      "cover": "assets/events/china-beauty-expo-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/china-beauty-expo-2027/event.ics",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.chinabeautyexpo.com/"
+        }
+      ],
+      "checkedAt": "2026-12-20",
+      "themes": [
+        "Косметика",
+        "Парфюмерия",
+        "Упаковка"
+      ],
+      "audience": "Производители, дистрибьюторы и закупщики.",
+      "registrationNote": "Условия регистрации уточняются у организатора.",
+      "hours": [],
+      "materials": [],
+      "seriesId": "china-beauty-expo",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null,
+        "pavilionArea": null,
+        "countries": null
+      }
     }
   ],
   "organizers": [
