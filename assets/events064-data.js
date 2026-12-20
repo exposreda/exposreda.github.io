@@ -10861,6 +10861,68 @@ window.Expo064 = {
         "visitors": 500000,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "kind-jugend-2027",
+      "title": "Kind + Jugend 2027",
+      "start": "2027-09-07",
+      "end": "2027-09-09",
+      "topic": "Товары для детей",
+      "url": "https://www.kindundjugend.com/",
+      "summary": "Международная профессиональная выставка товаров для детей раннего возраста.",
+      "description": [
+        "Международная профессиональная выставка товаров для детей раннего возраста.",
+        "Экспозиция охватывает детские коляски, автокресла, мебель, текстиль, игрушки и товары для ухода за детьми.",
+        "Выставка ориентирована на производителей, дистрибьюторов, закупщиков и специалистов розничной торговли."
+      ],
+      "themes": [
+        "Коляски и автокресла",
+        "Детская мебель",
+        "Игрушки и уход"
+      ],
+      "audience": "Производители, дистрибьюторы и закупщики.",
+      "focus": "Изучите новинки детских товаров, решения для безопасности и предложения поставщиков.",
+      "country": "Германия",
+      "city": "Кёльн",
+      "venue": "Koelnmesse",
+      "venueId": "koelnmesse",
+      "desc": "Международная профессиональная выставка товаров для детей раннего возраста.",
+      "practical": "",
+      "organizerIds": [
+        "koelnmesse"
+      ],
+      "organizerContact": "https://www.kindundjugend.com/",
+      "registration": "https://www.kindundjugend.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Условия профессионального посещения и регистрации уточняйте на официальном сайте.",
+      "timezone": "Europe/Berlin",
+      "address": "Messeplatz 1, 50679 Köln",
+      "venueUrl": "https://www.koelnmesse.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.kindundjugend.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/kind-jugend-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/kind-jugend-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "kind-jugend",
+      "organizerSearch": "Koelnmesse GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
