@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:ccbec-shenzhen-2027@exposreda.ru
+DTSTAMP:20261220T110000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:CCBEC Shenzhen 2027
+LOCATION:Shenzhen World Exhibition & Convention Center
+URL:https://exposreda.ru/exhibitions/ccbec-shenzhen-2027/
+END:VEVENT
+END:VCALENDAR
