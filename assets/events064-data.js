@@ -9598,6 +9598,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "gartex-texprocess-india-2027",
+      "title": "Gartex Texprocess India 2027",
+      "start": "2027-08-05",
+      "end": "2027-08-07",
+      "topic": "Текстильная и швейная промышленность",
+      "url": "https://www.gartexindia.com/",
+      "summary": "Международная выставка технологий текстильной и швейной промышленности.",
+      "description": [
+        "Gartex Texprocess India объединяет поставщиков швейного и текстильного оборудования, материалов и технологий обработки тканей.",
+        "Экспозиция ориентирована на производителей одежды, технологов и закупщиков. Условия посещения и программу уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Швейное оборудование",
+        "Текстиль и материалы",
+        "Цифровые технологии"
+      ],
+      "audience": "Производители одежды, технологи и закупщики.",
+      "focus": "Сравните оборудование по производительности, качеству обработки и сервисной поддержке.",
+      "country": "Индия",
+      "city": "Нью-Дели",
+      "venue": "Bharat Mandapam",
+      "venueId": "bharat-mandapam",
+      "desc": "Международная выставка технологий текстильной и швейной промышленности.",
+      "practical": "",
+      "organizerIds": [
+        "mex-exhibitions",
+        "messe-frankfurt"
+      ],
+      "organizerContact": "https://www.gartexindia.com/",
+      "registration": "https://www.gartexindia.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Kolkata",
+      "address": "Pragati Maidan, New Delhi",
+      "venueUrl": "https://www.indiatradefair.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.gartexindia.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/gartex-texprocess-india-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/gartex-texprocess-india-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "gartex-texprocess-india",
+      "organizerSearch": "MEX Exhibitions Messe Frankfurt India",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -10264,6 +10326,16 @@ window.Expo064 = {
       "sources": [
         "https://art-vision.gallery/",
         "https://art-vision.gallery/en/pages/art-vision-kunstmesse"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "mex-exhibitions",
+      "name": "MEX Exhibitions",
+      "website": "https://www.mexexhibits.com/",
+      "description": "MEX Exhibitions — организатор выставок в Индии.",
+      "sources": [
+        "https://www.gartexindia.com/"
       ],
       "checkedAt": "2026-12-20"
     }
