@@ -10109,6 +10109,72 @@ window.Expo064 = {
         "countries": 26,
         "exhibitionArea": 10000
       }
+    },
+    {
+      "id": "sportec-2027",
+      "title": "SPORTEC 2027",
+      "start": "2027-07-07",
+      "end": "2027-07-09",
+      "topic": "Спорт, фитнес и здоровье",
+      "url": "https://sports-st.com/en/",
+      "summary": "Международная выставка спортивной индустрии, фитнеса и здоровья.",
+      "description": [
+        "Международная выставка спортивной индустрии, фитнеса и здоровья.",
+        "Экспозиция посвящена спортивному оборудованию, тренажёрам, технологиям фитнеса и решениям для оздоровительных центров. Выставка представляет интерес для операторов фитнес-клубов, поставщиков оборудования и специалистов спортивной отрасли.",
+        "Программу и условия регистрации уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Фитнес",
+        "Спортивное оборудование",
+        "Здоровье"
+      ],
+      "audience": "Операторы фитнес-клубов, поставщики оборудования и специалисты спортивной отрасли.",
+      "focus": "Сравните оборудование для фитнес-клубов и способы демонстрации спортивных технологий.",
+      "country": "Япония",
+      "city": "Токио",
+      "venue": "Tokyo Big Sight",
+      "venueId": "tokyo-big-sight",
+      "desc": "Международная выставка спортивной индустрии, фитнеса и здоровья.",
+      "practical": "",
+      "organizerIds": [
+        "tso-international"
+      ],
+      "organizerContact": "https://tso-int.co.jp/",
+      "registration": "https://sports-st.com/en/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Tokyo",
+      "address": "3-11-1 Ariake, Koto-ku, Tokyo",
+      "venueUrl": "https://www.bigsight.jp/english/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://sports-st.com/en/"
+        },
+        {
+          "name": "TSO International",
+          "url": "https://tso-int.co.jp/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/sportec-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/sportec-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "sportec",
+      "organizerSearch": "TSO International Inc.",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
