@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:cosmoprof-north-america-2027@exposreda.ru
+DTSTAMP:20261220T120000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270716
+SUMMARY:Cosmoprof North America 2027
+LOCATION:Mandalay Bay Convention Center
+URL:https://exposreda.ru/exhibitions/cosmoprof-north-america-2027/
+END:VEVENT
+END:VCALENDAR
