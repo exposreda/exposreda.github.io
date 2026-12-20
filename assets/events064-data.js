@@ -9099,6 +9099,71 @@ window.Expo064 = {
         "visitors": "≈36 000",
         "exhibitionArea": 100000
       }
+    },
+    {
+      "id": "fermex-japan-2027",
+      "title": "FERMEX JAPAN 2027",
+      "start": "2027-07-07",
+      "end": "2027-07-09",
+      "topic": "Ферментация и пищевое производство",
+      "url": "https://hakkoexpo.jp/en/",
+      "summary": "Международная выставка технологий ферментации, оборудования и ингредиентов для пищевого производства.",
+      "description": [
+        "Международная выставка технологий ферментации, оборудования и ингредиентов для пищевого производства.",
+        "Экспозиция посвящена технологиям переработки сырья, ферментационному оборудованию, микроорганизмам и ингредиентам. Мероприятие представляет интерес для производителей продуктов питания и разработчиков биотехнологических решений.",
+        "Посетителям рекомендуется заранее изучить перечень участников и программу на официальном сайте."
+      ],
+      "themes": [
+        "Ферментационные технологии",
+        "Пищевые ингредиенты и оборудование"
+      ],
+      "audience": "Технологи, производители пищевой продукции, поставщики оборудования и ингредиентов.",
+      "focus": "Сравните оборудование по производительности, санитарным требованиям и условиям технического обслуживания.",
+      "country": "Япония",
+      "city": "Токио",
+      "venue": "Tokyo Big Sight",
+      "venueId": "tokyo-big-sight",
+      "desc": "Международная выставка технологий ферментации, оборудования и ингредиентов для пищевого производства.",
+      "practical": "",
+      "organizerIds": [
+        "tso-international"
+      ],
+      "organizerContact": "https://tso-int.co.jp/",
+      "registration": "https://hakkoexpo.jp/en/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Tokyo",
+      "address": "3-11-1 Ariake, Koto-ku, Tokyo",
+      "venueUrl": "https://www.bigsight.jp/english/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://hakkoexpo.jp/en/"
+        },
+        {
+          "name": "TSO International",
+          "url": "https://tso-int.co.jp/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/fermex-japan-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/fermex-japan-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "fermex-japan",
+      "organizerSearch": "TSO International Inc.",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -9721,6 +9786,17 @@ window.Expo064 = {
       "sources": [
         "https://sigma-expo.ru/",
         "https://interauto-mechanica.ru/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "tso-international",
+      "name": "TSO International Inc.",
+      "website": "https://tso-int.co.jp/",
+      "description": "Японский выставочный оператор, организующий специализированные отраслевые мероприятия.",
+      "sources": [
+        "https://tso-int.co.jp/",
+        "https://hakkoexpo.jp/en/"
       ],
       "checkedAt": "2026-12-20"
     }
