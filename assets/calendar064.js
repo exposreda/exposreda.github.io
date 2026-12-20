@@ -294,6 +294,11 @@
     if (!personal && pages > 1) {
       const nav = element('nav','','calendar-pagination064');
       nav.setAttribute('aria-label','Страницы афиши');
+      if(!document.getElementById('pagination-no-arrows064')){
+        const style=element('style');style.id='pagination-no-arrows064';
+        style.textContent='.calendar-pagination064 button::before,.calendar-pagination064 button::after{content:none!important;display:none!important}.calendar-pagination064 button{background-image:none!important}';
+        document.head.append(style);
+      }
       nav.style.cssText='display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:20px 0';
       const jump = target => {
         updateState(state,{eventPage:target>1?String(target):''},false);
@@ -305,12 +310,12 @@
         if(current){b.classList.add('active');b.setAttribute('aria-current','page');}
         b.addEventListener('click',()=>jump(target));nav.append(b);
       };
-      add('‹ Назад',page-1,page===1);
+      add('Назад',page-1,page===1);
       for(let i=1;i<=pages;i++){
         if(i===1||i===pages||Math.abs(i-page)<=1)add(String(i),i,i===page,i===page);
         else if(i===page-2||i===page+2)nav.append(element('span','…'));
       }
-      add('Далее ›',page+1,page===pages);
+      add('Далее',page+1,page===pages);
       root.append(element('p','Показано '+((page-1)*pageSize+1)+'–'+Math.min(page*pageSize,rows.length)+' из '+rows.length,'muted'),nav);
     }
     return root;
