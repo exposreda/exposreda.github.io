@@ -11047,6 +11047,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "emo-milano-2027",
+      "title": "EMO MILANO 2027",
+      "start": "2027-10-04",
+      "end": "2027-10-08",
+      "topic": "Металлообработка",
+      "url": "https://www.emo-milan.com/",
+      "summary": "Международная выставка металлообработки и производственных технологий.",
+      "description": [
+        "Международная выставка металлообработки и производственных технологий.",
+        "Экспозиция охватывает металлорежущие станки, инструменты, промышленную роботизацию, автоматизацию и цифровые производственные системы.",
+        "Выставка объединяет производителей оборудования, инженеров и специалистов промышленных предприятий."
+      ],
+      "themes": [
+        "Станки",
+        "Металлообработка",
+        "Роботизация"
+      ],
+      "audience": "Инженеры и специалисты промышленных предприятий.",
+      "focus": "Сравните технологии обработки металлов, автоматизации и цифровизации производства.",
+      "country": "Италия",
+      "city": "Милан",
+      "venue": "Fiera Milano Rho",
+      "venueId": "fiera-milano-rho",
+      "desc": "Международная выставка металлообработки и производственных технологий.",
+      "practical": "",
+      "organizerIds": [
+        "efim"
+      ],
+      "organizerContact": "https://www.emo-milan.com/",
+      "registration": "https://www.emo-milan.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Rome",
+      "address": "Strada Statale del Sempione 28, Rho",
+      "venueUrl": "https://www.fieramilano.it/en/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.emo-milan.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/emo-milano-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/emo-milano-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "emo",
+      "organizerSearch": "EFIM S.p.A.",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -11886,6 +11948,16 @@ window.Expo064 = {
         "https://www.fachpack.de/en"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "efim",
+      "name": "EFIM S.p.A.",
+      "website": "https://www.emo-milan.com/",
+      "description": "Организатор выставки EMO MILANO.",
+      "sources": [
+        "https://www.emo-milan.com/"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "venues": [
@@ -12210,6 +12282,15 @@ window.Expo064 = {
       "address": "Messezentrum 1, 90471 Nürnberg",
       "url": "https://www.nuernbergmesse.de/en",
       "timezone": "Europe/Berlin"
+    },
+    {
+      "id": "fiera-milano-rho",
+      "name": "Fiera Milano Rho",
+      "city": "Милан",
+      "country": "Италия",
+      "address": "Strada Statale del Sempione 28, Rho",
+      "url": "https://www.fieramilano.it/en/",
+      "timezone": "Europe/Rome"
     }
   ]
 };
