@@ -10084,6 +10084,10 @@ window.Expo064 = {
         {
           "name": "Официальный сайт выставки",
           "url": "https://sije.com.sg/"
+        },
+        {
+          "name": "Итоги SIJE 2026 (более 460 брендов и компаний, более 22 500 посетителей; общая площадь)",
+          "url": "https://sije.com.sg/about-sije/"
         }
       ],
       "sourcePresentation": "text",
@@ -10100,10 +10104,10 @@ window.Expo064 = {
       "closingTime": "",
       "previousEditionStats": {
         "year": 2026,
-        "exhibitors": null,
-        "visitors": null,
-        "countries": null,
-        "exhibitionArea": null
+        "exhibitors": 460,
+        "visitors": 22500,
+        "countries": 26,
+        "exhibitionArea": 10000
       }
     }
   ],
