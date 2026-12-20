@@ -11233,6 +11233,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "blechexpo-2027",
+      "title": "Blechexpo 2027",
+      "start": "2027-10-26",
+      "end": "2027-10-29",
+      "topic": "Металлообработка",
+      "url": "https://www.blechexpo-messe.de/en/",
+      "summary": "Международная выставка технологий обработки листового металла.",
+      "description": [
+        "Международная выставка технологий обработки листового металла.",
+        "Экспозиция охватывает лазерную резку, гибку, штамповку, соединение металлов и автоматизацию производства.",
+        "Выставка ориентирована на производителей оборудования, инженеров и специалистов металлообрабатывающих предприятий."
+      ],
+      "themes": [
+        "Лазерная резка",
+        "Гибка",
+        "Автоматизация"
+      ],
+      "audience": "Инженеры и специалисты металлообрабатывающих предприятий.",
+      "focus": "Сравните технологии обработки листового металла и автоматизации производственных линий.",
+      "country": "Германия",
+      "city": "Штутгарт",
+      "venue": "Messe Stuttgart",
+      "venueId": "messe-stuttgart",
+      "desc": "Международная выставка технологий обработки листового металла.",
+      "practical": "",
+      "organizerIds": [
+        "pe-schall"
+      ],
+      "organizerContact": "https://www.blechexpo-messe.de/en/",
+      "registration": "https://www.blechexpo-messe.de/en/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Условия профессионального посещения и регистрации уточняйте на официальном сайте.",
+      "timezone": "Europe/Berlin",
+      "address": "Messepiazza 1, 70629 Stuttgart",
+      "venueUrl": "https://www.messe-stuttgart.de/en/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.blechexpo-messe.de/en/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/blechexpo-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/blechexpo-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "blechexpo",
+      "organizerSearch": "P. E. Schall GmbH & Co. KG",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -12082,6 +12144,16 @@ window.Expo064 = {
         "https://www.emo-milan.com/"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "pe-schall",
+      "name": "P. E. Schall GmbH & Co. KG",
+      "website": "https://www.schall-messen.de/en/",
+      "description": "Организатор профессиональных промышленных выставок в Германии.",
+      "sources": [
+        "https://www.blechexpo-messe.de/en/"
+      ],
+      "checkedAt": "2026-12-20"
     }
   ],
   "venues": [
@@ -12415,6 +12487,15 @@ window.Expo064 = {
       "address": "Strada Statale del Sempione 28, Rho",
       "url": "https://www.fieramilano.it/en/",
       "timezone": "Europe/Rome"
+    },
+    {
+      "id": "messe-stuttgart",
+      "name": "Messe Stuttgart",
+      "city": "Штутгарт",
+      "country": "Германия",
+      "address": "Messepiazza 1, 70629 Stuttgart",
+      "url": "https://www.messe-stuttgart.de/en/",
+      "timezone": "Europe/Berlin"
     }
   ]
 };
