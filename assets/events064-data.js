@@ -10175,6 +10175,71 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "ligna-2027",
+      "title": "LIGNA 2027",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "topic": "Деревообработка и мебельное производство",
+      "url": "https://www.ligna.de/en/",
+      "summary": "Международная выставка деревообрабатывающей промышленности и технологий производства мебели.",
+      "description": [
+        "Международная выставка деревообрабатывающей промышленности и технологий производства мебели.",
+        "Экспозиция объединяет поставщиков станков, инструментов, автоматизации, технологий обработки древесины и производства мебели.",
+        "Посетителям рекомендуется изучить каталог участников и программу демонстраций."
+      ],
+      "themes": [
+        "Деревообработка",
+        "Станки",
+        "Мебель",
+        "Автоматизация"
+      ],
+      "audience": "Производители мебели, технологи и поставщики оборудования.",
+      "focus": "Сравните производительность оборудования, автоматизацию и эффективность использования сырья.",
+      "country": "Германия",
+      "city": "Ганновер",
+      "venue": "Messegelände Hannover",
+      "venueId": "messe-hannover",
+      "desc": "Международная выставка деревообрабатывающей промышленности и технологий производства мебели.",
+      "practical": "",
+      "organizerIds": [
+        "deutsche-messe",
+        "vdma"
+      ],
+      "organizerContact": "https://www.ligna.de/en/",
+      "registration": "https://www.ligna.de/en/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Messegelände, 30521 Hannover",
+      "venueUrl": "https://www.hannovermesse.de/de/services/anreise/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт LIGNA",
+          "url": "https://www.ligna.de/en/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/ligna-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/ligna-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "ligna",
+      "organizerSearch": "Deutsche Messe AG, VDMA",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": 1433,
+        "visitors": 78000,
+        "exhibitionArea": 114078,
+        "countries": 49
+      }
     }
   ],
   "organizers": [
@@ -10941,6 +11006,16 @@ window.Expo064 = {
       "description": "Организатор выставок в Сингапуре.",
       "sources": [
         "https://sije.com.sg/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "vdma",
+      "name": "VDMA",
+      "website": "https://www.vdma.org/",
+      "description": "Немецкое отраслевое объединение машиностроения, соорганизатор LIGNA.",
+      "sources": [
+        "https://www.ligna.de/en/"
       ],
       "checkedAt": "2026-12-20"
     }
