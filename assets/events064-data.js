@@ -9660,6 +9660,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "igas-2027",
+      "title": "IGAS 2027",
+      "start": "2027-08-05",
+      "end": "2027-08-09",
+      "topic": "Полиграфия и печатные технологии",
+      "url": "https://www.igas-tokyo.jp/2027/f2/en/about/",
+      "summary": "Международная выставка полиграфических технологий и оборудования.",
+      "description": [
+        "IGAS объединяет поставщиков печатного оборудования, систем допечатной подготовки, цифровой печати и расходных материалов.",
+        "Экспозиция представляет интерес для типографий, производителей упаковки и специалистов издательской отрасли. Программу и условия посещения уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Печатное оборудование",
+        "Цифровая печать",
+        "Упаковка"
+      ],
+      "audience": "Типографии, издатели и производители упаковки.",
+      "focus": "Сравните технологии печати, автоматизации и послепечатной обработки.",
+      "country": "Япония",
+      "city": "Токио",
+      "venue": "Tokyo Big Sight (East Halls)",
+      "venueId": "tokyo-big-sight",
+      "desc": "Международная выставка полиграфических технологий и оборудования.",
+      "practical": "",
+      "organizerIds": [
+        "jpma",
+        "japan-prepress-digital-printing"
+      ],
+      "organizerContact": "https://www.igas-tokyo.jp/2027/f2/en/about/",
+      "registration": "https://www.igas-tokyo.jp/2027/f2/en/about/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Tokyo",
+      "address": "3-11-1 Ariake, Koto-ku, Tokyo",
+      "venueUrl": "https://www.bigsight.jp/english/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт IGAS",
+          "url": "https://www.igas-tokyo.jp/2027/f2/en/about/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/igas-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/igas-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "igas",
+      "organizerSearch": "Japan Printing Machinery Association (JPMA) Japan Association of Pre-Press & Digital Printing Systems Suppliers",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2022,
+        "exhibitors": 218,
+        "visitors": 33078,
+        "exhibitionArea": 16539
+      }
     }
   ],
   "organizers": [
@@ -10336,6 +10398,26 @@ window.Expo064 = {
       "description": "MEX Exhibitions — организатор выставок в Индии.",
       "sources": [
         "https://www.gartexindia.com/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "jpma",
+      "name": "Japan Printing Machinery Association (JPMA)",
+      "website": "https://www.igas-tokyo.jp/2027/f2/en/about/",
+      "description": "Японская ассоциация производителей полиграфического оборудования.",
+      "sources": [
+        "https://www.igas-tokyo.jp/2027/f2/en/about/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "japan-prepress-digital-printing",
+      "name": "Japan Association of Pre-Press & Digital Printing Systems Suppliers",
+      "website": "https://www.igas-tokyo.jp/2027/f2/en/about/",
+      "description": "Японская ассоциация поставщиков систем допечатной подготовки и цифровой печати.",
+      "sources": [
+        "https://www.igas-tokyo.jp/2027/f2/en/about/"
       ],
       "checkedAt": "2026-12-20"
     }
