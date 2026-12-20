@@ -10240,6 +10240,69 @@ window.Expo064 = {
         "exhibitionArea": 114078,
         "countries": 49
       }
+    },
+    {
+      "id": "imex-frankfurt-2027",
+      "title": "IMEX Frankfurt 2027",
+      "start": "2027-05-11",
+      "end": "2027-05-13",
+      "topic": "Деловые мероприятия и конгрессный туризм",
+      "url": "https://frankfurt.imexevents.com/",
+      "summary": "Международная выставка индустрии деловых мероприятий и конгрессного туризма.",
+      "description": [
+        "Международная выставка индустрии деловых мероприятий и конгрессного туризма.",
+        "IMEX объединяет организаторов мероприятий, конгрессные бюро, выставочные площадки, гостиничные компании и поставщиков услуг для делового туризма. Программа включает профессиональные встречи и образовательные мероприятия.",
+        "Образовательная программа начинается 10 мая, выставка проходит 11–13 мая. Условия участия и расписание уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "MICE",
+        "Конгрессы",
+        "Деловой туризм"
+      ],
+      "audience": "Организаторы мероприятий, конгрессные бюро и профессиональные покупатели.",
+      "focus": "Обратите внимание на форматы деловых встреч, образовательные программы и инструменты взаимодействия организаторов с профессиональными покупателями.",
+      "country": "Германия",
+      "city": "Франкфурт-на-Майне",
+      "venue": "Messe Frankfurt",
+      "venueId": "messe-frankfurt",
+      "desc": "Международная выставка индустрии деловых мероприятий и конгрессного туризма.",
+      "practical": "",
+      "organizerIds": [
+        "imex-group"
+      ],
+      "organizerContact": "https://frankfurt.imexevents.com/",
+      "registration": "https://frankfurt.imexevents.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Ludwig-Erhard-Anlage 1, 60327 Frankfurt am Main",
+      "venueUrl": "https://www.messefrankfurt.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт IMEX",
+          "url": "https://frankfurt.imexevents.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/imex-frankfurt-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/imex-frankfurt-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "imex-frankfurt",
+      "organizerSearch": "IMEX Group",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 2900,
+        "visitors": null,
+        "exhibitionArea": null,
+        "countries": 100
+      }
     }
   ],
   "organizers": [
@@ -11016,6 +11079,16 @@ window.Expo064 = {
       "description": "Немецкое отраслевое объединение машиностроения, соорганизатор LIGNA.",
       "sources": [
         "https://www.ligna.de/en/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "imex-group",
+      "name": "IMEX Group",
+      "website": "https://frankfurt.imexevents.com/",
+      "description": "Организатор международных выставок индустрии деловых мероприятий IMEX.",
+      "sources": [
+        "https://frankfurt.imexevents.com/"
       ],
       "checkedAt": "2026-12-20"
     }
