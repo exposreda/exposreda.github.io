@@ -9917,6 +9917,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "caravan-salon-2027",
+      "title": "CARAVAN SALON 2027",
+      "start": "2027-08-27",
+      "end": "2027-09-05",
+      "topic": "Автодома, кемпинг и туризм",
+      "url": "https://www.caravan-salon.com/",
+      "summary": "Международная выставка автодомов, кемпинга и туризма.",
+      "description": [
+        "CARAVAN SALON объединяет производителей автодомов, жилых прицепов, кемпингового оборудования и туристических услуг. Посетители могут сравнить планировки, оснащение и решения для автономных путешествий.",
+        "Выставка ориентирована на производителей, дилеров, специалистов туристической отрасли и любителей путешествий. Условия посещения и программу следует уточнять на официальном сайте."
+      ],
+      "themes": [
+        "Автодома и кемперы",
+        "Кемпинг",
+        "Туризм",
+        "Аксессуары"
+      ],
+      "audience": "Производители, дилеры, специалисты туризма и путешественники.",
+      "focus": "Сравните решения для автономных путешествий, форматы демонстрации автодомов и взаимодействия с посетителями.",
+      "country": "Германия",
+      "city": "Дюссельдорф",
+      "venue": "Messe Düsseldorf",
+      "venueId": "messe-duesseldorf",
+      "desc": "Международная выставка автодомов, кемпинга и туризма.",
+      "practical": "",
+      "organizerIds": [
+        "messe-duesseldorf"
+      ],
+      "organizerContact": "https://www.caravan-salon.com/",
+      "registration": "https://www.caravan-salon.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Stockumer Kirchstraße 61, Düsseldorf, Germany",
+      "venueUrl": "https://www.messe-duesseldorf.de/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.caravan-salon.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/caravan-salon-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/caravan-salon-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "caravan-salon",
+      "organizerSearch": "Messe Düsseldorf GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 834,
+        "visitors": 259000,
+        "exhibitionArea": 250000
+      }
     }
   ],
   "organizers": [
