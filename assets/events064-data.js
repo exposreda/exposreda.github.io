@@ -9856,6 +9856,67 @@ window.Expo064 = {
         "visitors": 17486,
         "exhibitionArea": 2238
       }
+    },
+    {
+      "id": "festival-of-motoring-2027",
+      "title": "Festival of Motoring 2027",
+      "start": "2027-08-27",
+      "end": "2027-08-29",
+      "topic": "Автомобильная промышленность",
+      "url": "https://festivalofmotoring.za.messefrankfurt.com/",
+      "summary": "Международный автомобильный фестиваль.",
+      "description": [
+        "Festival of Motoring объединяет автомобильные бренды, поставщиков аксессуаров и любителей автомобилей на трассе Kyalami.",
+        "Формат мероприятия сочетает выставочную экспозицию и демонстрации автомобилей. Условия посещения и программу уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Автомобили",
+        "Автомобильные аксессуары",
+        "Демонстрации"
+      ],
+      "audience": "Автомобильные бренды, поставщики и автолюбители.",
+      "focus": "Изучите форматы демонстрации автомобилей и взаимодействия брендов с посетителями.",
+      "country": "ЮАР",
+      "city": "Йоханнесбург",
+      "venue": "Kyalami Grand Prix Circuit",
+      "venueId": "kyalami-grand-prix-circuit",
+      "desc": "Международный автомобильный фестиваль.",
+      "practical": "",
+      "organizerIds": [
+        "messe-frankfurt-south-africa"
+      ],
+      "organizerContact": "https://festivalofmotoring.za.messefrankfurt.com/",
+      "registration": "https://festivalofmotoring.za.messefrankfurt.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Africa/Johannesburg",
+      "address": "Kyalami, Midrand, South Africa",
+      "venueUrl": "https://kyalamigrandprixcircuit.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://festivalofmotoring.za.messefrankfurt.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/festival-of-motoring-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/festival-of-motoring-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "festival-of-motoring",
+      "organizerSearch": "Messe Frankfurt South Africa",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 123,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -10592,6 +10653,16 @@ window.Expo064 = {
       "description": "Китайское подразделение Messe Düsseldorf, организующее международные отраслевые выставки.",
       "sources": [
         "https://www.rehacare-china.com/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "messe-frankfurt-south-africa",
+      "name": "Messe Frankfurt South Africa",
+      "website": "https://www.za.messefrankfurt.com/",
+      "description": "Южноафриканское подразделение Messe Frankfurt, организующее отраслевые выставки.",
+      "sources": [
+        "https://festivalofmotoring.za.messefrankfurt.com/"
       ],
       "checkedAt": "2026-12-20"
     }
