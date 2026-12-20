@@ -9537,6 +9537,67 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "industrial-transformation-australia-2027",
+      "title": "Industrial Transformation Australia 2027",
+      "start": "2027-07-27",
+      "end": "2027-07-29",
+      "topic": "Промышленная автоматизация и цифровизация",
+      "url": "https://industrialtransformation.com.au/",
+      "summary": "Выставка промышленной автоматизации и цифровизации производства.",
+      "description": [
+        "Выставка посвящена технологиям Индустрии 4.0, автоматизации, цифровым системам управления и современному производству.",
+        "Мероприятие проходит совместно с CeMAT Australia. Программу и условия посещения уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Индустрия 4.0",
+        "Автоматизация",
+        "Цифровизация"
+      ],
+      "audience": "Инженеры, руководители производств и поставщики технологий.",
+      "focus": "Сравните решения по интеграции, эффективности и масштабируемости.",
+      "country": "Австралия",
+      "city": "Сидней",
+      "venue": "The Dome, Sydney Showground",
+      "venueId": "sydney-showground",
+      "desc": "Выставка промышленной автоматизации и цифровизации производства.",
+      "practical": "",
+      "organizerIds": [
+        "deutsche-messe"
+      ],
+      "organizerContact": "https://industrialtransformation.com.au/",
+      "registration": "https://industrialtransformation.com.au/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Australia/Sydney",
+      "address": "Sydney Showground, Sydney Olympic Park",
+      "venueUrl": "https://www.sydneyshowground.com.au/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://industrialtransformation.com.au/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/industrial-transformation-australia-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/industrial-transformation-australia-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "industrial-transformation-australia",
+      "organizerSearch": "Hannover Fairs Australia",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
