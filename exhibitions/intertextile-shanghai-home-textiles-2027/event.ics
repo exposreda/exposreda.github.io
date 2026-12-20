@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:intertextile-shanghai-home-textiles-2027@exposreda.ru
+DTSTAMP:20261220T090000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Intertextile Shanghai Home Textiles 2027
+LOCATION:Shanghai\, NECC
+URL:https://exposreda.ru/exhibitions/intertextile-shanghai-home-textiles-2027/
+END:VEVENT
+END:VCALENDAR
