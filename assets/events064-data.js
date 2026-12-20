@@ -9794,6 +9794,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "rehacare-china-2027",
+      "title": "REHACARE China 2027",
+      "start": "2027-08-19",
+      "end": "2027-08-21",
+      "topic": "Реабилитация и доступная среда",
+      "url": "https://www.rehacare-china.com/",
+      "summary": "Международная выставка реабилитационных технологий, средств мобильности и доступной среды.",
+      "description": [
+        "REHACARE China объединяет производителей технических средств реабилитации, оборудования для ухода, протезирования и восстановления мобильности.",
+        "Выставка ориентирована на специалистов реабилитационных центров, поставщиков медицинского оборудования и пользователей вспомогательных технологий. Программу и условия посещения уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Реабилитация",
+        "Средства мобильности",
+        "Доступная среда"
+      ],
+      "audience": "Специалисты реабилитации, поставщики оборудования и пользователи вспомогательных технологий.",
+      "focus": "Изучите решения для самостоятельной жизни и доступной среды.",
+      "country": "Китай",
+      "city": "Сучжоу",
+      "venue": "Suzhou International Expo Center",
+      "venueId": "suzhou-international-expo-center",
+      "desc": "Международная выставка реабилитационных технологий, средств мобильности и доступной среды.",
+      "practical": "",
+      "organizerIds": [
+        "messe-duesseldorf",
+        "messe-duesseldorf-shanghai"
+      ],
+      "organizerContact": "https://www.rehacare-china.com/",
+      "registration": "https://www.rehacare-china.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Shanghai",
+      "address": "Suzhou Industrial Park, Suzhou, China",
+      "venueUrl": "https://www.rehacare-china.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.rehacare-china.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/rehacare-china-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/rehacare-china-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "rehacare-china",
+      "organizerSearch": "Messe Düsseldorf GmbH Messe Düsseldorf (Shanghai) Co., Ltd.",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 185,
+        "visitors": 17486,
+        "exhibitionArea": 2238
+      }
     }
   ],
   "organizers": [
@@ -10520,6 +10582,16 @@ window.Expo064 = {
       "description": "Соорганизатор международной выставки CCBEC в Шэньчжэне.",
       "sources": [
         "https://ccbec-shenzhen-autumn.hk.messefrankfurt.com/shenzhen/en/contact.html"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "messe-duesseldorf-shanghai",
+      "name": "Messe Düsseldorf (Shanghai) Co., Ltd.",
+      "website": "https://www.mds.cn/",
+      "description": "Китайское подразделение Messe Düsseldorf, организующее международные отраслевые выставки.",
+      "sources": [
+        "https://www.rehacare-china.com/"
       ],
       "checkedAt": "2026-12-20"
     }
