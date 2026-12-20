@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//EXPO Calendar//RU
+BEGIN:VEVENT
+UID:maison-objet-pulse-2027@exposreda.ru
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270914
+SUMMARY:Maison&Objet Pulse 2027
+LOCATION:Paris Nord Villepinte
+URL:https://exposreda.ru/exhibitions/maison-objet-pulse-2027/
+END:VEVENT
+END:VCALENDAR
