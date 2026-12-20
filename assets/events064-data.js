@@ -10356,6 +10356,68 @@ window.Expo064 = {
         "pavilionArea": null,
         "countries": null
       }
+    },
+    {
+      "id": "logistika-expo-2027",
+      "title": "Logistika Expo 2027",
+      "start": "2027-05-25",
+      "end": "2027-05-28",
+      "topic": "Транспортная и складская логистика",
+      "url": "https://logistika-expo.ru/",
+      "summary": "Международная выставка транспортной и складской логистики.",
+      "description": [
+        "Международная выставка транспортной и складской логистики.",
+        "Экспозиция посвящена складскому оборудованию, транспортным услугам, автоматизации складов и управлению цепочками поставок.",
+        "Мероприятие ориентировано на логистические компании, производителей оборудования, грузовладельцев и специалистов по закупкам."
+      ],
+      "themes": [
+        "Складское оборудование",
+        "Транспортная логистика",
+        "Автоматизация"
+      ],
+      "audience": "Логистические компании, грузовладельцы и закупщики.",
+      "focus": "Сравните решения по стоимости эксплуатации, производительности и условиям сервисного обслуживания.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международная выставка транспортной и складской логистики.",
+      "practical": "",
+      "organizerIds": [
+        "sigma-expo-group"
+      ],
+      "organizerContact": "https://logistika-expo.ru/",
+      "registration": "https://logistika-expo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Московская область, Красногорск, Международная улица, 18",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://logistika-expo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/logistika-expo-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/logistika-expo-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "logistika-expo",
+      "organizerSearch": "Сигма Экспо Груп",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
