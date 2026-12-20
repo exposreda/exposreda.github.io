@@ -9356,6 +9356,66 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "art-vision-2027",
+      "title": "ART VISION 2027",
+      "start": "2027-07-02",
+      "end": "2027-07-04",
+      "topic": "Современное искусство",
+      "url": "https://art-vision.gallery/en/pages/art-vision-kunstmesse",
+      "summary": "Выставка современного искусства в Ганновере.",
+      "description": [
+        "ART VISION объединяет художников и любителей современного искусства. Экспозиция позволяет познакомиться с произведениями и авторами.",
+        "Посетителям полезно заранее изучить программу и список художников на официальном сайте."
+      ],
+      "themes": [
+        "Современное искусство",
+        "Живопись и скульптура"
+      ],
+      "audience": "Художники, коллекционеры, галеристы и любители искусства.",
+      "focus": "Рекомендация редакции: обратите внимание на форматы презентации произведений и взаимодействия художников с посетителями.",
+      "country": "Германия",
+      "city": "Ганновер",
+      "venue": "EXPO Hannover",
+      "venueId": "messe-hannover",
+      "desc": "Выставка современного искусства в Ганновере.",
+      "practical": "",
+      "organizerIds": [
+        "artvision-gmbh"
+      ],
+      "organizerContact": "https://art-vision.gallery/",
+      "registration": "https://art-vision.gallery/en/pages/art-vision-kunstmesse",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Messegelände, 30521 Hannover",
+      "venueUrl": "https://www.hannovermesse.de/de/services/anreise/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://art-vision.gallery/en/pages/art-vision-kunstmesse"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/art-vision-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/art-vision-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "art-vision",
+      "organizerSearch": "artvision GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -10011,6 +10071,17 @@ window.Expo064 = {
       "sources": [
         "https://bvkexpo.ru/",
         "https://bvkexpo.ru/zooekspoufa"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "artvision-gmbh",
+      "name": "artvision GmbH",
+      "website": "https://art-vision.gallery/",
+      "description": "artvision GmbH — организатор выставки современного искусства ART VISION.",
+      "sources": [
+        "https://art-vision.gallery/",
+        "https://art-vision.gallery/en/pages/art-vision-kunstmesse"
       ],
       "checkedAt": "2026-12-20"
     }
