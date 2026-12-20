@@ -9229,6 +9229,67 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "cemat-southeast-asia-2027",
+      "title": "CeMAT SOUTHEAST ASIA 2027",
+      "start": "2027-07-20",
+      "end": "2027-07-22",
+      "topic": "Складская логистика и автоматизация",
+      "url": "https://cematseasia.com/",
+      "summary": "Международная выставка складских технологий, интралогистики и автоматизации.",
+      "description": [
+        "Международная выставка складских технологий, интралогистики и автоматизации.",
+        "Экспозиция посвящена складскому оборудованию, робототехнике, системам управления складом и автоматизированной обработке грузов.",
+        "Программа и условия посещения доступны на официальном сайте."
+      ],
+      "themes": [
+        "Складские технологии",
+        "Робототехника и автоматизация"
+      ],
+      "audience": "Специалисты по логистике, операторы складов и поставщики оборудования.",
+      "focus": "Сравните решения по производительности, интеграции и стоимости обслуживания.",
+      "country": "Сингапур",
+      "city": "Сингапур",
+      "venue": "Marina Bay Sands",
+      "venueId": "marina-bay-sands",
+      "desc": "Международная выставка складских технологий, интралогистики и автоматизации.",
+      "practical": "",
+      "organizerIds": [
+        "deutsche-messe"
+      ],
+      "organizerContact": "https://cematseasia.com/",
+      "registration": "https://cematseasia.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Singapore",
+      "address": "10 Bayfront Avenue, Singapore",
+      "venueUrl": "https://www.marinabaysands.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://cematseasia.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/cemat-southeast-asia-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/cemat-southeast-asia-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "cemat-southeast-asia",
+      "organizerSearch": "Hannover Fairs Asia-Pacific Deutsche Messe",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
