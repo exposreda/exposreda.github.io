@@ -10542,6 +10542,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "automatica-2027",
+      "title": "automatica 2027",
+      "start": "2027-06-22",
+      "end": "2027-06-25",
+      "topic": "Робототехника и автоматизация",
+      "url": "https://automatica-munich.com/en/",
+      "summary": "Международная выставка робототехники и промышленной автоматизации.",
+      "description": [
+        "Международная выставка робототехники и промышленной автоматизации.",
+        "Экспозиция объединяет поставщиков промышленных роботов, систем машинного зрения, автоматизированных производственных линий и программных решений.",
+        "Выставка ориентирована на инженеров, производителей и специалистов по автоматизации."
+      ],
+      "themes": [
+        "Робототехника",
+        "Машинное зрение",
+        "Автоматизация"
+      ],
+      "audience": "Инженеры, производители и специалисты по автоматизации.",
+      "focus": "Сравните решения по производительности, интеграции и стоимости эксплуатации.",
+      "country": "Германия",
+      "city": "Мюнхен",
+      "venue": "Messe München",
+      "venueId": "messe-muenchen",
+      "desc": "Международная выставка робототехники и промышленной автоматизации.",
+      "practical": "",
+      "organizerIds": [
+        "messe-muenchen"
+      ],
+      "organizerContact": "https://automatica-munich.com/en/",
+      "registration": "https://automatica-munich.com/en/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Am Messesee 2, 81829 München",
+      "venueUrl": "https://messe-muenchen.de/en/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://automatica-munich.com/en/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/automatica-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/automatica-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "automatica",
+      "organizerSearch": "Messe München GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -11328,6 +11390,16 @@ window.Expo064 = {
       "description": "Организатор международных выставок индустрии деловых мероприятий IMEX.",
       "sources": [
         "https://frankfurt.imexevents.com/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "messe-muenchen",
+      "name": "Messe München GmbH",
+      "website": "https://messe-muenchen.de/en/",
+      "description": "Messe München GmbH — выставочный оператор в Мюнхене, Германия.",
+      "sources": [
+        "https://messe-muenchen.de/en/"
       ],
       "checkedAt": "2026-12-20"
     }
