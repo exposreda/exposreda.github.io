@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:interauto-mechanica-2027@exposreda.ru
+DTSTAMP:20261220T090000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270827
+SUMMARY:ИнтерАвтоМеханика 2027
+LOCATION:Москва\, Крокус Экспо
+URL:https://exposreda.ru/exhibitions/interauto-mechanica-2027/
+END:VEVENT
+END:VCALENDAR
