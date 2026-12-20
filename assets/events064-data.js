@@ -10418,6 +10418,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "ctt-expo-2027",
+      "title": "CTT Expo 2027",
+      "start": "2027-05-25",
+      "end": "2027-05-28",
+      "topic": "Строительная техника и технологии",
+      "url": "https://ctt-expo.ru/",
+      "summary": "Международная выставка строительной техники и технологий.",
+      "description": [
+        "Международная выставка строительной техники и технологий.",
+        "Экспозиция посвящена дорожно-строительной технике, экскаваторам, погрузчикам, оборудованию и комплектующим.",
+        "Выставка представляет интерес для строительных компаний, подрядчиков, поставщиков техники и специалистов по эксплуатации."
+      ],
+      "themes": [
+        "Строительная техника",
+        "Дорожное строительство",
+        "Комплектующие"
+      ],
+      "audience": "Строительные компании, подрядчики и закупщики.",
+      "focus": "Сравните технику по производительности, стоимости эксплуатации и доступности сервисного обслуживания.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международная выставка строительной техники и технологий.",
+      "practical": "",
+      "organizerIds": [
+        "sigma-expo-group"
+      ],
+      "organizerContact": "https://ctt-expo.ru/",
+      "registration": "https://ctt-expo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Московская область, Красногорск, Международная улица, 18",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://ctt-expo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/ctt-expo-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/ctt-expo-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "ctt-expo",
+      "organizerSearch": "Сигма Экспо Груп",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
