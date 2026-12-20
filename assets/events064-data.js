@@ -9290,6 +9290,72 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "zooexpo-ufa-2027",
+      "title": "ЗооЭкспо Уфа 2027",
+      "start": "2027-08-20",
+      "end": "2027-08-22",
+      "topic": "Зооиндустрия и ветеринария",
+      "url": "https://bvkexpo.ru/zooekspoufa",
+      "summary": "Специализированная выставка зооиндустрии и ветеринарии.",
+      "description": [
+        "Выставка объединяет поставщиков товаров и услуг для домашних животных, специалистов ветеринарии и владельцев животных.",
+        "Тематика включает корма, средства ухода, ветеринарное оборудование и аксессуары. Посетители могут познакомиться с ассортиментом и сравнить предложения производителей.",
+        "Условия участия и программу уточняйте на официальном сайте организатора."
+      ],
+      "themes": [
+        "Корма и питание",
+        "Ветеринария",
+        "Товары и услуги для животных"
+      ],
+      "audience": "Специалисты зооиндустрии, ветеринары и владельцы животных.",
+      "focus": "Рекомендация редакции: сравните ассортимент, условия поставок и возможности сотрудничества.",
+      "country": "Россия",
+      "city": "Уфа",
+      "venue": "ВК «Уфа Экспо»",
+      "venueId": "ufa-expo",
+      "desc": "Специализированная выставка зооиндустрии и ветеринарии.",
+      "practical": "",
+      "organizerIds": [
+        "bashkir-exhibition-company"
+      ],
+      "organizerContact": "https://bvkexpo.ru/",
+      "registration": "https://bvkexpo.ru/zooekspoufa",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Yekaterinburg",
+      "address": "Уфа, улица Менделеева, 158",
+      "venueUrl": "https://bvkexpo.ru/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://bvkexpo.ru/zooekspoufa"
+        },
+        {
+          "name": "Башкирская выставочная компания",
+          "url": "https://bvkexpo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/zooexpo-ufa-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/zooexpo-ufa-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "zooexpo-ufa",
+      "organizerSearch": "Башкирская выставочная компания",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -9934,6 +10000,17 @@ window.Expo064 = {
       "sources": [
         "https://divcom.net.au/",
         "https://foodtechsydney.com.au/"
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "bashkir-exhibition-company",
+      "name": "Башкирская выставочная компания",
+      "website": "https://bvkexpo.ru/",
+      "description": "Башкирская выставочная компания — организатор выставочных мероприятий в Уфе.",
+      "sources": [
+        "https://bvkexpo.ru/",
+        "https://bvkexpo.ru/zooekspoufa"
       ],
       "checkedAt": "2026-12-20"
     }
