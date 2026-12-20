@@ -9416,6 +9416,67 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "itap-2027",
+      "title": "Industrial Transformation ASIA-PACIFIC 2027",
+      "start": "2027-07-20",
+      "end": "2027-07-22",
+      "topic": "Промышленная автоматизация и цифровизация",
+      "url": "https://www.industrial-transformation.com/",
+      "summary": "Международная выставка промышленной трансформации и технологий Индустрии 4.0.",
+      "description": [
+        "ITAP посвящена цифровизации производства, промышленной автоматизации и робототехнике.",
+        "Выставка проходит совместно с CeMAT Southeast Asia. Посетители могут изучить решения для производства и складской логистики."
+      ],
+      "themes": [
+        "Индустрия 4.0",
+        "Робототехника",
+        "Промышленный интернет вещей"
+      ],
+      "audience": "Руководители производств, инженеры и поставщики технологий.",
+      "focus": "Сравните решения по интеграции, масштабируемости и эффективности производства.",
+      "country": "Сингапур",
+      "city": "Сингапур",
+      "venue": "Marina Bay Sands",
+      "venueId": "marina-bay-sands",
+      "desc": "Международная выставка промышленной трансформации и технологий Индустрии 4.0.",
+      "practical": "",
+      "organizerIds": [
+        "deutsche-messe"
+      ],
+      "organizerContact": "https://www.industrial-transformation.com/",
+      "registration": "https://www.industrial-transformation.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Singapore",
+      "address": "10 Bayfront Avenue, Singapore",
+      "venueUrl": "https://www.marinabaysands.com/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.industrial-transformation.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/itap-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/itap-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "itap",
+      "organizerSearch": "Hannover Fairs Asia-Pacific Deutsche Messe",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
