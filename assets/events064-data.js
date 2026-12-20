@@ -11171,6 +11171,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "aplusa-2027",
+      "title": "A+A 2027",
+      "start": "2027-10-19",
+      "end": "2027-10-22",
+      "topic": "Охрана труда",
+      "url": "https://www.aplusa-online.com/",
+      "summary": "Международная выставка охраны труда и промышленной безопасности.",
+      "description": [
+        "Международная выставка охраны труда и промышленной безопасности.",
+        "Экспозиция охватывает средства индивидуальной защиты, спецодежду, оборудование для безопасности рабочих мест и технологии профилактики производственных рисков.",
+        "Выставка ориентирована на специалистов по охране труда, производителей защитного оборудования и промышленные предприятия."
+      ],
+      "themes": [
+        "Средства индивидуальной защиты",
+        "Спецодежда",
+        "Промышленная безопасность"
+      ],
+      "audience": "Специалисты по охране труда и промышленные предприятия.",
+      "focus": "Изучите решения для защиты работников и повышения безопасности производственных процессов.",
+      "country": "Германия",
+      "city": "Дюссельдорф",
+      "venue": "Messe Düsseldorf",
+      "venueId": "messe-duesseldorf",
+      "desc": "Международная выставка охраны труда и промышленной безопасности.",
+      "practical": "",
+      "organizerIds": [
+        "messe-duesseldorf"
+      ],
+      "organizerContact": "https://www.aplusa-online.com/",
+      "registration": "https://www.aplusa-online.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Условия профессионального посещения и регистрации уточняйте на официальном сайте.",
+      "timezone": "Europe/Berlin",
+      "address": "Stockumer Kirchstraße 61, Düsseldorf",
+      "venueUrl": "https://www.messe-duesseldorf.de/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.aplusa-online.com/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/aplusa-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/aplusa-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "aplusa",
+      "organizerSearch": "Messe Düsseldorf GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
