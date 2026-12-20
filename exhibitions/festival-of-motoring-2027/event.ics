@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:festival-of-motoring-2027@exposreda.ru
+DTSTAMP:20261220T110000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festival of Motoring 2027
+LOCATION:Kyalami Grand Prix Circuit
+URL:https://exposreda.ru/exhibitions/festival-of-motoring-2027/
+END:VEVENT
+END:VCALENDAR
