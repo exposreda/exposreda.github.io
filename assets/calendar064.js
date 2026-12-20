@@ -282,7 +282,37 @@
     root.append(element('p', explanation, 'muted'));
     const rows = pool.filter(event => app.matches(event, state)).sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title, 'ru'));
     if (!rows.length) root.append(element('p', personal && !ids.length ? 'Пока нет сохранённых выставок. Добавляйте их с помощью сердечка.' : state.rec === '1' ? 'Нет выставок с подтверждённой поддержкой РЭЦ для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : state.archive === '1' ? 'В архиве нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : 'Нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.'));
-    for (const event of rows) root.append(app.eventCard(event));
+    const pageSize = 10;
+    const pages = Math.max(1, Math.ceil(rows.length / pageSize));
+    const requested = Number(params.get('eventPage') || 1);
+    const page = personal ? 1 : Math.min(pages, Math.max(1, Number.isSafeInteger(requested) ? requested : 1));
+    const visible = personal ? rows : rows.slice((page-1)*pageSize,page*pageSize);
+    const listStart = element('div');
+    listStart.id = 'calendar-results-start';
+    root.append(listStart);
+    for (const event of visible) root.append(app.eventCard(event));
+    if (!personal && pages > 1) {
+      const nav = element('nav','','calendar-pagination064');
+      nav.setAttribute('aria-label','Страницы афиши');
+      nav.style.cssText='display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:20px 0';
+      const jump = target => {
+        updateState(state,{eventPage:target>1?String(target):''},false);
+        requestAnimationFrame(()=>document.getElementById('calendar-results-start')?.scrollIntoView({block:'start'}));
+      };
+      const add = (label,target,disabled=false,current=false) => {
+        const b=element('button',label);
+        b.type='button'; b.disabled=disabled;
+        if(current){b.classList.add('active');b.setAttribute('aria-current','page');}
+        b.addEventListener('click',()=>jump(target));nav.append(b);
+      };
+      add('‹ Назад',page-1,page===1);
+      for(let i=1;i<=pages;i++){
+        if(i===1||i===pages||Math.abs(i-page)<=1)add(String(i),i,i===page,i===page);
+        else if(i===page-2||i===page+2)nav.append(element('span','…'));
+      }
+      add('Далее ›',page+1,page===pages);
+      root.append(element('p','Показано '+((page-1)*pageSize+1)+'–'+Math.min(page*pageSize,rows.length)+' из '+rows.length,'muted'),nav);
+    }
     return root;
   };
 })();
