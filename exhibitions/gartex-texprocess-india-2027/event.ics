@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:gartex-texprocess-india-2027@exposreda.ru
+DTSTAMP:20261220T101600Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270808
+SUMMARY:Gartex Texprocess India 2027
+LOCATION:Bharat Mandapam
+URL:https://exposreda.ru/exhibitions/gartex-texprocess-india-2027/
+END:VEVENT
+END:VCALENDAR
