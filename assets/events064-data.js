@@ -12226,6 +12226,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "vgosti-2027",
+      "title": "ВГОСТИ 2027",
+      "start": "2027-12-01",
+      "end": "2027-12-03",
+      "topic": "HoReCa",
+      "url": "https://www.prod-week.ru/",
+      "summary": "Выставка индустрии гостеприимства, ресторанного и гостиничного бизнеса.",
+      "description": [
+        "Выставка индустрии гостеприимства, ресторанного и гостиничного бизнеса.",
+        "Тематика включает профессиональное кухонное оборудование, сервировку, оснащение гостиниц и решения для предприятий общественного питания.",
+        "Посещение полезно владельцам ресторанов и гостиниц, управляющим, закупщикам и поставщикам оборудования. Программу и условия посещения уточняйте у организатора."
+      ],
+      "themes": [
+        "Гостиничный бизнес",
+        "Ресторанный бизнес",
+        "Оборудование"
+      ],
+      "audience": "Специалисты HoReCa",
+      "focus": "Оснащение ресторанов и гостиниц",
+      "country": "Россия",
+      "city": "Новосибирск",
+      "venue": "МВК «Новосибирск Экспоцентр»",
+      "venueId": "novosibirsk-expocentre",
+      "desc": "Выставка индустрии гостеприимства, ресторанного и гостиничного бизнеса.",
+      "practical": "",
+      "organizerIds": [
+        "expoevents"
+      ],
+      "organizerContact": "https://www.prod-week.ru/",
+      "registration": "https://www.prod-week.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Novosibirsk",
+      "address": "Новосибирск, ул. Станционная, 104",
+      "venueUrl": "https://www.prod-week.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.prod-week.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/vgosti-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/vgosti-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "vgosti",
+      "organizerSearch": "ООО «ЭкспоИвентс»",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
