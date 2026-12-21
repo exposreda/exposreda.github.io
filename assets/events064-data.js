@@ -11419,6 +11419,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "khimia-2027",
+      "title": "Химия-2027",
+      "start": "2027-11-08",
+      "end": "2027-11-11",
+      "topic": "Химическая промышленность",
+      "url": "https://www.chemistry-expo.ru/",
+      "summary": "Международная выставка химической промышленности и науки.",
+      "description": [
+        "Международная выставка химической промышленности и науки.",
+        "Экспозиция посвящена химическому сырью, оборудованию, лабораторным технологиям и промышленным процессам.",
+        "Выставка ориентирована на производителей химической продукции, инженеров, исследователей и поставщиков оборудования."
+      ],
+      "themes": [
+        "Химическое сырьё",
+        "Оборудование",
+        "Лабораторные технологии"
+      ],
+      "audience": "Выставка ориентирована на производителей химической продукции, инженеров, исследователей и поставщиков оборудования.",
+      "focus": "Изучите технологии химического производства и лабораторного контроля.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "Тимирязев Центр",
+      "venueId": "timiryazev",
+      "desc": "Международная выставка химической промышленности и науки.",
+      "practical": "",
+      "organizerIds": [
+        "expocentr"
+      ],
+      "organizerContact": "https://www.chemistry-expo.ru/",
+      "registration": "https://www.chemistry-expo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "",
+      "venueUrl": "",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.chemistry-expo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/khimia-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/khimia-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "khimia",
+      "organizerSearch": "АО «ЭКСПОЦЕНТР»",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
