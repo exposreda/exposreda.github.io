@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+BEGIN:VEVENT
+UID:healthy-lifestyle-2027@exposreda.ru
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+SUMMARY:Здоровый образ жизни-2027
+LOCATION:МВЦ Крокус Экспо
+URL:https://exposreda.ru/exhibitions/healthy-lifestyle-2027/
+END:VEVENT
+END:VCALENDAR
