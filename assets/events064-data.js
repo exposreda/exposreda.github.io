@@ -11791,6 +11791,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "zdravookhranenie-2027",
+      "title": "Здравоохранение-2027",
+      "start": "2027-12-06",
+      "end": "2027-12-09",
+      "topic": "Здравоохранение",
+      "url": "https://www.zdravo-expo.ru/",
+      "summary": "Международная выставка медицинского оборудования, изделий и расходных материалов.",
+      "description": [
+        "Международная выставка медицинского оборудования, изделий и расходных материалов.",
+        "Экспозиция посвящена диагностическому, хирургическому и лабораторному оборудованию, медицинским изделиям и расходным материалам.",
+        "Выставка ориентирована на врачей, руководителей медицинских учреждений, производителей и поставщиков медицинской техники."
+      ],
+      "themes": [
+        "Диагностика",
+        "Хирургия",
+        "Медицинские изделия"
+      ],
+      "audience": "Выставка ориентирована на врачей, руководителей медицинских учреждений, производителей и поставщиков медицинской техники.",
+      "focus": "Сравните решения для оснащения медицинских учреждений.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международная выставка медицинского оборудования, изделий и расходных материалов.",
+      "practical": "",
+      "organizerIds": [
+        "expocentr"
+      ],
+      "organizerContact": "https://www.zdravo-expo.ru/",
+      "registration": "https://www.zdravo-expo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, 18, 20",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.zdravo-expo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/zdravookhranenie-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/zdravookhranenie-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "zdravookhranenie",
+      "organizerSearch": "АО «ЭКСПОЦЕНТР»",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
