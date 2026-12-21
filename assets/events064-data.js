@@ -11543,6 +11543,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "mitex-2027",
+      "title": "MITEX 2027",
+      "start": "2027-11-09",
+      "end": "2027-11-12",
+      "topic": "Инструмент и оборудование",
+      "url": "https://www.mitexpo.ru/",
+      "summary": "Международная выставка инструмента, оборудования и технологий.",
+      "description": [
+        "Международная выставка инструмента, оборудования и технологий.",
+        "Экспозиция посвящена ручному и электроинструменту, оснастке, измерительным приборам и оборудованию.",
+        "Выставка ориентирована на производителей, поставщиков инструмента, промышленные предприятия и специалистов строительства."
+      ],
+      "themes": [
+        "Электроинструмент",
+        "Оснастка",
+        "Измерительные приборы"
+      ],
+      "audience": "Выставка ориентирована на производителей, поставщиков инструмента, промышленные предприятия и специалистов строительства.",
+      "focus": "Сравните профессиональный инструмент, оснастку и технологии обработки материалов.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международная выставка инструмента, оборудования и технологий.",
+      "practical": "",
+      "organizerIds": [
+        "euroexpo-comm"
+      ],
+      "organizerContact": "https://www.mitexpo.ru/",
+      "registration": "https://www.mitexpo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, 18, 20",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.mitexpo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/mitex-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/mitex-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "mitex",
+      "organizerSearch": "ЕВРОЭКСПО-КОММ",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
