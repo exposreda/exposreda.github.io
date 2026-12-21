@@ -11667,6 +11667,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "cleanexpo-moscow-2027",
+      "title": "CleanExpo Moscow 2027",
+      "start": "2027-11-16",
+      "end": "2027-11-18",
+      "topic": "Клининг",
+      "url": "https://cleanexpo-moscow.ru/",
+      "summary": "Международная выставка индустрии чистоты.",
+      "description": [
+        "Международная выставка индустрии чистоты.",
+        "Экспозиция посвящена профессиональному клинингу, уборочной технике, моющим средствам и оборудованию для химчисток и прачечных.",
+        "Выставка ориентирована на клининговые компании, специалистов эксплуатации зданий и поставщиков оборудования."
+      ],
+      "themes": [
+        "Уборочная техника",
+        "Профессиональная химия",
+        "Прачечные и химчистки"
+      ],
+      "audience": "Выставка ориентирована на клининговые компании, специалистов эксплуатации зданий и поставщиков оборудования.",
+      "focus": "Сравните технологии профессиональной уборки и обслуживания объектов.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международная выставка индустрии чистоты.",
+      "practical": "",
+      "organizerIds": [
+        "mvk"
+      ],
+      "organizerContact": "https://cleanexpo-moscow.ru/",
+      "registration": "https://cleanexpo-moscow.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, 18, 20",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://cleanexpo-moscow.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/cleanexpo-moscow-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/cleanexpo-moscow-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "cleanexpo-moscow",
+      "organizerSearch": "МВК",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
