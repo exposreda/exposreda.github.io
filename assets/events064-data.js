@@ -11605,6 +11605,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "biot-2027",
+      "title": "БИОТ 2027",
+      "start": "2027-11-16",
+      "end": "2027-11-18",
+      "topic": "Охрана труда",
+      "url": "https://biot-expo.ru/",
+      "summary": "Международная выставка-форум «Безопасность и охрана труда».",
+      "description": [
+        "Международная выставка-форум «Безопасность и охрана труда».",
+        "Экспозиция посвящена средствам индивидуальной защиты, специальной одежде, промышленной безопасности и технологиям охраны труда.",
+        "Выставка ориентирована на специалистов по охране труда, работодателей и производителей средств защиты."
+      ],
+      "themes": [
+        "Средства индивидуальной защиты",
+        "Спецодежда",
+        "Промышленная безопасность"
+      ],
+      "audience": "Выставка ориентирована на специалистов по охране труда, работодателей и производителей средств защиты.",
+      "focus": "Сравните решения для защиты работников и повышения безопасности производства.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международная выставка-форум «Безопасность и охрана труда».",
+      "practical": "",
+      "organizerIds": [
+        "asiz"
+      ],
+      "organizerContact": "https://biot-expo.ru/",
+      "registration": "https://biot-expo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, 18, 20",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://biot-expo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/biot-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/biot-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "biot",
+      "organizerSearch": "Ассоциация «СИЗ»",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -12492,6 +12554,16 @@ window.Expo064 = {
       "description": "Организатор выставки UtiliCon.",
       "sources": [
         "https://utilicon.ru/"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "asiz",
+      "name": "Ассоциация «СИЗ»",
+      "website": "https://asiz.ru/",
+      "description": "Профессиональное объединение в сфере средств индивидуальной защиты и охраны труда.",
+      "sources": [
+        "https://biot-expo.ru/"
       ],
       "checkedAt": "2026-12-21"
     }
