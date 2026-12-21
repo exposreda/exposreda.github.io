@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+BEGIN:VEVENT
+UID:agro-siberia-2027@exposreda.ru
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271204
+SUMMARY:Агропромышленный форум Сибири 2027
+LOCATION:Красноярск, МВДЦ Сибирь
+URL:https://exposreda.ru/exhibitions/agro-siberia-2027/
+END:VEVENT
+END:VCALENDAR
