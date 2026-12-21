@@ -11481,6 +11481,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "utilicon-2027",
+      "title": "UtiliCon 2027",
+      "start": "2027-11-09",
+      "end": "2027-11-12",
+      "topic": "ЖКХ и благоустройство",
+      "url": "https://utilicon.ru/",
+      "summary": "Международная выставка жилищно-коммунального хозяйства и городской инфраструктуры.",
+      "description": [
+        "Международная выставка жилищно-коммунального хозяйства и городской инфраструктуры.",
+        "Экспозиция посвящена коммунальной технике, оборудованию для содержания городских территорий, благоустройству и инженерным решениям.",
+        "Выставка ориентирована на управляющие компании, муниципальные службы, подрядчиков и поставщиков оборудования."
+      ],
+      "themes": [
+        "Коммунальная техника",
+        "Благоустройство",
+        "Инженерные системы"
+      ],
+      "audience": "Выставка ориентирована на управляющие компании, муниципальные службы, подрядчиков и поставщиков оборудования.",
+      "focus": "Сравните решения для содержания городской инфраструктуры и благоустройства.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международная выставка жилищно-коммунального хозяйства и городской инфраструктуры.",
+      "practical": "",
+      "organizerIds": [
+        "euroexpo-comm"
+      ],
+      "organizerContact": "https://utilicon.ru/",
+      "registration": "https://utilicon.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, 18, 20",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://utilicon.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/utilicon-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/utilicon-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "utilicon",
+      "organizerSearch": "ЕВРОЭКСПО-КОММ",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -12358,6 +12420,16 @@ window.Expo064 = {
       "description": "Организатор профессиональных выставок сельского хозяйства.",
       "sources": [
         "https://www.agritechnica.com/en/"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "euroexpo-comm",
+      "name": "ЕВРОЭКСПО-КОММ",
+      "website": "https://utilicon.ru/",
+      "description": "Организатор выставки UtiliCon.",
+      "sources": [
+        "https://utilicon.ru/"
       ],
       "checkedAt": "2026-12-21"
     }
