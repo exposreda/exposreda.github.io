@@ -12597,6 +12597,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "smart-city-home-2027",
+      "title": "SMART CITY & HOME 2027",
+      "start": "2027-09-21",
+      "end": "2027-09-23",
+      "topic": "Автоматизация зданий",
+      "url": "https://smartcityhome.ru/",
+      "summary": "Международная выставка технологий умного города и умного дома.",
+      "description": [
+        "Международная выставка технологий умного города и умного дома.",
+        "Экспозиция посвящена автоматизации зданий, интеллектуальным системам управления, датчикам, системам безопасности и цифровым решениям для городской инфраструктуры.",
+        "Выставка представляет интерес для проектировщиков, интеграторов, девелоперов, производителей оборудования и специалистов по эксплуатации зданий. Актуальные условия посещения и программу уточняйте у организатора."
+      ],
+      "themes": [
+        "Умный город",
+        "Умный дом",
+        "Автоматизация зданий"
+      ],
+      "audience": "Выставка представляет интерес для проектировщиков, интеграторов, девелоперов, производителей оборудования и специалистов по эксплуатации зданий. Актуальные условия посещения и программу уточняйте у организатора.",
+      "focus": "Сравните совместимость систем, возможности интеграции, энергоэффективность и условия технической поддержки.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "ВДНХ",
+      "venueId": "vdnh",
+      "desc": "Международная выставка технологий умного города и умного дома.",
+      "practical": "",
+      "organizerIds": [
+        "gefera-media"
+      ],
+      "organizerContact": "https://smartcityhome.ru/",
+      "registration": "https://smartcityhome.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Москва, проспект Мира, 119",
+      "venueUrl": "https://expo.vdnh.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://smartcityhome.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/smart-city-home-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/smart-city-home-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "smart-city-home",
+      "organizerSearch": "Gefera Media",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
