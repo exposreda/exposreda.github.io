@@ -11729,6 +11729,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "healthcare-2027",
+      "title": "Российская неделя здравоохранения 2027",
+      "start": "2027-12-06",
+      "end": "2027-12-09",
+      "topic": "Здравоохранение",
+      "url": "https://www.zdravo-expo.ru/",
+      "summary": "Международный научно-практический форум в сфере здравоохранения.",
+      "description": [
+        "Международный научно-практический форум в сфере здравоохранения.",
+        "Форум объединяет выставочные направления медицинского оборудования, реабилитации, профилактики и медицинского туризма.",
+        "Мероприятие ориентировано на медицинских специалистов, руководителей учреждений и поставщиков медицинских технологий."
+      ],
+      "themes": [
+        "Медицинское оборудование",
+        "Реабилитация",
+        "Медицинский туризм"
+      ],
+      "audience": "Мероприятие ориентировано на медицинских специалистов, руководителей учреждений и поставщиков медицинских технологий.",
+      "focus": "Изучите новые решения для диагностики, лечения и организации медицинской помощи.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международный научно-практический форум в сфере здравоохранения.",
+      "practical": "",
+      "organizerIds": [
+        "expocentr"
+      ],
+      "organizerContact": "https://www.zdravo-expo.ru/",
+      "registration": "https://www.zdravo-expo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, 18, 20",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.zdravo-expo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/healthcare-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/healthcare-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "healthcare",
+      "organizerSearch": "АО «ЭКСПОЦЕНТР»",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
