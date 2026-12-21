@@ -11853,6 +11853,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "healthy-lifestyle-2027",
+      "title": "Здоровый образ жизни-2027",
+      "start": "2027-12-06",
+      "end": "2027-12-09",
+      "topic": "Здравоохранение",
+      "url": "https://www.zdravo-expo.ru/",
+      "summary": "Международная выставка средств реабилитации, профилактики и оздоровительных технологий.",
+      "description": [
+        "Международная выставка средств реабилитации, профилактики и оздоровительных технологий.",
+        "Экспозиция посвящена восстановительной медицине, физиотерапии, реабилитационному оборудованию и профилактике заболеваний.",
+        "Выставка ориентирована на специалистов медицинских и реабилитационных учреждений, производителей и поставщиков оборудования."
+      ],
+      "themes": [
+        "Реабилитация",
+        "Физиотерапия",
+        "Профилактика"
+      ],
+      "audience": "Выставка ориентирована на специалистов медицинских и реабилитационных учреждений, производителей и поставщиков оборудования.",
+      "focus": "Изучите решения для восстановления здоровья и профилактики.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международная выставка средств реабилитации, профилактики и оздоровительных технологий.",
+      "practical": "",
+      "organizerIds": [
+        "expocentr"
+      ],
+      "organizerContact": "https://www.zdravo-expo.ru/",
+      "registration": "https://www.zdravo-expo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, 18, 20",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.zdravo-expo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/healthy-lifestyle-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/healthy-lifestyle-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "healthy-lifestyle",
+      "organizerSearch": "АО «ЭКСПОЦЕНТР»",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
