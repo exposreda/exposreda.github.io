@@ -12039,6 +12039,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "agro-siberia-2027",
+      "title": "Агропромышленный форум Сибири 2027",
+      "start": "2027-12-01",
+      "end": "2027-12-03",
+      "topic": "АПК",
+      "url": "https://krasfair.ru/",
+      "summary": "Специализированная выставка и деловой форум для агропромышленного комплекса.",
+      "description": [
+        "Форум объединяет производителей сельскохозяйственной техники и специалистов агропромышленного комплекса.",
+        "Тематика включает растениеводство, животноводство, оборудование и технологии для сельского хозяйства.",
+        "Условия участия и программу уточняйте на официальном сайте организатора."
+      ],
+      "themes": [
+        "Сельхозтехника",
+        "Растениеводство",
+        "Животноводство"
+      ],
+      "audience": "Специалисты АПК и поставщики оборудования.",
+      "focus": "Сравните технологии и оборудование для сельскохозяйственных предприятий.",
+      "country": "Россия",
+      "city": "Красноярск",
+      "venue": "МВДЦ «Сибирь»",
+      "venueId": "siberia-krasnoyarsk",
+      "desc": "Специализированная выставка и деловой форум для агропромышленного комплекса.",
+      "practical": "",
+      "organizerIds": [
+        "krasnoyarsk-fair"
+      ],
+      "organizerContact": "https://krasfair.ru/",
+      "registration": "https://krasfair.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Krasnoyarsk",
+      "address": "Красноярск, ул. Авиаторов, 19",
+      "venueUrl": "https://krasfair.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Красноярская ярмарка",
+          "url": "https://krasfair.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/agro-siberia-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/agro-siberia-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "agro-siberia",
+      "organizerSearch": "Красноярская ярмарка",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -12938,6 +13000,16 @@ window.Expo064 = {
         "https://biot-expo.ru/"
       ],
       "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "krasnoyarsk-fair",
+      "name": "Красноярская ярмарка",
+      "website": "https://krasfair.ru/",
+      "description": "Организатор выставочных мероприятий в Красноярске.",
+      "sources": [
+        "https://krasfair.ru/"
+      ],
+      "checkedAt": "2026-12-21"
     }
   ],
   "venues": [
@@ -13280,6 +13352,15 @@ window.Expo064 = {
       "address": "Messepiazza 1, 70629 Stuttgart",
       "url": "https://www.messe-stuttgart.de/en/",
       "timezone": "Europe/Berlin"
+    },
+    {
+      "id": "siberia-krasnoyarsk",
+      "name": "МВДЦ «Сибирь»",
+      "city": "Красноярск",
+      "country": "Россия",
+      "address": "Красноярск, ул. Авиаторов, 19",
+      "url": "https://krasfair.ru/",
+      "timezone": "Asia/Krasnoyarsk"
     }
   ]
 };
