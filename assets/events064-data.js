@@ -11357,6 +11357,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "agritechnica-2027",
+      "title": "AGRITECHNICA 2027",
+      "start": "2027-11-14",
+      "end": "2027-11-20",
+      "topic": "Сельскохозяйственная техника",
+      "url": "https://www.agritechnica.com/en/",
+      "summary": "Международная выставка сельскохозяйственной техники.",
+      "description": [
+        "Международная выставка сельскохозяйственной техники.",
+        "Экспозиция охватывает тракторы, комбайны, почвообрабатывающую технику, системы точного земледелия и автоматизации.",
+        "Выставка ориентирована на сельхозпроизводителей, инженеров, дилеров и производителей оборудования."
+      ],
+      "themes": [
+        "Сельхозтехника",
+        "Точное земледелие",
+        "Автоматизация"
+      ],
+      "audience": "Сельхозпроизводители, инженеры и дилеры.",
+      "focus": "Сравните решения для механизации и цифровизации сельского хозяйства.",
+      "country": "Германия",
+      "city": "Ганновер",
+      "venue": "Messegelände Hannover",
+      "venueId": "messe-hannover",
+      "desc": "Международная выставка сельскохозяйственной техники.",
+      "practical": "",
+      "organizerIds": [
+        "dlg"
+      ],
+      "organizerContact": "https://www.agritechnica.com/en/",
+      "registration": "https://www.agritechnica.com/en/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Berlin",
+      "address": "Messegelände, 30521 Hannover",
+      "venueUrl": "https://www.hannovermesse.de/de/services/anreise/",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.agritechnica.com/en/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/agritechnica-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/agritechnica-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "agritechnica",
+      "organizerSearch": "DLG Service GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -12226,6 +12288,16 @@ window.Expo064 = {
         "https://sps.mesago.com/"
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "dlg",
+      "name": "DLG Service GmbH",
+      "website": "https://www.dlg.org/en/",
+      "description": "Организатор профессиональных выставок сельского хозяйства.",
+      "sources": [
+        "https://www.agritechnica.com/en/"
+      ],
+      "checkedAt": "2026-12-21"
     }
   ],
   "venues": [
