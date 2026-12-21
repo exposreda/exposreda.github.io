@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+BEGIN:VEVENT
+UID:russian-industrialist-2027@exposreda.ru
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:Российский промышленник — 2027
+LOCATION:КВЦ Экспофорум\, Санкт-Петербург
+URL:https://exposreda.ru/exhibitions/russian-industrialist-2027/
+END:VEVENT
+END:VCALENDAR
