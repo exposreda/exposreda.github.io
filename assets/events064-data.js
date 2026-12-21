@@ -12535,6 +12535,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "interlight-2027",
+      "title": "Interlight 2027",
+      "start": "2027-09-21",
+      "end": "2027-09-23",
+      "topic": "Светотехника",
+      "url": "https://interlight-building.ru/",
+      "summary": "Международная выставка освещения, светотехники и электротехники.",
+      "description": [
+        "Международная выставка освещения, светотехники и электротехники.",
+        "Экспозиция охватывает техническое, декоративное, архитектурное, наружное и праздничное освещение, компоненты и электротехнику.",
+        "Выставка объединяет производителей, архитекторов, светодизайнеров, проектировщиков, девелоперов и профессиональных закупщиков. Деловая программа предусматривает обсуждение отраслевых технологий и практических решений."
+      ],
+      "themes": [
+        "Освещение",
+        "Светотехника",
+        "Электротехника"
+      ],
+      "audience": "Выставка объединяет производителей, архитекторов, светодизайнеров, проектировщиков, девелоперов и профессиональных закупщиков. Деловая программа предусматривает обсуждение отраслевых технологий и практических решений.",
+      "focus": "Сравните светотехнические характеристики, энергоэффективность, способы управления освещением и условия поставок.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "ВДНХ",
+      "venueId": "vdnh",
+      "desc": "Международная выставка освещения, светотехники и электротехники.",
+      "practical": "",
+      "organizerIds": [
+        "gefera-media"
+      ],
+      "organizerContact": "https://interlight-building.ru/contacts/",
+      "registration": "https://interlight-building.ru/visit/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Москва, проспект Мира, 119",
+      "venueUrl": "https://expo.vdnh.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://interlight-building.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/interlight-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/interlight-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "interlight",
+      "organizerSearch": "Gefera Media",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
@@ -13452,6 +13514,16 @@ window.Expo064 = {
       "description": "Организатор выставок в Новосибирске. ИНН 5433953154.",
       "sources": [
         "https://www.prod-week.ru/"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "gefera-media",
+      "name": "Gefera Media",
+      "website": "https://interlight-building.ru/",
+      "description": "Организатор международной выставки Interlight.",
+      "sources": [
+        "https://interlight-building.ru/"
       ],
       "checkedAt": "2026-12-21"
     }
