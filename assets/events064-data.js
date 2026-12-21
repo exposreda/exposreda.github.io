@@ -11915,6 +11915,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "medtravelexpo-2027",
+      "title": "MedTravelExpo 2027",
+      "start": "2027-12-06",
+      "end": "2027-12-09",
+      "topic": "Здравоохранение",
+      "url": "https://www.mte-expo.ru/",
+      "summary": "Международная выставка медицинского и оздоровительного туризма.",
+      "description": [
+        "Международная выставка медицинского и оздоровительного туризма.",
+        "Экспозиция посвящена медицинским клиникам, санаториям, курортам и услугам организации лечения и восстановления здоровья.",
+        "Выставка ориентирована на представителей медицинских учреждений, санаториев и туристической отрасли."
+      ],
+      "themes": [
+        "Медицинский туризм",
+        "Санатории",
+        "Оздоровительный туризм"
+      ],
+      "audience": "Выставка ориентирована на представителей медицинских учреждений, санаториев и туристической отрасли.",
+      "focus": "Изучите предложения медицинского и оздоровительного туризма.",
+      "country": "Россия",
+      "city": "Москва",
+      "venue": "МВЦ «Крокус Экспо»",
+      "venueId": "crocus-expo",
+      "desc": "Международная выставка медицинского и оздоровительного туризма.",
+      "practical": "",
+      "organizerIds": [
+        "expocentr"
+      ],
+      "organizerContact": "https://www.mte-expo.ru/",
+      "registration": "https://www.mte-expo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Europe/Moscow",
+      "address": "Красногорск, ул. Международная, 16, 18, 20",
+      "venueUrl": "https://www.crocus-expo.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.mte-expo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/medtravelexpo-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/medtravelexpo-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "medtravelexpo",
+      "organizerSearch": "АО «ЭКСПОЦЕНТР»",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
