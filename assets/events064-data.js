@@ -11977,6 +11977,68 @@ window.Expo064 = {
         "visitors": null,
         "exhibitionArea": null
       }
+    },
+    {
+      "id": "ufa-art-2027",
+      "title": "Уфа. Арт. Ремёсла. Сувениры — 2027",
+      "start": "2027-12-03",
+      "end": "2027-12-06",
+      "topic": "Народные промыслы",
+      "url": "https://bvkexpo.ru/",
+      "summary": "Выставка-фестиваль народных промыслов, авторских изделий и сувениров.",
+      "description": [
+        "Выставка объединяет мастеров декоративно-прикладного искусства и производителей сувениров.",
+        "Тематика включает керамику, резьбу по дереву, текстиль и изделия ручной работы.",
+        "Условия участия и программу уточняйте на официальном сайте организатора."
+      ],
+      "themes": [
+        "Керамика",
+        "Народные промыслы",
+        "Сувениры"
+      ],
+      "audience": "Мастера, производители сувениров и посетители.",
+      "focus": "Познакомьтесь с региональными ремёслами и авторскими изделиями.",
+      "country": "Россия",
+      "city": "Уфа",
+      "venue": "ВК «Уфа Экспо»",
+      "venueId": "ufa-expo",
+      "desc": "Выставка-фестиваль народных промыслов, авторских изделий и сувениров.",
+      "practical": "",
+      "organizerIds": [
+        "bashkir-exhibition-company"
+      ],
+      "organizerContact": "https://bvkexpo.ru/",
+      "registration": "https://bvkexpo.ru/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
+      "timezone": "Asia/Yekaterinburg",
+      "address": "Уфа, улица Менделеева, 158",
+      "venueUrl": "https://bvkexpo.ru/",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        {
+          "name": "Башкирская выставочная компания",
+          "url": "https://bvkexpo.ru/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/ufa-art-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/ufa-art-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "ufa-art",
+      "organizerSearch": "Башкирская выставочная компания",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null
+      }
     }
   ],
   "organizers": [
