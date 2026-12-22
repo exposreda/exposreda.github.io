@@ -12897,6 +12897,95 @@ window.Expo064 = {
         "exhibitionArea": null,
         "note": "Итоги 2026 года не подтверждены. Проверенные показатели 2025 года приведены в описании."
       }
+    },
+    {
+      "id": "beton-2027",
+      "title": "BETON — 2027",
+      "start": "2027-12-01",
+      "end": "2027-12-04",
+      "topic": "Бетон и строительные материалы",
+      "url": "https://betonfuarivekongresi.com/en/",
+      "summary": "Международная выставка бетона, цемента, нерудных материалов и строительных технологий.",
+      "description": [
+        "BETON 2027 состоится 1–4 декабря в Istanbul Expo Center в районе Ешилькёй. Выставка объединит производителей товарного бетона, цемента, заполнителей, строительных машин и оборудования. Проект организуют Турецкая ассоциация товарного бетона (THBB) и TG Expo.",
+        "Экспозиция включает бетонные заводы, автобетоносмесители, насосы, дробильно-сортировочное и строительное оборудование, опалубку, химические добавки и системы автоматизации. Мероприятие ориентировано на производителей строительных материалов, подрядчиков, инженеров, технологов и специалистов по закупкам.",
+        "Параллельный конгресс посвящён цифровизации производства, устойчивому развитию, свойствам и долговечности бетона, контролю качества, специальным бетонам и дорожному строительству. На 2027 год организаторы заявляют 18 000 м² экспозиции, более 195 экспонентов и свыше 20 000 специалистов. Это прогноз, а не фактические итоги.",
+        "Предыдущая выставка в ноябре 2025 года собрала более 15 000 посетителей из 71 страны. По сообщению организаторов, посещаемость выросла на 30% относительно предыдущего мероприятия."
+      ],
+      "themes": [
+        "Товарный бетон",
+        "Цемент и заполнители",
+        "Строительное оборудование",
+        "Автоматизация производства"
+      ],
+      "audience": "Производители строительных материалов, подрядчики, инженеры, технологи и закупщики.",
+      "focus": "Сопоставьте решения для производства бетона и переработки заполнителей, заранее изучите программу конгресса по качеству и автоматизации.",
+      "country": "Турция",
+      "city": "Стамбул",
+      "venue": "Istanbul Expo Center",
+      "venueId": "istanbul-expo-center",
+      "desc": "Международная выставка бетона, цемента, нерудных материалов и строительных технологий.",
+      "practical": "",
+      "organizerIds": [
+        "thbb",
+        "tg-expo"
+      ],
+      "organizerContact": "https://betonfuarivekongresi.com/en/contact-us-2/",
+      "registration": "https://betonfuarivekongresi.com/en/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Условия регистрации и расписание уточняйте на официальном сайте перед поездкой.",
+      "timezone": "Europe/Istanbul",
+      "address": "Стамбул, Ешилькёй, Istanbul Expo Center",
+      "venueUrl": "https://betonfuarivekongresi.com/en/transportation/",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        {
+          "name": "О выставке и планах на 2027 год",
+          "url": "https://betonfuarivekongresi.com/en/about/"
+        },
+        {
+          "name": "Тематика экспозиции",
+          "url": "https://betonfuarivekongresi.com/en/product-groups/"
+        },
+        {
+          "name": "Конгресс",
+          "url": "https://betonfuarivekongresi.com/en/about-the-congress/"
+        },
+        {
+          "name": "Итоги 2025 года",
+          "url": "https://betonfuarivekongresi.com/basin-bultenleri/"
+        },
+        {
+          "name": "Контакты",
+          "url": "https://betonfuarivekongresi.com/en/contact-us-2/"
+        },
+        {
+          "name": "Проезд",
+          "url": "https://betonfuarivekongresi.com/en/transportation/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/beton-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/beton-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "beton",
+      "organizerSearch": "THBB, TG Expo",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null,
+        "countries": 71,
+        "sourceUrl": "https://betonfuarivekongresi.com/basin-bultenleri/",
+        "checkedAt": "2026-12-22",
+        "note": "Более 15 000 посетителей; точное число не опубликовано в найденном пресс-релизе. Рост посещаемости 30%."
+      }
     }
   ],
   "organizers": [
@@ -13847,6 +13936,28 @@ window.Expo064 = {
         "https://plasteurasia.com/en/about-the-fair"
       ],
       "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "thbb",
+      "name": "THBB — Турецкая ассоциация товарного бетона",
+      "description": "Турецкое отраслевое объединение производителей товарного бетона, организующее выставку и конгресс BETON совместно с TG Expo.",
+      "website": "https://betonfuarivekongresi.com/en/contact-us-2/",
+      "sources": [
+        "https://betonfuarivekongresi.com/en/about/",
+        "https://betonfuarivekongresi.com/en/contact-us-2/"
+      ],
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "tg-expo",
+      "name": "TG Expo",
+      "description": "Выставочная компания, выступающая организатором международной выставки и конгресса BETON совместно с Турецкой ассоциацией товарного бетона (THBB).",
+      "website": "https://betonfuarivekongresi.com/en/contact-us-2/",
+      "sources": [
+        "https://betonfuarivekongresi.com/en/about/",
+        "https://betonfuarivekongresi.com/en/contact-us-2/"
+      ],
+      "checkedAt": "2026-12-22"
     }
   ],
   "venues": [
@@ -14206,6 +14317,15 @@ window.Expo064 = {
       "country": "Турция",
       "address": "Стамбул, Бююкчекмедже, Tüyap Fair and Congress Center",
       "url": "https://plasteurasia.com/en/about-the-fair",
+      "timezone": "Europe/Istanbul"
+    },
+    {
+      "id": "istanbul-expo-center",
+      "name": "Istanbul Expo Center",
+      "city": "Стамбул",
+      "country": "Турция",
+      "address": "Стамбул, Ешилькёй, Istanbul Expo Center",
+      "url": "https://betonfuarivekongresi.com/en/transportation/",
       "timezone": "Europe/Istanbul"
     }
   ]
