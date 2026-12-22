@@ -12820,6 +12820,83 @@ window.Expo064 = {
         "note": "Совместные показатели двух выставок; 766 онлайн-посетителей включены; Россия и 12 зарубежных стран.",
         "countries": 13
       }
+    },
+    {
+      "id": "plast-eurasia-2027",
+      "title": "Plast Eurasia İstanbul — 2027",
+      "start": "2027-12-01",
+      "end": "2027-12-04",
+      "topic": "Пластмассы и полимерные технологии",
+      "url": "https://plasteurasia.com/en",
+      "summary": "36-я международная выставка индустрии пластмасс.",
+      "description": [
+        "36-я международная выставка Plast Eurasia İstanbul состоится 1–4 декабря 2027 года в выставочном центре Tüyap в Стамбуле. Организатор Tüyap проводит мероприятие совместно с PAGEV — турецким фондом исследований, развития и образования в индустрии пластмасс.",
+        "Экспозиция объединяет производителей оборудования для переработки полимеров, поставщиков сырья, химических компонентов, оснастки и вспомогательных систем. Выставка ориентирована на технологов, инженеров, руководителей производств, закупщиков и дистрибьюторов. Здесь можно сопоставить технологические решения и найти потенциальных поставщиков для модернизации предприятий.",
+        "Для международных закупочных делегаций предусмотрена программа ознакомительных туров по экспозиции, демонстрационным зонам и тематическим разделам. С 1 по 3 декабря выставка открыта с 10:00 до 18:00, 4 декабря — до 17:00 по местному времени.",
+        "Последняя найденная подтверждённая статистика относится к 2025 году: 1 503 экспонента из 44 стран, 76 430 посетителей, 120 000 м² выставочной площади и 15 залов. Итоги 2026 года требуют отдельного подтверждения."
+      ],
+      "themes": [
+        "Полимерное сырьё",
+        "Оборудование для переработки пластмасс",
+        "Химические компоненты",
+        "Оснастка и вспомогательные системы"
+      ],
+      "audience": "Технологи, инженеры, руководители производств, закупщики и дистрибьюторы.",
+      "focus": "Составьте перечень требуемого оборудования и сырья, чтобы сравнить технические характеристики и условия поставок у нескольких экспонентов.",
+      "country": "Турция",
+      "city": "Стамбул",
+      "venue": "Tüyap Fair and Congress Center",
+      "venueId": "tuyap-istanbul",
+      "desc": "36-я международная выставка индустрии пластмасс.",
+      "practical": "",
+      "organizerIds": [
+        "tuyap"
+      ],
+      "organizerContact": "https://plasteurasia.com/en/about-the-fair",
+      "registration": "https://plasteurasia.com/en/e-ticket",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Онлайн-регистрация будет открыта организатором; актуальные условия уточняйте на официальном сайте.",
+      "timezone": "Europe/Istanbul",
+      "address": "Стамбул, Бююкчекмедже, Tüyap Fair and Congress Center",
+      "venueUrl": "https://plasteurasia.com/en/about-the-fair",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        {
+          "name": "О выставке",
+          "url": "https://plasteurasia.com/en/about-the-fair"
+        },
+        {
+          "name": "Даты, часы работы и площадка",
+          "url": "https://plasteurasia.com/en/exhibitor-faq"
+        },
+        {
+          "name": "Программа закупочных делегаций и статистика 2025",
+          "url": "https://plasteurasia.com/en/hosted-buyer-guided-tour"
+        },
+        {
+          "name": "Регистрация",
+          "url": "https://plasteurasia.com/en/e-ticket"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/plast-eurasia-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/plast-eurasia-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "plast-eurasia",
+      "organizerSearch": "Tüyap",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null,
+        "note": "Итоги 2026 года не подтверждены. Проверенные показатели 2025 года приведены в описании."
+      }
     }
   ],
   "organizers": [
@@ -13760,6 +13837,16 @@ window.Expo064 = {
         "https://www.flowers-expo.ru/about/contacts.html"
       ],
       "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "tuyap",
+      "name": "Tüyap",
+      "website": "https://tuyap.com.tr/",
+      "description": "Tüyap — турецкий организатор профессиональных выставок и конгрессов. В сотрудничестве с отраслевым фондом PAGEV компания проводит Plast Eurasia İstanbul, объединяющую производителей полимеров, оборудования и профессиональных покупателей.",
+      "sources": [
+        "https://plasteurasia.com/en/about-the-fair"
+      ],
+      "checkedAt": "2026-12-22"
     }
   ],
   "venues": [
@@ -14111,6 +14198,15 @@ window.Expo064 = {
       "address": "Красноярск, ул. Авиаторов, 19",
       "url": "https://krasfair.ru/",
       "timezone": "Asia/Krasnoyarsk"
+    },
+    {
+      "id": "tuyap-istanbul",
+      "name": "Tüyap Fair and Congress Center",
+      "city": "Стамбул",
+      "country": "Турция",
+      "address": "Стамбул, Бююкчекмедже, Tüyap Fair and Congress Center",
+      "url": "https://plasteurasia.com/en/about-the-fair",
+      "timezone": "Europe/Istanbul"
     }
   ]
 };
