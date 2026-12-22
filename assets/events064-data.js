@@ -12986,6 +12986,89 @@ window.Expo064 = {
         "checkedAt": "2026-12-22",
         "note": "Более 15 000 посетителей; точное число не опубликовано в найденном пресс-релизе. Рост посещаемости 30%."
       }
+    },
+    {
+      "id": "wne-2027",
+      "title": "World Nuclear Exhibition (WNE) — 2027",
+      "start": "2027-12-07",
+      "end": "2027-12-09",
+      "topic": "Гражданская атомная энергетика",
+      "url": "https://www.world-nuclear-exhibition.com/",
+      "summary": "Международная выставка гражданской атомной промышленности.",
+      "description": [
+        "World Nuclear Exhibition (WNE) состоится 7–9 декабря 2027 года в выставочном комплексе Paris Nord Villepinte. Мероприятие посвящено гражданской атомной промышленности и организуется RX France по поручению французского отраслевого объединения GIFEN.",
+        "Выставка объединяет промышленные предприятия, инженерные компании, поставщиков оборудования и услуг, исследовательские организации и специалистов энергетической отрасли. В центре внимания — развитие гражданской атомной энергетики, промышленная кооперация, инновации, цифровые решения и подготовка профессиональных кадров.",
+        "Посещение ориентировано на специалистов отрасли. Выставка позволяет изучить предложения поставщиков, познакомиться с международными проектами и обсудить вопросы развития отрасли. Организатор предусматривает проверку удостоверения личности при входе; расписание и условия регистрации следует уточнять перед поездкой.",
+        "По официальным итогам WNE 2025 выставку посетили более 36 000 участников, а продукцию и услуги представили свыше 1 070 экспонентов. Посещаемость выросла более чем на 50% по сравнению с 2023 годом."
+      ],
+      "themes": [
+        "Гражданская атомная энергетика",
+        "Промышленная кооперация",
+        "Инженерные решения",
+        "Цифровизация и кадры"
+      ],
+      "audience": "Специалисты гражданской атомной промышленности и энергетики.",
+      "focus": "Заранее определите интересующие направления гражданской энергетики и изучите список участников и деловую программу.",
+      "country": "Франция",
+      "city": "Париж",
+      "venue": "Paris Nord Villepinte",
+      "venueId": "paris-nord-villepinte",
+      "desc": "Международная выставка гражданской атомной промышленности.",
+      "practical": "",
+      "organizerIds": [
+        "rx-france"
+      ],
+      "organizerContact": "https://www.world-nuclear-exhibition.com/en-gb/contacts.html",
+      "registration": "https://www.world-nuclear-exhibition.com/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Выставка предназначена для профессионалов гражданской атомной отрасли. При входе требуется удостоверение личности. Часы работы уточняйте у организатора.",
+      "timezone": "Europe/Paris",
+      "address": "ZAC Paris Nord 2, 93420 Villepinte, France",
+      "venueUrl": "https://www.world-nuclear-exhibition.com/en-gb/practical-information.html",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.world-nuclear-exhibition.com/"
+        },
+        {
+          "name": "Итоги WNE 2025",
+          "url": "https://rxglobal.com/world-nuclear-exhibition-2025"
+        },
+        {
+          "name": "Условия посещения и проезд",
+          "url": "https://www.world-nuclear-exhibition.com/en-gb/practical-information.html"
+        },
+        {
+          "name": "Контакты",
+          "url": "https://www.world-nuclear-exhibition.com/en-gb/contacts.html"
+        },
+        {
+          "name": "Календарь RX France",
+          "url": "https://www.rxglobal.fr/en"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/wne-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/wne-2027/event.ics",
+      "hours": [],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "wne",
+      "organizerSearch": "RX France",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2025,
+        "exhibitors": null,
+        "visitors": null,
+        "exhibitionArea": null,
+        "sourceUrl": "https://rxglobal.com/world-nuclear-exhibition-2025",
+        "checkedAt": "2026-12-22",
+        "note": "Более 1 070 экспонентов и 36 000 участников; точные значения не указаны."
+      }
     }
   ],
   "organizers": [
@@ -13956,6 +14039,17 @@ window.Expo064 = {
       "sources": [
         "https://betonfuarivekongresi.com/en/about/",
         "https://betonfuarivekongresi.com/en/contact-us-2/"
+      ],
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "rx-france",
+      "name": "RX France",
+      "website": "https://www.rxglobal.fr/en",
+      "description": "RX France — организатор международных профессиональных выставок во Франции. Выставку World Nuclear Exhibition компания проводит по поручению французского отраслевого объединения GIFEN.",
+      "sources": [
+        "https://rxglobal.com/world-nuclear-exhibition-2025",
+        "https://www.rxglobal.fr/en"
       ],
       "checkedAt": "2026-12-22"
     }
