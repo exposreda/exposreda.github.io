@@ -13069,6 +13069,91 @@ window.Expo064 = {
         "checkedAt": "2026-12-22",
         "note": "Более 1 070 экспонентов и 36 000 участников; точные значения не указаны."
       }
+    },
+    {
+      "id": "boot-dusseldorf-2027",
+      "title": "boot Düsseldorf — 2027",
+      "start": "2027-01-23",
+      "end": "2027-01-31",
+      "topic": "Яхтинг и водные виды спорта",
+      "url": "https://www.boot.com/en/",
+      "summary": "Международная выставка яхт, катеров и водных видов спорта.",
+      "description": [
+        "58-я международная выставка boot Düsseldorf пройдёт с 23 по 31 января 2027 года в выставочном комплексе Messe Düsseldorf. Мероприятие объединяет производителей яхт, моторных катеров, парусных судов, оборудования для водных видов спорта и представителей туристической отрасли.",
+        "Экспозиция охватывает судовое оборудование, аксессуары, дайвинг, сёрфинг, греблю и путешествия по воде. Посетители смогут познакомиться с новыми моделями судов и техническими решениями, посетить демонстрации и тематические программы. Выставка адресована профессионалам индустрии и любителям водного спорта.",
+        "По данным организатора, в 2027 году ожидается участие более 1 500 компаний и туристических направлений, представление свыше 1 000 лодок и яхт в 15 павильонах. Эти показатели являются плановыми.",
+        "В 2026 году выставка собрала около 1 500 экспонентов из 68 стран и 200 000 посетителей из 110 стран. Данные опубликованы организатором. Сведения о площади экспозиции в использованных источниках не указаны."
+      ],
+      "themes": [
+        "Яхты и катера",
+        "Судовое оборудование",
+        "Дайвинг и водные виды спорта",
+        "Водный туризм"
+      ],
+      "audience": "Производители, дилеры, специалисты морской индустрии и любители водного спорта.",
+      "focus": "Сравните предложения производителей яхт и оборудования, изучите программу демонстраций и заранее определите интересующие павильоны.",
+      "country": "Германия",
+      "city": "Дюссельдорф",
+      "venue": "Messe Düsseldorf",
+      "venueId": "messe-duesseldorf-venue",
+      "desc": "Международная выставка яхт, катеров и водных видов спорта.",
+      "practical": "",
+      "organizerIds": [
+        "messe-duesseldorf"
+      ],
+      "organizerContact": "https://www.boot.com/en/Exhibit/Information/Data_Facts",
+      "registration": "https://www.boot.com/en/",
+      "registrationLabel": "Официальный сайт",
+      "registrationNote": "Выставка открыта ежедневно с 10:00 до 18:00 по местному времени. Билеты и условия посещения — на официальном сайте.",
+      "timezone": "Europe/Berlin",
+      "address": "Stockumer Kirchstraße 61, 40474 Düsseldorf, Germany",
+      "venueUrl": "https://www.messe-duesseldorf.de/",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        {
+          "name": "Официальный сайт выставки",
+          "url": "https://www.boot.com/en/"
+        },
+        {
+          "name": "Даты, часы работы и контакты",
+          "url": "https://www.boot.com/en/Exhibit/Information/Data_Facts"
+        },
+        {
+          "name": "Анонс выставки 2027 года",
+          "url": "https://www.boot.com/en/Media_News/Press/Press_Material/Press_Releases/boot_2027_brings_the_maritime_world_to_D%C3%BCsseldorf"
+        },
+        {
+          "name": "Статистика выставки 2026 года",
+          "url": "https://www.boot.com/en/Exhibit/Trade_Fair_Presence/Live_partner_packages"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/boot-dusseldorf-2027.webp",
+      "poster": "",
+      "ics": "exhibitions/boot-dusseldorf-2027/event.ics",
+      "hours": [
+        {
+          "label": "Ежедневно",
+          "time": "10:00–18:00"
+        }
+      ],
+      "age": "",
+      "override": null,
+      "materials": [],
+      "seriesId": "boot-dusseldorf",
+      "organizerSearch": "Messe Düsseldorf GmbH",
+      "coverCaption": "Редакционная иллюстрация ЭКСПОСРЕДЫ; не фотография мероприятия.",
+      "closingTime": "",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 1500,
+        "visitors": 200000,
+        "exhibitionArea": null,
+        "countries": 68,
+        "sourceUrl": "https://www.boot.com/en/Exhibit/Trade_Fair_Presence/Live_partner_packages",
+        "checkedAt": "2026-12-22",
+        "note": "Округлённые показатели организатора; посетители из 110 стран."
+      }
     }
   ],
   "organizers": [
