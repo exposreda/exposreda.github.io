@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Calendar//RU
+BEGIN:VEVENT
+UID:dental-expo-moscow-2027@exposreda.ru
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270924
+SUMMARY:Дентал-Экспо — 2027
+LOCATION:МВЦ «Крокус Экспо»\, Красногорск
+URL:https://exposreda.ru/exhibitions/dental-expo-moscow-2027/
+END:VEVENT
+END:VCALENDAR
