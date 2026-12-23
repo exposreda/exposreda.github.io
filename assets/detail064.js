@@ -108,6 +108,49 @@
 
   if (event) {
     fixOrganizerLinks(event);
+    // UX phase 3: compact verified visitor information and direct section navigation.
+    const heading=document.querySelector('.event-heading064');
+    const actions=heading?.querySelector('.actions064');
+    if(heading&&actions&&!heading.querySelector('.event-quick-ux3')){
+      const make=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt)n.textContent=txt;if(cls)n.className=cls;return n};
+      const quick=make('div','','event-quick-ux3');
+      quick.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin:12px 0';
+      const add=(label,value)=>{const n=make('span',label+': '+value);n.style.cssText='padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);font-size:14px';quick.append(n);return n};
+      const type=({exhibition:'Выставка',forum:'Форум',conference:'Конференция',congress:'Конгресс'})[event.eventType||'exhibition'];
+      if(type)add('Тип',type);
+      const countdown=add('До начала','—');
+      const refreshCountdown=()=>{
+        const status=app.status(event);
+        let text='';
+        if(status==='Скоро'&&/^\d{4}-\d{2}-\d{2}$/.test(event.start)){
+          const now=app.dateInZone(event.timezone||'Europe/Moscow');
+          const days=Math.round((Date.parse(event.start)-Date.parse(now))/86400000);
+          if(days>0)text='До начала: '+days+' дн.';
+        }
+        countdown.hidden=!text;countdown.textContent=text;
+      };
+      refreshCountdown();window.setInterval(refreshCountdown,60000);
+      const admission=event.visitorAdmission;
+      if(admission&&['free','paid'].includes(admission.kind)&&typeof admission.text==='string'&&admission.text.trim()&&/^https?:\/\//i.test(admission.source||'')){
+        const n=add('Посещение',admission.kind==='free'?'Бесплатное':'Платное');
+        n.title=admission.text;
+      }else add('Посещение','Уточняйте у организатора');
+      actions.before(quick);
+      const toc=make('nav','','event-toc-ux3');toc.setAttribute('aria-label','Разделы карточки');
+      toc.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin:14px 0';
+      const sections=[['.about064','О мероприятии'],['.visit064','Посещение'],['.extras064 .organizer-entry064','Организатор'],['.sources064','Источники']];
+      for(const [selector,label] of sections){
+        const target=document.querySelector(selector);if(!target)continue;
+        if(!target.id)target.id='event-ux3-'+toc.children.length;
+        const b=make('button',label,'button064');b.type='button';b.style.cssText='min-height:44px;padding:8px 12px';
+        b.onclick=()=>target.scrollIntoView({block:'start'});toc.append(b);
+      }
+      if(toc.children.length)heading.append(toc);
+      const print=make('button','Печать карточки','button064');print.type='button';print.onclick=()=>window.print();
+      const sources=document.querySelector('.sources064');if(sources)sources.before(print);
+      const style=make('style');style.textContent='@media(max-width:650px){body.event064 .sections064{display:none!important}.event-heading064 .event-toc-ux3{gap:6px}.event-toc-ux3 button{flex:1 1 40%;min-width:0}}@media print{body.event064 header,body.event064 nav,body.event064 .actions064,body.event064 .event-toc-ux3,body.event064 button,body.event064 .more064,body.event064 footer{display:none!important}body.event064{padding:0!important;background:white!important;color:black!important}body.event064 .event-cover064 img{max-width:480px}body.event064 .content064{display:block!important}body.event064 a{color:black!important}}';document.head.append(style);
+    }
+
     const about = document.querySelector('.about064');
     const lead = document.querySelector('.lead064');
     const normalizeText = value => String(value || '').replace(/\s+/g, ' ').trim();
