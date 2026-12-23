@@ -1,0 +1,46 @@
+name: Site UX checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate JavaScript and site data
+        run: |
+          node --check assets/calendar064.js
+          node --check assets/events064-model.js
+          node --check assets/feed052.js
+          node --check assets/detail064.js
+          python3 - <<'PY'
+          import re, pathlib, subprocess, tempfile, xml.etree.ElementTree as ET
+          root = pathlib.Path('.')
+          html = (root / 'index.html').read_text(encoding='utf-8')
+          for i, match in enumerate(re.finditer(r'<script\b([^>]*)>(.*?)</script>', html, re.S|re.I)):
+              attrs, code = match.groups()
+              if re.search(r'\bsrc\s*=', attrs) or re.search(r'type\s*=\s*["\']application/', attrs):
+                  continue
+              if not code.strip():
+                  continue
+              with tempfile.NamedTemporaryFile(suffix='.js', mode='w', encoding='utf-8') as f:
+                  f.write(code)
+                  f.flush()
+                  subprocess.run(['node', '--check', f.name], check=True)
+          for file, query in [('rss-all.xml', './/guid'), ('sitemap.xml', './/{*}loc')]:
+              tree = ET.parse(root / file)
+              values = [e.text for e in tree.findall(query)]
+              assert values, f'{file}: no records'
+              assert len(values) == len(set(values)), f'{file}: duplicate identifiers'
+              print(f'{file}: {len(values)} unique records')
+          for url in re.findall(r'<script[^>]+src="(assets/[^"?]+)', html):
+              assert (root / url).is_file(), f'Missing script: {url}'
+          print('Site source checks passed')
+          PY
