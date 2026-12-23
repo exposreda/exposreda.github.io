@@ -188,6 +188,14 @@ jobs:
               if d.get('runtimeError'):
                   print(p.name, d['runtimeError'])
               c=d.get('categories',{}); a=d.get('audits',{})
+              print('DIAGNOSTICS',p.stem,'URL',d.get('finalDisplayedUrl'))
+              for k in ('largest-contentful-paint-element','layout-shift-elements','network-requests','total-byte-weight','unused-javascript','render-blocking-resources','uses-responsive-images','offscreen-images','unsized-images'):
+                  audit=a.get(k,{})
+                  details=audit.get('details',{})
+                  items=details.get('items',[])
+                  if k=='network-requests':
+                      items=sorted(items,key=lambda x:x.get('transferSize',0),reverse=True)[:12]
+                  print(k,audit.get('displayValue',''),json.dumps(items[:8],ensure_ascii=False)[:10000])
               rows.append('| '+ ' | '.join([p.stem,*[score(c,k) for k in ('performance','accessibility','best-practices','seo')],*[metric(a,k) for k in ('largest-contentful-paint','cumulative-layout-shift','total-blocking-time')]])+' |')
           summary='\n'.join(['## Lighthouse — '+os.environ.get('DEVICE',''),*rows,'','Local laboratory measurements; not field Core Web Vitals.'])
           print(summary)
