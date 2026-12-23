@@ -241,7 +241,18 @@
         `;document.head.append(style);
       }
     }
-    root.append(periods);
+    const periodGroup = element('details', '', 'calendar-period-ux1');
+    const periodLabels = {today:'Сегодня',week:'Эта неделя','next-week':'Следующая неделя',month:'Этот месяц',all:'Все даты'};
+    const periodSummary = element('summary', 'Период: ' + (state.day ? app.readableDate(state.day) : periodLabels[state.period] || 'Выбранный месяц'));
+    periodGroup.append(periodSummary, periods);
+    periodGroup.open = !matchMedia('(max-width: 650px)').matches;
+    root.append(periodGroup);
+    if (!document.getElementById('calendar-period-style-ux1')) {
+      const style=element('style');
+      style.id='calendar-period-style-ux1';
+      style.textContent='.calendar-period-ux1{margin:8px 0}.calendar-period-ux1>summary{cursor:pointer;color:var(--accent);padding:10px 0;min-height:44px;box-sizing:border-box;font-weight:600}.calendar-period-ux1>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}@media(max-width:650px){.calendar064 .event-navigation064{gap:6px!important;margin:8px 0!important}.calendar064 .event-navigation064 button{font-size:14px;min-height:44px}.calendar064 .month-nav{margin:8px 0}.calendar064>h2{margin:8px 0 12px}.calendar064 .filters062{margin:6px 0}.calendar064 .filters062>summary{padding:10px 0;min-height:44px;box-sizing:border-box}}';
+      document.head.append(style);
+    }
 
     const [year, month] = state.month.split('-').map(Number);
     const navigation = element('div', '', 'month-nav');
@@ -318,6 +329,11 @@
     root.append(element('p', explanation, 'muted'));
     const rows = pool.filter(event => app.matches(event, state)).sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title, 'ru'));
     if (!rows.length) root.append(element('p', personal && !ids.length ? 'Пока нет сохранённых выставок. Добавляйте их с помощью сердечка.' : state.rec === '1' ? 'Нет выставок с подтверждённой поддержкой РЭЦ для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : state.archive === '1' ? 'В архиве нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : 'Нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.'));
+    root.dataset.totalResults = String(rows.length);
+    const resultCount = element('p', 'Найдено мероприятий: ' + rows.length, 'calendar-count-ux1');
+    resultCount.setAttribute('role','status');
+    resultCount.style.cssText='font-weight:700;margin:12px 0';
+    root.append(resultCount);
     const pageSize = 10;
     const pages = Math.max(1, Math.ceil(rows.length / pageSize));
     const requested = Number(params.get('eventPage') || 1);
