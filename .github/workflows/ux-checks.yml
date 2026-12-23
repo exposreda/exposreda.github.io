@@ -76,7 +76,7 @@ jobs:
           console.log('Calendar, archive, favorites, search and event identity checks passed');
           JS
   browser-smoke:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
