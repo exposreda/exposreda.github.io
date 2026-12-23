@@ -194,17 +194,44 @@
 
   function searchEvents(query, includeArchive = false) {
     const pool = app.events.filter(event => includeArchive || !isArchived(event));
-    const normalize = value => String(value).toLocaleLowerCase('ru').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-    const text = normalize(query);
-    if (!text) return [...pool];
-    const exactOrganizers = app.organizers.filter(item => normalize(item.name) === text).map(item => item.id);
-    if (exactOrganizers.length) return pool.filter(event => event.organizerIds.some(id => exactOrganizers.includes(id)));
-    const words = text.split(/\s+/);
-    return pool.filter(event => {
-      const content = normalize([event.title, event.city, event.country, event.venue, event.topic,
-        event.desc, recSupport(event) ? 'РЭЦ Российский экспортный центр Сделано в России' : '', ...event.organizerIds.map(id => organizers.get(id)?.name || '')].join(' '));
-      return words.every(word => content.includes(word));
-    });
+    const normalize = value => String(value || '').toLocaleLowerCase('ru').replace(/ё/g,'е').normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+    const translit = value => normalize(value).replace(/[а-я]/g,c=>({а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'kh',ц:'ts',ч:'ch',ш:'sh',щ:'shch',ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya'})[c]||c);
+    const text=normalize(query);
+    if(!text)return [...pool];
+    const words=translit(text).split(/\s+/).filter(Boolean);
+    const exactOrganizers=app.organizers.filter(item=>normalize(item.name)===text).map(item=>item.id);
+    const distance=(a,b)=>{
+      if(Math.abs(a.length-b.length)>1)return 2;
+      if(a===b)return 0;
+      if(a.length===b.length){
+        const diff=[];for(let i=0;i<a.length;i++)if(a[i]!==b[i])diff.push(i);
+        return diff.length===1||diff.length===2&&diff[1]===diff[0]+1&&a[diff[0]]===b[diff[1]]&&a[diff[1]]===b[diff[0]]?1:2;
+      }
+      if(a.length>b.length)[a,b]=[b,a];
+      let i=0;while(i<a.length&&a[i]===b[i])i++;
+      return a.slice(i)===b.slice(i+1)?1:2;
+    };
+    const ranked=pool.map(event=>{
+      const title=translit(event.title);
+      const names=(event.organizerIds||[]).map(id=>organizers.get(id)?.name||'');
+      const fields=translit([event.title,event.city,event.country,event.venue,event.topic,...names,recSupport(event)?'РЭЦ Российский экспортный центр Сделано в России':''].join(' '));
+      const desc=translit([event.desc,event.summary].join(' '));
+      const tokens=fields.split(/\s+/);
+      let score=0;
+      for(const w of words){
+        if(title.split(/\s+/).includes(w))score+=20;
+        else if(title.includes(w))score+=12;
+        else if(fields.includes(w))score+=6;
+        else if(desc.includes(w))score+=2;
+        else if(w.length>=5&&tokens.some(t=>distance(w,t)<=1))score+=1;
+        else return null;
+      }
+      if(title===translit(text))score+=100;
+      else if(title.includes(translit(text)))score+=30;
+      if(exactOrganizers.some(id=>(event.organizerIds||[]).includes(id)))score+=80;
+      return {event,score};
+    }).filter(Boolean);
+    return ranked.sort((a,b)=>b.score-a.score||a.event.start.localeCompare(b.event.start)||a.event.title.localeCompare(b.event.title,'ru')).map(x=>x.event);
   }
 
   function readableDate(value) {
