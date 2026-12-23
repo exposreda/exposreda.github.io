@@ -44,3 +44,34 @@ jobs:
               assert (root / url).is_file(), f'Missing script: {url}'
           print('Site source checks passed')
           PY
+      - name: Test calendar and search behavior
+        run: |
+          node <<'JS'
+          const assert = require('node:assert/strict');
+          const fs = require('node:fs');
+          const vm = require('node:vm');
+          const storage = new Map();
+          const context = vm.createContext({window:{}, URL, URLSearchParams, expoKey:k=>k, localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)}});
+          vm.runInContext(fs.readFileSync('assets/events064-data.js','utf8'),context);
+          vm.runInContext(fs.readFileSync('assets/events064-model.js','utf8'),context);
+          const app=context.window.Expo064;
+          const state=app.calendarState(new URLSearchParams('month=2027-01&country='+encodeURIComponent('Россия')));
+          assert.equal(JSON.stringify(app.range(state)),JSON.stringify(['2027-01-01','2027-01-31']));
+          const event={id:'fixture',title:'Металлообработка',start:'2027-01-26',end:'2027-01-29',country:'Россия',city:'Москва',organizerIds:[],timezone:'Europe/Moscow',closingTime:'18:00'};
+          assert.equal(app.matches(event,state),true);
+          assert.equal(app.matches({...event,country:'Германия'},state),false);
+          assert.equal(app.matches({...event,start:'2027-02-01',end:'2027-02-03'},state),false);
+          assert.equal(app.isArchived(event,new Date('2027-01-29T14:59:00Z')),false);
+          assert.equal(app.isArchived(event,new Date('2027-01-29T15:00:00Z')),true);
+          assert.equal(app.isArchived({...event,end:'2027-01'},new Date('2027-03-01T00:00:00Z')),false);
+          assert.equal(app.status({...event,start:'2027-01'},new Date('2027-01-01')), 'Даты уточняются');
+          assert.equal(app.storeFavorites(['fixture']),true);
+          assert.equal(JSON.stringify(app.savedEvents()),'["fixture"]');
+          assert.equal(new Set(app.events.map(e=>e.id)).size,app.events.length,'duplicate event IDs');
+          const original=app.events;
+          app.events=[event,{...event,id:'other',title:'Пластмассы'}];
+          for(const q of ['Металлообработка','Металообработка','Metalloobrabotka']) assert.equal(app.searchEvents(q,true)[0]?.id,'fixture',q);
+          assert.equal(app.searchEvents('zzzzzzzzzz',true).length,0);
+          app.events=original;
+          console.log('Calendar, archive, favorites, search and event identity checks passed');
+          JS
