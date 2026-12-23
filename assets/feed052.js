@@ -26,7 +26,24 @@ const render052=render;render=function(){
  rows.forEach((r,i)=>{let id=Number(r.getAttribute('onclick').match(/\d+/)[0]);let wrap=document.createElement('div');wrap.className='cardwrap052';r.before(wrap);wrap.append(r);wrap.hidden=i<paging.start||i>=paging.end;r.hidden=false;let b=document.createElement('button');heart052(b,saved.includes(id));b.onclick=()=>{saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];put51('expoSaved',JSON.stringify(saved));render()};wrap.append(b)});
  if(paging.pages>1){let pager=document.createElement('nav');pager.className='pager51';pager.setAttribute('aria-label','Страницы материалов');for(let i=0;i<paging.pages;i++){let b=document.createElement('button');b.textContent=i+1;b.classList.toggle('active',i===page052);b.setAttribute('aria-current',i===page052?'page':'false');b.onclick=()=>{if(main||catalog){const params=new URLSearchParams(location.hash.slice(1));params.delete('article');if(i)params.set('page',String(i+1));else params.delete('page');go(Object.fromEntries(params))}else{page052=i;render()}cards.scrollIntoView({block:'start'})};pager.append(b)}cards.after(pager)}
  if(main){let pager=cards.nextElementSibling;if(!pager?.classList.contains('pager51')){pager=document.createElement('nav');pager.className='pager51';pager.setAttribute('aria-label','Материалы');cards.after(pager)}const all=document.createElement('a');all.href='./#section='+encodeURIComponent('Материалы');all.textContent='Все материалы →';all.style.alignSelf='center';all.onclick=e=>{e.preventDefault();filter('Материалы')};pager.append(all)}
- if(q){let matches=window.Expo064.searchEvents(q);let h=document.createElement('h2');h.className='count052';h.textContent='Материалы · '+rows.length;cards.before(h);if(matches.length){if(!rows.length)cards.querySelector('p')?.remove();let sec=document.createElement('section');sec.className='event-search51';let h=document.createElement('h2');h.textContent='Выставки · '+matches.length;sec.append(h);matches.forEach(e=>sec.append(eventCard052(e)));cards.before(sec)}if(rows.length||matches.length)cards.querySelector('.helper-inline')?.remove()}if(cat==='Сохранённое'&&!q){let cal=document.querySelector('.calendar-view');if(cal){cal.querySelector('h2').textContent='Мои мероприятия';cards.after(cal)}}};
+ if(q){
+ const params=new URLSearchParams(location.hash.slice(1)),includeArchive=params.get('searchArchive')==='1';
+ const matches=window.Expo064.searchEvents(q,includeArchive);
+ const sec=document.createElement('section');sec.className='event-search51';
+ const h=document.createElement('h2');h.textContent='Мероприятия · '+matches.length;sec.append(h);
+ const label=document.createElement('label');label.style.cssText='display:flex;align-items:center;gap:8px;min-height:44px;margin:6px 0';
+ const check=document.createElement('input');check.type='checkbox';check.checked=includeArchive;check.onchange=()=>{if(check.checked)params.set('searchArchive','1');else params.delete('searchArchive');go(Object.fromEntries(params))};
+ label.append(check,document.createTextNode('Включить архив мероприятий'));sec.append(label);
+ const list=document.createElement('div');sec.append(list);
+ let shown=10;const more=document.createElement('button');more.type='button';
+ const display=()=>{list.replaceChildren(...matches.slice(0,shown).map(e=>eventCard052(e)));more.hidden=shown>=matches.length;more.textContent='Показать ещё ('+Math.max(0,matches.length-shown)+')'};
+ more.onclick=()=>{shown+=10;display()};sec.append(more);display();
+ if(!matches.length){const p=document.createElement('p');p.className='muted';p.textContent='Мероприятия не найдены. Попробуйте другое написание, город или название организатора.';list.append(p)}
+ cards.before(sec);
+ const mh=document.createElement('h2');mh.className='count052';mh.textContent='Материалы · '+rows.length;cards.before(mh);
+ if(!rows.length&&matches.length)cards.querySelector('p')?.remove();
+ if(rows.length||matches.length)cards.querySelector('.helper-inline')?.remove();
+ }if(cat==='Сохранённое'&&!q){let cal=document.querySelector('.calendar-view');if(cal){cal.querySelector('h2').textContent='Мои мероприятия';cards.after(cal)}}};
 const article052=showArticle;showArticle=function(i){article052(i);$('save').classList.add('heart052');let links=$('article').querySelectorAll('.article-social');[...links].slice(1).forEach(x=>x.remove())};route();
 
 // Reflow the home previews when crossing the desktop breakpoint.
