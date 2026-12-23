@@ -6,6 +6,9 @@ on:
     paths:
       - 'assets/editorial055.js'
       - 'articles/**'
+      - 'exhibitions/**'
+      - 'assets/events064-data.js'
+      - 'scripts/generate_sitemap.py'
       - 'scripts/generate_rss.py'
       - '.github/workflows/exposreda-rss-sync.yml'
 permissions:
@@ -24,12 +27,13 @@ jobs:
       - name: Generate and validate feeds
         run: |
           python3 scripts/generate_rss.py
-          python3 -c "import xml.etree.ElementTree as E; [E.parse(p) for p in ('rss.xml','rss-all.xml')]"
-      - name: Commit only RSS changes
+          python3 scripts/generate_sitemap.py
+          python3 -c "import xml.etree.ElementTree as E; [E.parse(p) for p in ('rss.xml','rss-all.xml','sitemap.xml')]"
+      - name: Commit only RSS and sitemap changes
         run: |
-          git add rss.xml rss-all.xml
+          git add rss.xml rss-all.xml sitemap.xml
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "exposreda-rss[bot]"
           git config user.email "exposreda-rss[bot]@users.noreply.github.com"
-          git commit -m "Synchronize RSS feeds"
+          git commit -m "Synchronize RSS feeds and sitemap"
           git push origin HEAD:main
