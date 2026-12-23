@@ -1,0 +1,48 @@
+name: Build thumbnail candidates
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/build-thumbnails.py'
+      - '.github/workflows/thumbnails.yml'
+      - 'assets/events/*.webp'
+      - 'assets/expik*/*.webp'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - run: python scripts/build-thumbnails.py
+      - name: Validate dimensions and savings
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          m=json.loads(Path('assets/thumbs/manifest.json').read_text())
+          assert m, 'No thumbnails generated'
+          before=after=0
+          for src,dst in m.items():
+              s,t=Path(src),Path(dst)
+              with Image.open(s) as a, Image.open(t) as b:
+                  assert b.format=='WEBP' and max(b.size)<=480
+                  assert abs(a.width/a.height-b.width/b.height)<0.02
+              assert t.stat().st_size<s.stat().st_size
+              before+=s.stat().st_size
+              after+=t.stat().st_size
+          print(f'{len(m)} images: {before:,} -> {after:,} bytes; savings {1-after/before:.1%}')
+          PY
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: thumbnail-candidates
+          path: assets/thumbs/
+          if-no-files-found: error
+          retention-days: 7
