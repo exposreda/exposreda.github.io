@@ -75,3 +75,63 @@ jobs:
           app.events=original;
           console.log('Calendar, archive, favorites, search and event identity checks passed');
           JS
+  browser-smoke:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+        viewport: [mobile, desktop]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Start local site
+        run: |
+          python3 -m http.server 8765 > /tmp/exposreda-http.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://localhost:8765/ >/dev/null && exit 0; sleep 1; done
+          exit 1
+      - name: Verify browser navigation and calendar
+        env:
+          BROWSER: ${{ matrix.browser }}
+          VIEWPORT: ${{ matrix.viewport }}
+        run: |
+          node <<'JS'
+          const {chromium,webkit}=require('playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await ({chromium,webkit}[process.env.BROWSER]).launch();
+            try{
+              const mobile=process.env.VIEWPORT==='mobile';
+              const page=await browser.newPage({viewport:mobile?{width:390,height:844}:{width:1440,height:900},hasTouch:mobile});
+              const errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              const base='http://localhost:8765/';
+              const route=params=>base+'#'+new URLSearchParams(params);
+              for(const scheme of ['light','dark']){
+                await page.emulateMedia({colorScheme:scheme});
+                await page.goto(base,{waitUntil:'domcontentloaded'});
+                await page.locator('.news-feature06811').waitFor({state:'visible'});
+                assert.equal(await page.locator('.news-feature06811').count(),1);
+                await page.goto(route({section:'Афиша',month:'2027-01'}));
+                await page.locator('.calendar064').waitFor({state:'visible'});
+                await page.getByRole('button',{name:'Выбрать месяц и год:',exact:false}).waitFor({state:'visible'});
+                const n=await page.locator('.calendar064').getAttribute('data-total-results');
+                assert.match(n||'',/^\d+$/);
+                await page.goto(route({q:'RUPLASTICA',searchArchive:'1'}));
+                await page.locator('.event-search51').waitFor({state:'visible'});
+                assert.ok(await page.locator('.event-search51').getByText('RUPLASTICA 2027',{exact:true}).count());
+                await page.goto(base+'exhibitions/ruplastica-2027/');
+                await page.locator('.event-heading064 h1').waitFor({state:'visible'});
+                assert.match(await page.locator('.event-heading064 h1').innerText(),/RUPLASTICA/);
+              }
+              assert.deepEqual(errors,[],'Unhandled JavaScript errors');
+              console.log('Browser smoke checks passed: '+process.env.BROWSER+' / '+process.env.VIEWPORT);
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
