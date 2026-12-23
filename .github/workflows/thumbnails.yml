@@ -8,7 +8,10 @@ on:
       - 'assets/events/*.webp'
       - 'assets/expik*/*.webp'
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: expo-thumbnails-main
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-24.04
@@ -46,3 +49,12 @@ jobs:
           path: assets/thumbs/
           if-no-files-found: error
           retention-days: 7
+      - name: Save validated thumbnails to main
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git add -- assets/thumbs/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Build validated WebP thumbnails"
+          git push origin HEAD:main
