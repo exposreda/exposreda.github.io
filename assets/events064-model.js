@@ -124,9 +124,8 @@
     return support;
   }
 
-  function matches(event, state, ignore = '') {
+  function matches(event, state, ignore = '', interval = range(state)) {
     const equals = (key, value) => ignore === key || !state[key] || state[key] === value;
-    const interval = range(state);
     return equals('country', event.country) && equals('city', event.city) &&
       equals('topic', event.topic) && equals('venue', event.venueId) &&
       (ignore === 'rec' || state.rec !== '1' || !!recSupport(event)) &&
@@ -144,7 +143,8 @@
     const scope = { ...state };
     if (key === 'country') Object.assign(scope, { city: '', venue: '' });
     if (key === 'city') scope.venue = '';
-    const compatible = pool.filter(event => matches(event, scope, key));
+    const interval = range(scope);
+    const compatible = pool.filter(event => matches(event, scope, key, interval));
     const values = compatible.flatMap(event => key === 'organizer' ? event.organizerIds : [key === 'venue' ? event.venueId : event[key]]);
     return [...new Set(values.filter(Boolean))].sort((a, b) => optionLabel(key, a).localeCompare(optionLabel(key, b), 'ru'));
   }
@@ -198,7 +198,8 @@
     const translit = value => normalize(value).replace(/[а-я]/g,c=>({а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'kh',ц:'ts',ч:'ch',ш:'sh',щ:'shch',ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya'})[c]||c);
     const text=normalize(query);
     if(!text)return [...pool];
-    const words=translit(text).split(/\s+/).filter(Boolean);
+    const transliterated=translit(text);
+    const words=transliterated.split(/\s+/).filter(Boolean);
     const exactOrganizers=app.organizers.filter(item=>normalize(item.name)===text).map(item=>item.id);
     const distance=(a,b)=>{
       if(Math.abs(a.length-b.length)>1)return 2;
@@ -217,17 +218,18 @@
       const fields=translit([event.title,event.city,event.country,event.venue,event.topic,...names,recSupport(event)?'РЭЦ Российский экспортный центр Сделано в России':''].join(' '));
       const desc=translit([event.desc,event.summary].join(' '));
       const tokens=fields.split(/\s+/);
+      const titleTokens=new Set(title.split(/\s+/));
       let score=0;
       for(const w of words){
-        if(title.split(/\s+/).includes(w))score+=20;
+        if(titleTokens.has(w))score+=20;
         else if(title.includes(w))score+=12;
         else if(fields.includes(w))score+=6;
         else if(desc.includes(w))score+=2;
         else if(w.length>=5&&tokens.some(t=>distance(w,t)<=1))score+=1;
         else return null;
       }
-      if(title===translit(text))score+=100;
-      else if(title.includes(translit(text)))score+=30;
+      if(title===transliterated)score+=100;
+      else if(title.includes(transliterated))score+=30;
       if(exactOrganizers.some(id=>(event.organizerIds||[]).includes(id)))score+=80;
       return {event,score};
     }).filter(Boolean);
