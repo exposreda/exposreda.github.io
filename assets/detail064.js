@@ -202,7 +202,7 @@
       !['Завершена', 'Отменена', 'Перенесена'].includes(app.status(item)));
     function relevance(item) {
       return Number(item.topic === event.topic || item.topic.toLowerCase().includes('металлообработка') && event.topic.toLowerCase().includes('металлообработка')) * 4 +
-        Number(item.organizerIds.some(id => event.organizerIds.includes(id))) * 2 +
+        Number((item.organizerIds || []).some(id => (event.organizerIds || []).includes(id))) * 2 +
         Number(item.venueId === event.venueId);
     }
     const recommendations = related.filter(item => relevance(item) > 0)
