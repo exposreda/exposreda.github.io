@@ -24,7 +24,8 @@
     "permissionScope": "Только указанные выставочные проекты; не распространяется автоматически на корпоративный логотип или другие мероприятия.",
     "originalReviewedAt": "2026-12-19",
     "byteIdentityVerified": false,
-    "logoPermission": "not_confirmed"
+    "logoPermission": "not_confirmed",
+    "logo": "assets/events/adfest-logo.webp"
   },
   {
     "title": "UZGLASS 2027 — Confirmation of Editorial Cooperation",
