@@ -1,0 +1,26 @@
+name: EXPO IndexNow
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'sitemap.xml'
+      - 'articles/**/index.html'
+      - 'exhibitions/**/index.html'
+permissions:
+  contents: read
+concurrency:
+  group: exposreda-indexnow
+  cancel-in-progress: false
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Notify IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+          FULL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python3 scripts/indexnow.py
