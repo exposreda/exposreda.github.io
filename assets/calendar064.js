@@ -119,8 +119,21 @@
     };
     const regionMatches = event => !state.region || (state.region === 'ru' ? event.country === 'Россия' : !!event.country && event.country !== 'Россия');
     const eligible = app.events.filter(event => regionMatches(event) && (!state.admission || admissionKind(event) === state.admission));
-    const pool = eligible.filter(event => (personal ? ids.includes(event.id) : app.isArchived(event) === (state.archive === '1')) && (personal || state.archive === '1' || !state.eventType || (event.eventType || 'exhibition') === state.eventType));
-    const categoryCount = (archive, type='') => eligible.filter(event => app.isArchived(event) === (archive === '1') && (!type || (event.eventType || 'exhibition') === type) && app.matches(event,state)).length;
+    const renderNow = new Date();
+    const archived = new Map(eligible.map(event => [event, app.isArchived(event, renderNow)]));
+    const savedSet = new Set(ids);
+    const pool = eligible.filter(event => (personal ? savedSet.has(event.id) : archived.get(event) === (state.archive === '1')) && (personal || state.archive === '1' || !state.eventType || (event.eventType || 'exhibition') === state.eventType));
+    const categoryTotals = new Map();
+    const matched = new Set();
+    for (const event of eligible) {
+      if (!app.matches(event, state)) continue;
+      matched.add(event);
+      if (personal) continue;
+      const archive = archived.get(event) ? '1' : '';
+      const type = event.eventType || 'exhibition';
+      for (const key of [archive + ':', archive + ':' + type]) categoryTotals.set(key, (categoryTotals.get(key) || 0) + 1);
+    }
+    const categoryCount = (archive, type='') => categoryTotals.get(archive + ':' + type) || 0;
     const root = element('section', '', 'calendar-view calendar064');
     root.append(element('h2', personal ? 'Мои мероприятия' : state.archive === '1' ? 'Архив мероприятий' : 'Афиша'));
     if (!personal) {
@@ -339,7 +352,8 @@
     for (const label of ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс']) grid.append(element('span', label));
     const offset = (new Date(Date.UTC(year, month - 1, 1)).getUTCDay() + 6) % 7;
     for (let i = 0; i < offset; i++) grid.append(element('span'));
-    const dayPool = pool.filter(event => app.matches(event, { ...state, day: '', period: 'all' }));
+    const dayState = { ...state, day: '', period: 'all' };
+    const dayPool = state.view === 'list' ? [] : pool.filter(event => app.matches(event, dayState));
     const interval = app.range(state);
     for (let day = 1; day <= new Date(Date.UTC(year, month, 0)).getUTCDate(); day++) {
       const value = state.month + '-' + String(day).padStart(2, '0');
@@ -357,7 +371,7 @@
     if(state.view !== 'list') root.append(grid);
     const explanation = state.period === 'all' ? 'Показаны все даты' : interval ? 'Период · ' + app.dateRange(interval[0], interval[1]) : '';
     if(explanation) root.append(element('p', explanation, 'muted'));
-    const rows = pool.filter(event => app.matches(event, state)).sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title, 'ru'));
+    const rows = pool.filter(event => matched.has(event)).sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title, 'ru'));
     if (!rows.length) root.append(element('p', personal && !ids.length ? 'Пока нет сохранённых выставок. Добавляйте их с помощью сердечка.' : state.rec === '1' ? 'Нет выставок с подтверждённой поддержкой РЭЦ для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : state.archive === '1' ? 'В архиве нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.' : 'Нет мероприятий для выбранных фильтров и периода. Можно выбрать «Все даты» или сбросить фильтры.'));
     root.dataset.totalResults = String(rows.length);
     const resultCount = element('p', 'Найдено мероприятий: ' + rows.length, 'calendar-count-ux1');
