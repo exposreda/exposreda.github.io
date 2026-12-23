@@ -135,3 +135,71 @@ jobs:
             }finally{await browser.close()}
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
+  lighthouse-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [mobile, desktop]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Lighthouse
+        run: |
+          npm install --prefix "$RUNNER_TEMP/expo-lighthouse" --no-save --package-lock=false lighthouse@12
+          google-chrome --version
+      - name: Start local site
+        run: |
+          python3 -m http.server 8766 > /tmp/exposreda-lighthouse-http.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://localhost:8766/ >/dev/null && exit 0; sleep 1; done
+          exit 1
+      - name: Audit site performance
+        env:
+          DEVICE: ${{ matrix.device }}
+          CHROME_PATH: /usr/bin/google-chrome
+        run: |
+          mkdir -p lighthouse-reports
+          cli="$RUNNER_TEMP/expo-lighthouse/node_modules/.bin/lighthouse"
+          args=()
+          if [ "$DEVICE" = desktop ]; then args+=(--preset=desktop); fi
+          audit() {
+            "$cli" "$2" "${args[@]}" --quiet --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path="lighthouse-reports/$1.json" --only-categories=performance,accessibility,best-practices,seo
+          }
+          audit home http://localhost:8766/
+          audit calendar 'http://localhost:8766/#section=%D0%90%D1%84%D0%B8%D1%88%D0%B0&month=2027-01'
+          audit event http://localhost:8766/exhibitions/ruplastica-2027/
+      - name: Summarize metrics
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, os
+          rows = ['| Page | Performance | Accessibility | Best practices | SEO | LCP (ms) | CLS | TBT (ms) |', '|---|---:|---:|---:|---:|---:|---:|---:|']
+          def score(c,k):
+              v=c.get(k,{}).get('score')
+              return '—' if v is None else str(round(v*100))
+          def metric(a,k):
+              v=a.get(k,{}).get('numericValue')
+              return '—' if v is None else f'{v:.3f}' if k=='cumulative-layout-shift' else str(round(v))
+          for p in sorted(pathlib.Path('lighthouse-reports').glob('*.json')):
+              d=json.loads(p.read_text())
+              if d.get('runtimeError'):
+                  print(p.name, d['runtimeError'])
+              c=d.get('categories',{}); a=d.get('audits',{})
+              rows.append('| '+ ' | '.join([p.stem,*[score(c,k) for k in ('performance','accessibility','best-practices','seo')],*[metric(a,k) for k in ('largest-contentful-paint','cumulative-layout-shift','total-blocking-time')]])+' |')
+          summary='\n'.join(['## Lighthouse — '+os.environ.get('DEVICE',''),*rows,'','Local laboratory measurements; not field Core Web Vitals.'])
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(summary+'\n')
+          PY
+        env:
+          DEVICE: ${{ matrix.device }}
+      - name: Save audit reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-${{ matrix.device }}
+          path: lighthouse-reports/*.json
+          if-no-files-found: warn
+          retention-days: 30
