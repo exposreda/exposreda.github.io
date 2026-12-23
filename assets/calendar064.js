@@ -28,7 +28,12 @@
     imageLink.href = `exhibitions/${event.id}/`;
     imageLink.addEventListener('click', () => app.rememberCalendar(event.id));
     const image = element('img');
-    image.src = event.cover;
+    const original = event.cover;
+    const thumbnailPath = String(original || '').replace(/^.*?(assets\/events\/[^?#]+).*$/, '$1');
+    const thumbnail = thumbnailPath !== original && !thumbnailPath.startsWith('assets/events/') ? original : thumbnailPath.replace('assets/events/', 'assets/thumbs/events/');
+    image.addEventListener('error', () => { if (image.getAttribute('src') !== original) image.src = original; }, {once:true});
+    image.src = thumbnailPath.startsWith('assets/events/') ? new URL(thumbnail, new URL('/', location.href)).href : original;
+    image.decoding = 'async';
     image.alt = 'Редакционная афиша ' + event.title;
     image.width = 96;
     image.height = 96;
