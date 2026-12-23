@@ -76,7 +76,7 @@
   app.renderCalendar = function(personal = false) {
     let state = app.calendarState();
     const params = new URLSearchParams(location.hash.slice(1));
-    state.eventType = ['exhibition','forum','conference','congress'].includes(params.get('eventType')) ? params.get('eventType') : 'exhibition';
+    state.eventType = ['exhibition','forum','conference','congress'].includes(params.get('eventType')) ? params.get('eventType') : '';
     state.admission = ['free','paid','unknown'].includes(params.get('admission')) ? params.get('admission') : '';
     const stateKey = personal ? 'personal' : 'public';
     const hasExplicitState = ['country', 'city', 'topic', 'venue', 'organizer', 'rec', 'admission', 'month', 'day', 'period', 'archive', 'eventType'].some(key => params.has(key));
@@ -92,6 +92,7 @@
     }
     if (!hasExplicitState && app.calendarMemory[stateKey]) {
       state = { ...app.calendarMemory[stateKey] };
+      if (!personal) Object.assign(state, { eventType:'', archive:'', day:'', period:'all', month:app.dateInZone('Europe/Moscow').slice(0,7) });
       const restored = { section: personal ? 'Сохранённое' : 'Афиша' };
       for (const [key, value] of Object.entries(state)) if (value) restored[key] = value;
       try {
@@ -99,6 +100,7 @@
       } catch (error) {}
     }
     else if (personal && !['period', 'month', 'day'].some(key => params.has(key))) state.period = 'all';
+    if (!personal && !hasExplicitState) state.period = 'all';
     if (personal) state.archive = '';
     app.calendarMemory[stateKey] = { ...state };
     try {
@@ -111,7 +113,7 @@
       const a=event.visitorAdmission;
       return a && typeof a.text==='string' && a.text.trim() && typeof a.source==='string' && /^https?:\/\//i.test(a.source) && ['free','paid'].includes(a.kind) ? a.kind : 'unknown';
     };
-    const pool = app.events.filter(event => (personal ? ids.includes(event.id) : app.isArchived(event) === (state.archive === '1')) && (personal || (event.eventType || 'exhibition') === state.eventType) && (!state.admission || admissionKind(event) === state.admission));
+    const pool = app.events.filter(event => (personal ? ids.includes(event.id) : app.isArchived(event) === (state.archive === '1')) && (personal || state.archive === '1' || !state.eventType || (event.eventType || 'exhibition') === state.eventType) && (!state.admission || admissionKind(event) === state.admission));
     const root = element('section', '', 'calendar-view calendar064');
     root.append(element('h2', personal ? 'Мои мероприятия' : state.archive === '1' ? 'Архив мероприятий' : 'Афиша'));
     if (!personal) {
@@ -121,11 +123,12 @@
       for (const [archive, label] of [['', 'Афиша'], ['1', 'Архив мероприятий']]) {
         const button = element('button', label);
         button.type = 'button';
-        button.classList.toggle('active', state.archive === archive);
-        button.setAttribute('aria-pressed', String(state.archive === archive));
+        const active = state.archive === archive && (archive === '1' || !state.eventType);
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
         button.addEventListener('click', () => {
           const today = app.dateInZone('Europe/Moscow');
-          updateState(state, { archive, month: today.slice(0, 7), day: '', period: archive ? 'all' : '' }, false);
+          updateState(state, { archive, eventType:'', month: today.slice(0, 7), day: '', period: 'all' }, false);
         });
         tabs.append(button);
         if (!archive) {
@@ -134,8 +137,8 @@
           for (const [eventType, name] of [['exhibition','Выставки'],['forum','Форумы'],['conference','Конференции'],['congress','Конгрессы']]) {
             const typeButton = element('button', name);
             typeButton.type = 'button';
-            typeButton.classList.toggle('active', state.eventType === eventType);
-            typeButton.setAttribute('aria-pressed', String(state.eventType === eventType));
+            typeButton.classList.toggle('active', state.archive !== '1' && state.eventType === eventType);
+            typeButton.setAttribute('aria-pressed', String(state.archive !== '1' && state.eventType === eventType));
             typeButton.addEventListener('click', () => updateState(state, {eventType, archive:'', country:'',city:'',topic:'',venue:'',organizer:'',rec:'',admission:'',day:'',period:'all'}, false));
             types.append(typeButton);
           }
@@ -246,16 +249,49 @@
       const value = new Date(Date.UTC(year, month - 1 + delta, 1, 12)).toISOString().slice(0, 7);
       updateState(state, { month: value, day: '', period: '' }, personal);
     };
-    const previous = element('button', 'Предыдущий');
+    const previous = element('button', '‹');
     previous.type = 'button';
     previous.setAttribute('aria-label', 'Предыдущий месяц');
     previous.addEventListener('click', () => shiftMonth(-1));
-    const next = element('button', 'Следующий');
+    const next = element('button', '›');
     next.type = 'button';
     next.setAttribute('aria-label', 'Следующий месяц');
     next.addEventListener('click', () => shiftMonth(1));
     const monthTitle = new Date(Date.UTC(year, month - 1, 1)).toLocaleDateString('ru-RU', { month: 'long', year: 'numeric', timeZone: 'UTC' });
-    navigation.append(previous, element('strong', monthTitle), next);
+    const picker = element('div');
+    picker.style.cssText = 'display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0;flex:1';
+    const toggle = element('button', monthTitle + ' ▾');
+    toggle.type = 'button';
+    toggle.setAttribute('aria-expanded','false');
+    toggle.setAttribute('aria-label','Выбрать месяц и год: '+monthTitle);
+    const panel = element('div');
+    panel.hidden = true;
+    panel.style.cssText = 'width:100%;max-width:360px';
+    const yearSelect = element('select');
+    yearSelect.setAttribute('aria-label','Год');
+    yearSelect.style.cssText = 'width:100%;padding:8px;margin-bottom:8px;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:8px;font:inherit';
+    for(let y=1900;y<=2200;y++) yearSelect.add(new Option(String(y),String(y)));
+    yearSelect.value=String(year);
+    const monthButtons=element('div');
+    monthButtons.style.cssText='display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px';
+    for(let m=1;m<=12;m++){
+      const label=new Date(Date.UTC(2020,m-1,1)).toLocaleDateString('ru-RU',{month:'short',timeZone:'UTC'});
+      const b=element('button',label);
+      b.type='button';
+      b.style.cssText='min-width:0;width:100%;padding:6px 2px;min-height:44px';
+      b.classList.toggle('active',m===month);
+      b.addEventListener('click',()=>updateState(state,{month:yearSelect.value+'-'+String(m).padStart(2,'0'),day:'',period:''},personal));
+      monthButtons.append(b);
+    }
+    yearSelect.addEventListener('change',()=>Array.from(monthButtons.children).forEach((b,i)=>b.classList.toggle('active',Number(yearSelect.value)===year&&i+1===month)));
+    toggle.addEventListener('click',()=>{panel.hidden=!panel.hidden;toggle.setAttribute('aria-expanded',String(!panel.hidden));});
+    panel.append(yearSelect,monthButtons);
+    picker.append(toggle,panel);
+    navigation.style.cssText='display:flex;align-items:flex-start;gap:8px;justify-content:space-between';
+    for(const b of [previous,next]) b.style.cssText='flex:0 0 44px;width:44px;min-width:44px;max-width:44px;padding:0;font-size:26px;min-height:44px';
+    previous.disabled=year===1900&&month===1;
+    next.disabled=year===2200&&month===12;
+    navigation.append(previous,picker,next);
     root.append(navigation);
 
     const grid = element('div', '', 'month-grid');
