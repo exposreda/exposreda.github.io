@@ -203,4 +203,35 @@ searchField.addEventListener('focus',()=>{if(!searchField.value&&!auto51&&pref51
  addEventListener('scroll',progress,{passive:true});addEventListener('resize',progress);
  if(typeof currentArticle!=='undefined'&&currentArticle!==null)articleUX();
 })();
-</script><style id="expo-editorial-ux5-css">.expo-reading-progress-ux5{position:fixed;inset:0 0 auto;width:100%;height:3px;z-index:100;appearance:none;border:0;background:transparent;color:#1455ED;pointer-events:none}.expo-reading-progress-ux5::-webkit-progress-bar{background:transparent}.expo-reading-progress-ux5::-webkit-progress-value{background:#1455ED}.expo-reading-progress-ux5::-moz-progress-bar{background:#1455ED}.expo-reading-progress-ux5[hidden]{display:none}.article-table-ux5{max-width:100%;overflow-x:auto}.expo-rubric-ux5{margin:24px 0;padding:16px;border:1px solid var(--line);border-radius:12px}.expo-rubric-ux5 a{overflow-wrap:anywhere}.article-actions button{min-height:44px}@media print{body.article-mode header,body.article-mode nav,body.article-mode footer,body.article-mode #dog,body.article-mode #article button,body.article-mode .article-actions,body.article-mode .related,body.article-mode .expo-rubric-ux5,body.article-mode .expo-reading-progress-ux5,body.article-mode .expo-font-controls{display:none!important}body.article-mode,body.article-mode #article{background:white!important;color:black!important;max-width:none!important;margin:0!important;padding:0!important}body.article-mode #article img{max-width:100%;height:auto}body.article-mode #article a{color:black!important}}</style></body></html>
+</script><style id="expo-editorial-ux5-css">.expo-reading-progress-ux5{position:fixed;inset:0 0 auto;width:100%;height:3px;z-index:100;appearance:none;border:0;background:transparent;color:#1455ED;pointer-events:none}.expo-reading-progress-ux5::-webkit-progress-bar{background:transparent}.expo-reading-progress-ux5::-webkit-progress-value{background:#1455ED}.expo-reading-progress-ux5::-moz-progress-bar{background:#1455ED}.expo-reading-progress-ux5[hidden]{display:none}.article-table-ux5{max-width:100%;overflow-x:auto}.expo-rubric-ux5{margin:24px 0;padding:16px;border:1px solid var(--line);border-radius:12px}.expo-rubric-ux5 a{overflow-wrap:anywhere}.article-actions button{min-height:44px}@media print{body.article-mode header,body.article-mode nav,body.article-mode footer,body.article-mode #dog,body.article-mode #article button,body.article-mode .article-actions,body.article-mode .related,body.article-mode .expo-rubric-ux5,body.article-mode .expo-reading-progress-ux5,body.article-mode .expo-font-controls{display:none!important}body.article-mode,body.article-mode #article{background:white!important;color:black!important;max-width:none!important;margin:0!important;padding:0!important}body.article-mode #article img{max-width:100%;height:auto}body.article-mode #article a{color:black!important}}</style><script id="expo-rubrics-ux5">
+(()=>{
+ const make=(tag,text,cls)=>{const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n};
+ const href=params=>'./#'+new URLSearchParams(params);
+ const link=(text,params)=>{const a=make('a',text);a.href=href(params);return a};
+ function mount(){
+  document.querySelectorAll('.expo-rubric-directory-ux5,.expo-dictionary-results-ux5').forEach(n=>n.remove());
+  if(currentArticle!==null)return;
+  const q=$('search').value.trim();
+  if(q){
+   const dict=window.ExpoDictionaryData0682?.terms||[];
+   const normalize=window.ExpoDictionary0682?.normalize||((x)=>String(x).toLowerCase());
+   const words=normalize(q).split(/\s+/).filter(Boolean);
+   const matches=dict.map(t=>{const title=normalize(t.term),aliases=normalize((t.aliases||[]).join(' ')),definition=normalize(t.definition);let score=0;for(const w of words){if(title===w)score+=20;else if(title.includes(w))score+=10;else if(aliases.includes(w))score+=6;else if(definition.includes(w))score+=1;else return null}return {t,score}}).filter(Boolean).sort((a,b)=>b.score-a.score||a.t.term.localeCompare(b.t.term,'ru'));
+   if(matches.length){
+    const sec=make('section','','expo-dictionary-results-ux5');sec.append(make('h2','EXPO словарь · '+matches.length));
+    for(const {t} of matches.slice(0,5)){const row=make('div','','expo-dictionary-row-ux5');row.append(link(t.term,{section:'Пропуск',tool:'dictionary',term:t.id}),make('p',t.definition,'muted'));sec.append(row)}
+    sec.append(link('Открыть словарь',{section:'Пропуск',tool:'dictionary'}));$('cards').before(sec);
+   }
+   return;
+  }
+  if(!document.body.classList.contains('home-rubrics06811')&&!(cat==='Материалы'&&!rubric))return;
+  const all=published055().filter(x=>x.status==='published'&&['article','news'].includes(x.kind)&&Date.parse(x.publishedAt)<=Date.now());
+  const slots=[{name:'Новости EXPO',aliases:['Новости EXPO']},...(window.ExpoHomeConfig06811||[])];
+  const d=make('details','','expo-rubric-directory-ux5');d.append(make('summary','Все рубрики'));
+  const grid=make('div','','expo-rubric-links-ux5');
+  for(const slot of slots){const count=all.filter(x=>slot.aliases.includes(x.rubric)).length;if(!count)continue;grid.append(link(slot.name+' · '+count,{section:'Материалы',rubric:slot.name}))}
+  d.append(grid);$('heading').after(d);
+ }
+ const prev=render;render=function(...args){const result=prev.apply(this,args);mount();return result};mount();
+})();
+</script><style id="expo-rubrics-ux5-css">.expo-rubric-directory-ux5,.expo-dictionary-results-ux5{margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:12px;min-width:0}.expo-rubric-directory-ux5 summary{cursor:pointer;min-height:44px;padding:10px 0;box-sizing:border-box;font-weight:700}.expo-rubric-links-ux5{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.expo-rubric-links-ux5 a{display:flex;align-items:center;padding:8px;min-height:44px;box-sizing:border-box;border:1px solid var(--line);border-radius:8px;color:var(--fg);overflow-wrap:anywhere}.expo-dictionary-row-ux5{padding:10px 0;border-bottom:1px solid var(--line)}.expo-dictionary-row-ux5 a{font-weight:700;color:var(--accent)}.expo-dictionary-row-ux5 p{margin:6px 0}.expo-dictionary-results-ux5>a{display:inline-block;padding:10px 0}</style></body></html>
