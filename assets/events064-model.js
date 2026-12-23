@@ -129,7 +129,7 @@
     return equals('country', event.country) && equals('city', event.city) &&
       equals('topic', event.topic) && equals('venue', event.venueId) &&
       (ignore === 'rec' || state.rec !== '1' || !!recSupport(event)) &&
-      (ignore === 'organizer' || !state.organizer || event.organizerIds.includes(state.organizer)) &&
+      (ignore === 'organizer' || !state.organizer || (event.organizerIds || []).includes(state.organizer)) &&
       (!interval || (/^\d{4}-\d{2}$/.test(event.start) ? !state.day && !['today','week','next-week'].includes(state.period) && event.start >= interval[0].slice(0,7) && event.start <= interval[1].slice(0,7) : event.start <= interval[1] && event.end >= interval[0]));
   }
 
@@ -145,7 +145,7 @@
     if (key === 'city') scope.venue = '';
     const interval = range(scope);
     const compatible = pool.filter(event => matches(event, scope, key, interval));
-    const values = compatible.flatMap(event => key === 'organizer' ? event.organizerIds : [key === 'venue' ? event.venueId : event[key]]);
+    const values = compatible.flatMap(event => key === 'organizer' ? (event.organizerIds || []) : [key === 'venue' ? event.venueId : event[key]]);
     return [...new Set(values.filter(Boolean))].sort((a, b) => optionLabel(key, a).localeCompare(optionLabel(key, b), 'ru'));
   }
 
