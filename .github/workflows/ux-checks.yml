@@ -160,6 +160,21 @@ jobs:
                 await viewer.waitFor({state:'visible'});
                 await viewer.getByRole('button',{name:'Закрыть обложку'}).click();
                 await viewer.waitFor({state:'hidden'});
+                await page.goto(base+'articles/64/');
+                const articleCover=page.locator('#article img.article-cover').first();
+                await articleCover.waitFor({state:'visible'});
+                const articleBody=page.locator('#article .article-body');
+                await articleBody.waitFor({state:'visible'});
+                const ac=await articleCover.boundingBox();
+                const ab=await articleBody.boundingBox();
+                if(!mobile){
+                  assert.equal(await articleCover.evaluate(el=>getComputedStyle(el).cssFloat),'right');
+                  assert.ok(ac.x>ab.x,'Editorial cover must be on the right');
+                }else assert.equal(await articleCover.evaluate(el=>getComputedStyle(el).cssFloat),'none');
+                await articleCover.click();
+                await page.locator('.expo-cover-dialog[open]').waitFor({state:'visible'});
+                await page.keyboard.press('Escape');
+                await page.locator('.expo-cover-dialog[open]').waitFor({state:'hidden'});
               }
               assert.deepEqual(errors,[],'Unhandled JavaScript errors');
               console.log('Browser smoke checks passed: '+process.env.BROWSER+' / '+process.env.VIEWPORT);
