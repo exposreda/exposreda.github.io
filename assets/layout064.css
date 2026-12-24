@@ -86,3 +86,18 @@ body .related-events img{height:auto!important;aspect-ratio:16/9!important;objec
  }
  body.event064 .event-cover064,body.organizer064 .event-cover064{max-width:100%;margin-inline:auto}
 }
+
+/* Approved desktop detail layout: editorial text wraps beside the cover; event intro is a two-column row. */
+@media screen and (min-width:1000px){
+ body.article-mode #article{display:flow-root}
+ body.article-mode #article.hidden{display:none!important}
+ body.article-mode #article > img.article-cover{float:right;width:48%!important;max-width:48%!important;height:auto!important;max-height:none!important;aspect-ratio:16/9!important;object-fit:contain!important;margin:0 0 20px 28px!important}
+ body.article-mode #article > .cover-credit065{float:right;clear:right;width:48%;box-sizing:border-box;margin:0 0 16px 28px}
+ body.article-mode #article > .article-body{display:block;overflow:visible}
+ body.article-mode #article > .article-actions,body.article-mode #article > .related{clear:both}
+ body.event064 > main:has(> .event-heading064 + .event-cover064){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;align-items:start}
+ body.event064 > main:has(> .event-heading064 + .event-cover064) > *{grid-column:1/-1;min-width:0}
+ body.event064 > main > .event-heading064:has(+ .event-cover064){grid-column:1;margin-top:0}
+ body.event064 > main > .event-heading064 + .event-cover064{grid-column:2;width:100%;margin:0 0 24px}
+ body.event064 > main > .event-heading064 + .event-cover064 img{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:16/9!important;object-fit:contain!important}
+}
