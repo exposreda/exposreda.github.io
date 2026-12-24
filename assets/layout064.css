@@ -76,3 +76,13 @@ body.organizer064 .related064 .event-banner>a img{
 body .related-events img{height:auto!important;aspect-ratio:16/9!important;object-fit:cover!important}
 .cover-credit065{font-size:14px!important;line-height:1.55;color:var(--muted);margin:0 0 24px;overflow-wrap:anywhere}
 .article-sources065 a{overflow-wrap:anywhere}
+
+/* Desktop reading covers: fit the viewport without cropping or changing source files. */
+@media (min-width:1000px){
+ body .article-cover,body.event064 .event-cover064 img,body.organizer064 .event-cover064 img{
+  display:block!important;width:auto!important;max-width:100%!important;
+  height:auto!important;max-height:58vh!important;aspect-ratio:auto!important;
+  object-fit:contain!important;margin-inline:auto!important;
+ }
+ body.event064 .event-cover064,body.organizer064 .event-cover064{max-width:100%;margin-inline:auto}
+}
