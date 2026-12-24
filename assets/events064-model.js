@@ -4,10 +4,14 @@
   const organizers = new Map(app.organizers.map(item => [item.id, item]));
   const venues = new Map(app.venues.map(item => [item.id, item]));
 
+  const dateFormatters = new Map();
+  const timeFormatters = new Map();
+  function formatter(cache, zone, locale, options) {
+    if (!cache.has(zone)) cache.set(zone, new Intl.DateTimeFormat(locale, {timeZone:zone,...options}));
+    return cache.get(zone);
+  }
   function dateInZone(timeZone, now = new Date()) {
-    const parts = new Intl.DateTimeFormat('en-CA', {
-      timeZone, year: 'numeric', month: '2-digit', day: '2-digit'
-    }).formatToParts(now);
+    const parts = formatter(dateFormatters,timeZone,'en-CA',{year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);
     const fields = Object.fromEntries(parts.map(part => [part.type, part.value]));
     return `${fields.year}-${fields.month}-${fields.day}`;
   }
@@ -20,9 +24,7 @@
     if (today < event.start) return 'Скоро';
     if (today > event.end) return 'Завершена';
     if (today === event.end && event.closingTime) {
-      const time = new Intl.DateTimeFormat('en-GB', {
-        timeZone: event.timezone || 'Europe/Moscow', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
-      }).format(now);
+      const time = formatter(timeFormatters,event.timezone || 'Europe/Moscow','en-GB',{hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(now);
       if (time >= event.closingTime) return 'Завершена';
     }
     return 'Идёт сейчас';
@@ -35,7 +37,7 @@
     const today=dateInZone(zone,now);
     if(event.end<today)return true;
     if(event.end!==today || !/^([01]\d|2[0-3]):[0-5]\d$/.test(event.closingTime||''))return false;
-    const time=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(now);
+    const time=formatter(timeFormatters,zone,'en-GB',{hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(now);
     return time>=event.closingTime;
   }
 
