@@ -269,3 +269,23 @@ jobs:
           path: lighthouse-reports/*.json
           if-no-files-found: warn
           retention-days: 30
+
+  public-assets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify deployed shared cover assets
+        run: |
+          for i in $(seq 1 20); do
+            if curl -fsSL --max-time 20 'https://exposreda.ru/assets/layout064.css?verify=20261224cover' -o /tmp/expo-live.css &&
+               curl -fsSL --max-time 20 'https://exposreda.ru/assets/project06815.js?verify=20261224cover' -o /tmp/expo-live.js &&
+               cmp -s assets/layout064.css /tmp/expo-live.css &&
+               cmp -s assets/project06815.js /tmp/expo-live.js; then
+              echo 'Public CSS and JavaScript match the tested repository versions.'
+              exit 0
+            fi
+            sleep 20
+          done
+          echo 'Public assets could not be verified against this commit.'
+          exit 1
