@@ -109,6 +109,12 @@ jobs:
             try{
               const mobile=process.env.VIEWPORT==='mobile';
               const page=await browser.newPage({viewport:mobile?{width:390,height:844}:{width:1440,height:900},hasTouch:mobile});
+              await page.addInitScript(()=>{
+                window.__expoShifts=[];
+                try{new PerformanceObserver(list=>{
+                  for(const e of list.getEntries()) if(!e.hadRecentInput) window.__expoShifts.push({value:e.value,time:Math.round(e.startTime),sources:(e.sources||[]).map(s=>({node:s.node?.nodeName,id:s.node?.id,cls:String(s.node?.className||'').slice(0,160),before:s.previousRect?.toJSON(),after:s.currentRect?.toJSON()}))});
+                }).observe({type:'layout-shift',buffered:true})}catch(e){}
+              });
               const errors=[];
               page.on('pageerror',e=>errors.push(e.message));
               const base='http://localhost:8765/';
@@ -118,9 +124,17 @@ jobs:
                 await page.goto(base,{waitUntil:'domcontentloaded'});
                 await page.locator('.news-feature06811').waitFor({state:'visible'});
                 assert.equal(await page.locator('.news-feature06811').count(),1);
+                if(process.env.BROWSER==='chromium'){
+                  await page.waitForTimeout(1500);
+                  console.log('CLS home '+scheme,JSON.stringify(await page.evaluate(()=>window.__expoShifts)));
+                }
                 await page.goto(route({section:'Афиша',month:'2027-01'}));
                 await page.locator('.calendar064').waitFor({state:'visible'});
                 await page.getByRole('button',{name:'Выбрать месяц и год:',exact:false}).waitFor({state:'visible'});
+                if(process.env.BROWSER==='chromium'){
+                  await page.waitForTimeout(1500);
+                  console.log('CLS calendar '+scheme,JSON.stringify(await page.evaluate(()=>window.__expoShifts)));
+                }
                 const n=await page.locator('.calendar064').getAttribute('data-total-results');
                 assert.match(n||'',/^\d+$/);
                 await page.goto(route({q:'RUPLASTICA',searchArchive:'1'}));
