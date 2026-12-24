@@ -1,4 +1,5 @@
 import json, pathlib, datetime as dt, collections, xml.etree.ElementTree as ET, struct
+from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 root=pathlib.Path('.')
 base='https://exposreda.ru/'
@@ -31,7 +32,10 @@ duplicates(events,'id','event ID'); duplicates(pubs,'id','article ID')
 months=collections.Counter()
 for x in events:
     try:
-        start=dt.date.fromisoformat(x['start']); end=dt.date.fromisoformat(x['end'])
+        if x.get('datePrecision')=='month':
+            start=dt.date.fromisoformat(x['start']+'-01'); end=dt.date.fromisoformat(x['end']+'-01')
+        else:
+            start=dt.date.fromisoformat(x['start']); end=dt.date.fromisoformat(x['end'])
         if end<start: issue('DATE ORDER',x['id'])
         if start.year==2027: months[start.month]+=1
     except (ValueError,KeyError): issue('INVALID DATE',x.get('id'))
@@ -55,8 +59,18 @@ for x in events:
     u=base+'exhibitions/'+x['id']+'/'
     if not exists(u): issue('EVENT PAGE',u)
     elif u not in urls: issue('EVENT SITEMAP',u)
+class Canonical(HTMLParser):
+    url=None
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='link' and 'canonical' in a.get('rel','').lower().split(): self.url=a.get('href')
 for x in pubs:
     candidates=[base+'articles/'+str(x['id'])+'/',base+'articles/'+str(x.get('slug') or x['id'])+'/']
+    for u in list(candidates):
+        if exists(u):
+            parser=Canonical()
+            parser.feed((root/urlsplit(u).path.lstrip('/')/'index.html').read_text(encoding='utf-8'))
+            if parser.url and parser.url.startswith(base) and exists(parser.url): candidates.append(parser.url)
     if not any(exists(u) for u in candidates): issue('ARTICLE PAGE',x['id'])
     if not any(u in urls for u in candidates): issue('ARTICLE SITEMAP',x['id'])
 for name,expected in [('rss.xml',[x for x in pubs if x['kind']=='news']),('rss-all.xml',pubs)]:
