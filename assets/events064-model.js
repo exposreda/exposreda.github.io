@@ -10,10 +10,16 @@
     if (!cache.has(zone)) cache.set(zone, new Intl.DateTimeFormat(locale, {timeZone:zone,...options}));
     return cache.get(zone);
   }
+  const dateResults = new Map();
   function dateInZone(timeZone, now = new Date()) {
+    const stamp = Math.floor(now.getTime()/60000);
+    const cached = dateResults.get(timeZone);
+    if (cached && cached.stamp === stamp) return cached.value;
     const parts = formatter(dateFormatters,timeZone,'en-CA',{year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);
     const fields = Object.fromEntries(parts.map(part => [part.type, part.value]));
-    return `${fields.year}-${fields.month}-${fields.day}`;
+    const value = `${fields.year}-${fields.month}-${fields.day}`;
+    dateResults.set(timeZone,{stamp,value});
+    return value;
   }
 
   function status(event, now = new Date()) {
