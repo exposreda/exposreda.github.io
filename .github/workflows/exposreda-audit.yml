@@ -1,0 +1,29 @@
+name: EXPO technical audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exposreda-audit.yml'
+      - 'scripts/expo_audit.py'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit site files
+        run: python3 scripts/expo_audit.py
+      - name: Publish audit report
+        if: always()
+        run: |
+          if test -f expo-audit.md; then cat expo-audit.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: expo-technical-audit
+          path: expo-audit.md
+          retention-days: 30
