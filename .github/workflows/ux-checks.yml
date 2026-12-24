@@ -175,6 +175,18 @@ jobs:
                 await page.locator('.expo-cover-dialog[open]').waitFor({state:'visible'});
                 await page.keyboard.press('Escape');
                 await page.locator('.expo-cover-dialog[open]').waitFor({state:'hidden'});
+                if(!mobile){
+                  await page.setViewportSize({width:1024,height:768});
+                  assert.equal(await articleCover.evaluate(el=>getComputedStyle(el).cssFloat),'right');
+                  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'No horizontal overflow on small laptop article');
+                  await page.goto(base+'exhibitions/ruplastica-2027/');
+                  await page.locator('.event-cover064 img').waitFor({state:'visible'});
+                  const left=await page.locator('.event-heading064').boundingBox();
+                  const right=await page.locator('.event-cover064 img').boundingBox();
+                  assert.ok(right.x>=left.x+left.width-2,'Small laptop cover must remain on right');
+                  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'No horizontal overflow on small laptop event');
+                  await page.setViewportSize({width:1440,height:900});
+                }
               }
               assert.deepEqual(errors,[],'Unhandled JavaScript errors');
               console.log('Browser smoke checks passed: '+process.env.BROWSER+' / '+process.env.VIEWPORT);
