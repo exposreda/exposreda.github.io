@@ -32,12 +32,12 @@
     const thumbnailPath = String(original || '').replace(/^.*?(assets\/events\/[^?#]+).*$/, '$1');
     const thumbnail = thumbnailPath !== original && !thumbnailPath.startsWith('assets/events/') ? original : thumbnailPath.replace('assets/events/', 'assets/thumbs/events/');
     image.addEventListener('error', () => { if (image.getAttribute('src') !== original) image.src = original; }, {once:true});
-    image.src = thumbnailPath.startsWith('assets/events/') ? new URL(thumbnail, new URL('/', location.href)).href : original;
     image.decoding = 'async';
     image.alt = 'Редакционная афиша ' + event.title;
     image.width = 96;
     image.height = 96;
     image.loading = 'lazy';
+    image.src = thumbnailPath.startsWith('assets/events/') ? new URL(thumbnail, new URL('/', location.href)).href : original;
     imageLink.append(image);
     const copy = element('div');
     const title = element('a', event.title, 'event-title');
