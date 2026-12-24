@@ -143,6 +143,23 @@ jobs:
                 await page.goto(base+'exhibitions/ruplastica-2027/');
                 await page.locator('.event-heading064 h1').waitFor({state:'visible'});
                 assert.match(await page.locator('.event-heading064 h1').innerText(),/RUPLASTICA/);
+                const cover=page.locator('.event-cover064 img').first();
+                await cover.waitFor({state:'visible'});
+                const headingBox=await page.locator('.event-heading064').boundingBox();
+                const coverBox=await cover.boundingBox();
+                if(!mobile) assert.ok(coverBox.x>=headingBox.x+headingBox.width-2,'Desktop cover must be right of introduction');
+                else assert.ok(coverBox.y>=headingBox.y+headingBox.height-2,'Mobile cover must remain below introduction');
+                await cover.click();
+                const viewer=page.locator('.expo-cover-dialog[open]');
+                await viewer.waitFor({state:'visible'});
+                assert.ok(await viewer.locator('img').evaluate(img=>img.complete&&img.naturalWidth>0)||await viewer.locator('img').evaluate(img=>img.decode().then(()=>true)));
+                await page.keyboard.press('Escape');
+                await viewer.waitFor({state:'hidden'});
+                await cover.focus();
+                await page.keyboard.press('Enter');
+                await viewer.waitFor({state:'visible'});
+                await viewer.getByRole('button',{name:'Закрыть обложку'}).click();
+                await viewer.waitFor({state:'hidden'});
               }
               assert.deepEqual(errors,[],'Unhandled JavaScript errors');
               console.log('Browser smoke checks passed: '+process.env.BROWSER+' / '+process.env.VIEWPORT);
