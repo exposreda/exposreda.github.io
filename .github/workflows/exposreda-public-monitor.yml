@@ -1,0 +1,49 @@
+name: EXPO public monitor
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exposreda-public-monitor.yml'
+permissions:
+  contents: read
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check public website and XML
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, xml.etree.ElementTree as ET, time, os
+          base = 'https://exposreda.ru/'
+          failures = []
+          lines = ['## Public website monitor']
+          for path in ['', 'robots.txt', 'rss.xml', 'rss-all.xml', 'sitemap.xml', 'b73e91c84f624ad5a901d6e83c572fb0.txt']:
+              try:
+                  start = time.monotonic()
+                  with urllib.request.urlopen(base+path, timeout=30) as r:
+                      body = r.read()
+                      assert r.status == 200 and r.geturl().startswith(base)
+                  if path.endswith('.xml'):
+                      doc = ET.fromstring(body)
+                      assert doc.tag == ('{http://www.sitemaps.org/schemas/sitemap/0.9}urlset' if path=='sitemap.xml' else 'rss')
+                  if path == 'robots.txt': assert base+'sitemap.xml' in body.decode()
+                  if path.endswith('fb0.txt'): assert body.decode().strip() == path[:-4]
+                  lines.append(f'- OK /{path}: {time.monotonic()-start:.2f}s')
+              except Exception as e:
+                  failures.append(path)
+                  lines.append(f'- FAIL /{path}: {e}')
+          try:
+              with urllib.request.urlopen('http://exposreda.ru/', timeout=30) as r:
+                  assert r.geturl().startswith(base)
+              lines.append('- OK HTTP to HTTPS redirect')
+          except Exception as e:
+              failures.append('redirect')
+              lines.append(f'- FAIL HTTP redirect: {e}')
+          report = '\n'.join(lines)
+          print(report)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(report+'\n')
+          if failures: raise SystemExit(1)
+          PY
