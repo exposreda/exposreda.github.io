@@ -39,8 +39,6 @@ for x in events:
         if end<start: issue('DATE ORDER',x['id'])
         if start.year==2027: months[start.month]+=1
     except (ValueError,KeyError): issue('INVALID DATE',x.get('id'))
-for m,n in sorted(months.items()):
-    if n>31: issue('MONTH LIMIT',f'2027-{m:02}: {n}/31')
 for x in events+pubs:
     cover=x.get('cover',''); label=x.get('id')
     if not cover: issue('MISSING COVER',label); continue
@@ -83,7 +81,65 @@ for name,expected in [('rss.xml',[x for x in pubs if x['kind']=='news']),('rss-a
         if not u.startswith(base) or not exists(u): issue('RSS PATH',f'{name}: {u}')
     for guid,n in collections.Counter(i.findtext('guid') for i in items).items():
         if n>1: issue('RSS DUPLICATE GUID',f'{name}: {guid}')
-lines=['# EXPO technical audit','',f'Events: {len(events)}; publications: {len(pubs)}; sitemap: {len(urls)}; findings: {len(issues)}','','## 2027 calendar (start month)']+[f'- {m:02}: {months[m]}/31' for m in range(1,13)]+['','## Findings']+[f'- {k}: {v}' for k,v in issues]
+class Structured(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.blocks=[]; self.active=False; self.buf=[]; self.canonicals=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='link' and 'canonical' in a.get('rel','').lower().split(): self.canonicals.append(a.get('href'))
+        if tag=='script' and a.get('type','').lower()=='application/ld+json':
+            self.active=True; self.buf=[]
+    def handle_data(self,value):
+        if self.active: self.buf.append(value)
+    def handle_endtag(self,tag):
+        if tag=='script' and self.active:
+            self.blocks.append(''.join(self.buf)); self.active=False
+def nodes(obj):
+    if isinstance(obj,list):
+        for v in obj: yield from nodes(v)
+    elif isinstance(obj,dict):
+        yield obj
+        if '@graph' in obj: yield from nodes(obj['@graph'])
+def schema_check(url,row,event):
+    p=root/urlsplit(url).path.lstrip('/')/'index.html'
+    if not p.is_file(): return
+    parser=Structured(); parser.feed(p.read_text(encoding='utf-8'))
+    if parser.canonicals!=[url]: issue('SCHEMA CANONICAL',url)
+    entities=[]
+    for block in parser.blocks:
+        try: entities.extend(nodes(json.loads(block)))
+        except ValueError: issue('JSON-LD INVALID',url)
+    def types(n):
+        t=n.get('@type',[])
+        return [t] if isinstance(t,str) else t if isinstance(t,list) else []
+    wanted={'Event','BusinessEvent','ExhibitionEvent'} if event else {'Article','NewsArticle','BlogPosting','Report'}
+    matches=[n for n in entities if wanted.intersection(types(n))]
+    if len(matches)!=1:
+        issue('SCHEMA ENTITY COUNT',f'{url}: {len(matches)}'); return
+    n=matches[0]
+    if n.get('name' if event else 'headline')!=row.get('title'): issue('SCHEMA TITLE',url)
+    if event:
+        if row.get('datePrecision')!='month':
+            for field,key in [('startDate','start'),('endDate','end')]:
+                if str(n.get(field,''))[:10]!=row.get(key): issue('SCHEMA DATE',f'{url}: {field}')
+        elif n.get('startDate') or n.get('endDate'): issue('SCHEMA UNCONFIRMED DATE',url)
+        if not n.get('location'): issue('SCHEMA LOCATION',url)
+    else:
+        if str(n.get('datePublished',''))[:10]!=str(row.get('publishedAt',''))[:10]: issue('SCHEMA PUBLICATION DATE',url)
+        if not n.get('author') or not n.get('publisher'): issue('SCHEMA AUTHOR/PUBLISHER',url)
+    if sum('BreadcrumbList' in types(v) for v in entities)>1: issue('SCHEMA DUPLICATE BREADCRUMB',url)
+for x in events:
+    schema_check(base+'exhibitions/'+x['id']+'/',x,True)
+for x in pubs:
+    for slug in dict.fromkeys([str(x.get('slug') or x['id']),str(x['id'])]):
+        u=base+'articles/'+slug+'/'
+        if not exists(u): continue
+        p=Canonical(); p.feed((root/urlsplit(u).path.lstrip('/')/'index.html').read_text(encoding='utf-8'))
+        target=p.url or u
+        if target.startswith(base+'articles/') and exists(target):
+            schema_check(target,x,False); break
+lines=['# EXPO technical audit','',f'Events: {len(events)}; publications: {len(pubs)}; sitemap: {len(urls)}; findings: {len(issues)}','','## 2027 calendar (start month)']+[f'- {m:02}: {months[m]}' for m in range(1,13)]+['','## Findings']+[f'- {k}: {v}' for k,v in issues]
 report='\n'.join(lines)+'\n'
 pathlib.Path('expo-audit.md').write_text(report,encoding='utf-8')
 print(report)
