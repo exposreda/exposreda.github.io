@@ -4,6 +4,7 @@ from urllib.parse import urlsplit, unquote
 root=pathlib.Path('.')
 base='https://exposreda.ru/'
 issues=[]
+pending=[]
 def issue(code,detail): issues.append((code,str(detail)))
 def data(path,key):
     s=(root/path).read_text(encoding='utf-8')
@@ -124,7 +125,11 @@ def schema_check(url,row,event):
             for field,key in [('startDate','start'),('endDate','end')]:
                 if str(n.get(field,''))[:10]!=row.get(key): issue('SCHEMA DATE',f'{url}: {field}')
         elif n.get('startDate') or n.get('endDate'): issue('SCHEMA UNCONFIRMED DATE',url)
-        if not n.get('location'): issue('SCHEMA LOCATION',url)
+        if not n.get('location'):
+            venue=str(row.get('venue') or '').strip().casefold()
+            if venue in ('', 'уточняется', 'не подтверждено', 'согласовывается'):
+                pending.append(('VENUE UNCONFIRMED',url))
+            else: issue('SCHEMA LOCATION',url)
     else:
         if str(n.get('datePublished',''))[:10]!=str(row.get('publishedAt',''))[:10]: issue('SCHEMA PUBLICATION DATE',url)
         if not n.get('author') or not n.get('publisher'): issue('SCHEMA AUTHOR/PUBLISHER',url)
@@ -140,6 +145,7 @@ for x in pubs:
         if target.startswith(base+'articles/') and exists(target):
             schema_check(target,x,False); break
 lines=['# EXPO technical audit','',f'Events: {len(events)}; publications: {len(pubs)}; sitemap: {len(urls)}; findings: {len(issues)}','','## 2027 calendar (start month)']+[f'- {m:02}: {months[m]}' for m in range(1,13)]+['','## Findings']+[f'- {k}: {v}' for k,v in issues]
+lines+=['','## Pending editorial verification']+[f'- {k}: {v}' for k,v in pending]
 report='\n'.join(lines)+'\n'
 pathlib.Path('expo-audit.md').write_text(report,encoding='utf-8')
 print(report)
