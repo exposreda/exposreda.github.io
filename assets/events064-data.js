@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "siso-ceo-summit-2027",
+      "title": "SISO CEO Summit 2027",
+      "eventType": "conference",
+      "start": "2027-04-05",
+      "end": "2027-04-08",
+      "country": "США",
+      "city": "Амелия-Айленд",
+      "venue": "The Ritz-Carlton Amelia Island",
+      "topic": "Управление выставочным бизнесом и отраслевые тенденции",
+      "url": "https://www.siso.org/ceo",
+      "desc": "Ежегодная встреча руководителей выставочных компаний SISO посвящена развитию выставочного бизнеса. Организатор анонсирует круглые столы для малого бизнеса, обсуждение отраслевых исследований и тенденций 2027 года, женский форум и профессиональные встречи. Мероприятие ориентировано на собственников и руководителей компаний, организующих выставки. Стоимость и условия участия следует уточнять на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "SISO",
+      "timezone": "America/New_York",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/siso-ceo-summit-2027/event.ics",
+      "sources": [
+        "https://www.siso.org/ceo",
+        "https://www.siso.org/calendar-of-events/siso-ceo-summit"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Регистрация на официальном сайте.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "pcma-convening-leaders-2027",
       "title": "PCMA Convening Leaders 2027",
       "eventType": "conference",
