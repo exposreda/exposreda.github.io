@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:intersec-global-dubai-2027@exposreda.ru
+DTSTAMP:20261230T180000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Intersec Global 2027
+LOCATION:Dubai World Trade Centre
+URL:https://exposreda.ru/exhibitions/intersec-global-dubai-2027/
+END:VEVENT
+END:VCALENDAR
