@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:mce-south-europe-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271110
+SUMMARY:MCE South Europe 2027
+LOCATION:Малага — Коста-дель-Соль\, Испания
+URL:https://exposreda.ru/exhibitions/mce-south-europe-2027/
+END:VEVENT
+END:VCALENDAR

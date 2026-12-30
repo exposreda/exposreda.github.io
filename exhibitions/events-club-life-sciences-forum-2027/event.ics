@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:events-club-life-sciences-forum-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270616
+SUMMARY:Events Club Life Sciences Forum 2027
+LOCATION:Рига\, Латвия
+URL:https://exposreda.ru/exhibitions/events-club-life-sciences-forum-2027/
+END:VEVENT
+END:VCALENDAR
