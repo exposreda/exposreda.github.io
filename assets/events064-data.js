@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "pcma-convening-emea-2027",
+      "title": "PCMA Convening EMEA 2027",
+      "eventType": "conference",
+      "start": "2027-09-13",
+      "end": "2027-09-15",
+      "country": "Испания",
+      "city": "Севилья",
+      "venue": "FIBES",
+      "topic": "MICE и событийный маркетинг",
+      "url": "https://www.pcma.org/event/convening-emea-2027/",
+      "desc": "Конференция PCMA объединяет специалистов деловых мероприятий Европы, Ближнего Востока и Африки. В центре внимания — профессиональное обучение, событийный маркетинг и развитие деловых связей. Организатор ожидает более 600 очных участников. В 2026 году в Лиссабоне мероприятие собрало 565 очных участников и 814 участников с учётом онлайн-аудитории из 42 стран. Условия регистрации уточняются.",
+      "organizerIds": [],
+      "organizerSearch": "PCMA",
+      "timezone": "Europe/Madrid",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/pcma-convening-emea-2027/event.ics",
+      "sources": [
+        "https://www.pcma.org/event/convening-emea-2027/",
+        "https://www.pcma.org/press_release/pcma-closes-largest-convening-emea/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "aipc-annual-conference-2027",
       "title": "AIPC Annual Conference 2027",
       "eventType": "conference",
