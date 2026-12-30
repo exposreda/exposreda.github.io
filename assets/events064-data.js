@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "pcma-convening-apac-2027",
+      "title": "PCMA Convening APAC 2027",
+      "eventType": "conference",
+      "start": "2027-04-18",
+      "end": "2027-04-20",
+      "country": "Сингапур",
+      "city": "Сингапур",
+      "venue": "Marina Bay Sands",
+      "topic": "MICE, инновации и событийный маркетинг",
+      "url": "https://www.pcma.org/event/convening-apac-2027/",
+      "desc": "Конференция PCMA APAC объединяет руководителей и молодых специалистов индустрии деловых мероприятий Азиатско-Тихоокеанского региона. В центре внимания — профессиональное развитие, инновации, региональные тенденции и практические решения для организаторов мероприятий. В 2026 году конференция в Сингапуре собрала более 400 руководителей отрасли. Условия регистрации и стоимость следует уточнять у организатора.",
+      "organizerIds": [],
+      "organizerSearch": "PCMA",
+      "timezone": "Asia/Singapore",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/pcma-convening-apac-2027/event.ics",
+      "sources": [
+        "https://www.pcma.org/event/convening-apac-2027/",
+        "https://www.pcma.org/press_release/ceo-quarterly-update-june-2026/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "pcma-convening-emea-2027",
       "title": "PCMA Convening EMEA 2027",
       "eventType": "conference",
