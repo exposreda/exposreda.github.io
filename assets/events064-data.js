@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "mpi-theevent-2027",
+      "title": "MPI theEVENT 2027",
+      "eventType": "conference",
+      "start": "2027-09-12",
+      "end": "2027-09-14",
+      "country": "Канада",
+      "city": "Шарлоттаун",
+      "venue": "Уточняется",
+      "topic": "MICE и профессиональное образование",
+      "url": "https://www.mpi.org/events/events/",
+      "desc": "Канадская конференция MPI объединяет организаторов деловых мероприятий, поставщиков услуг и специалистов MICE. Встреча посвящена профессиональному обучению, обмену опытом и развитию деловых связей. Принимающая сторона Meet PEI организует мероприятие при поддержке города Шарлоттаун и региональных партнёров. Подробная программа и условия регистрации будут объявлены дополнительно.",
+      "organizerIds": [],
+      "organizerSearch": "MPI",
+      "timezone": "America/Halifax",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/mpi-theevent-2027/event.ics",
+      "sources": [
+        "https://www.mpi.org/events/events/",
+        "https://meetpei.com/theevent2027-press-release/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "mpi-emec-2027",
       "title": "MPI European Meetings & Events Conference 2027",
       "eventType": "conference",
