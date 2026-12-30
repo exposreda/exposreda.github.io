@@ -1,6 +1,39 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "iaee-expo-expo-2027",
+      "title": "Expo! Expo! IAEE 2027",
+      "eventType": "conference",
+      "start": "2027-12-06",
+      "end": "2027-12-08",
+      "country": "США",
+      "city": "Новый Орлеан",
+      "venue": "Ernest N. Morial Convention Center",
+      "topic": "Выставочная индустрия и профессиональное образование",
+      "url": "https://www.iaee.com/event/expo-expo-2027/",
+      "desc": "Ежегодная конференция и выставка Международной ассоциации выставок и мероприятий (IAEE) пройдёт 6–8 декабря 2027 года в Новом Орлеане. Мероприятие объединяет организаторов выставок, представителей площадок и поставщиков отраслевых решений. В центре внимания — профессиональное образование, технологии организации мероприятий и развитие деловых связей. Программа и условия участия выпуска 2027 года уточняются.",
+      "organizerIds": [],
+      "organizerSearch": "IAEE",
+      "timezone": "America/Chicago",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/iaee-expo-expo-2027/event.ics",
+      "sources": [
+        "https://www.iaee.com/event/expo-expo-2027/",
+        "https://www.iaee.com/news/expo-expo-iaees-annual-meeting-exhibition-brews-something-better-in-milwaukee/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ.",
+      "previousEditionStats": {
+        "year": 2026,
+        "exhibitors": 219,
+        "visitors": null,
+        "exhibitionArea": 3084
+      }
+    },
+    {
       "id": "ufi-global-congress-2027",
       "title": "94-й Всемирный конгресс UFI — UFI Global Congress 2027",
       "eventType": "conference",

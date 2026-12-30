@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:iaee-expo-expo-2027@exposreda.ru
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:Expo! Expo! IAEE 2027
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, USA
+URL:https://exposreda.ru/exhibitions/iaee-expo-expo-2027/
+END:VEVENT
+END:VCALENDAR
