@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "icca-congress-2027",
+      "title": "66-й Всемирный конгресс ICCA 2027",
+      "eventType": "conference",
+      "start": "2027-10-24",
+      "end": "2027-10-27",
+      "country": "Руанда",
+      "city": "Кигали",
+      "venue": "Kigali Convention Centre",
+      "topic": "Конгрессная индустрия, MICE и международное сотрудничество",
+      "url": "https://www.iccacongress.org/event/iccacongress2027",
+      "desc": "66-й конгресс Международной ассоциации конгрессов и конференций (ICCA) пройдёт 24–27 октября 2027 года в Кигали, Руанда. В центре внимания — развитие международных деловых мероприятий, роль Африки в индустрии MICE, обмен профессиональным опытом и сотрудничество ассоциаций, площадок и поставщиков услуг. Тема конгресса связана с философией Ubuntu, подчёркивающей значение сообщества и совместного развития. Основные даты подтверждены организатором; 23 октября предусмотрены предварительные мероприятия. Регистрация доступна на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "ICCA",
+      "timezone": "Africa/Kigali",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/icca-congress-2027/event.ics",
+      "sources": [
+        "https://www.iccacongress.org/event/iccacongress2027",
+        "https://www.iccaworld.org/news/post/announcing-the-next-icca-congresses-kigali-2027-and-muscat-2028/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Регистрация на официальном сайте.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "iaee-expo-expo-2027",
       "title": "Expo! Expo! IAEE 2027",
       "eventType": "conference",
