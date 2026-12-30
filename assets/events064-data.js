@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "esr-chicago-2027",
+      "title": "Exhibit Sales Roundtable — Chicago 2027",
+      "eventType": "conference",
+      "start": "2027-06-24",
+      "end": "2027-06-24",
+      "country": "США",
+      "city": "Чикаго",
+      "venue": "Уточняется",
+      "topic": "Продажи выставочных площадей и спонсорство",
+      "url": "https://www.lippmanconnects.com/esr?page=1",
+      "desc": "Камерная профессиональная встреча для руководителей и специалистов по продаже выставочных площадей и спонсорских пакетов. До 30 участников обсуждают поиск клиентов, удержание экспонентов, ценообразование, оценку отдачи от участия и дополнительные источники выручки. Программа предусматривает 5,5 учебного часа для продления сертификации CEM. Время работы 08:00–16:30. Площадка уточняется.",
+      "organizerIds": [],
+      "organizerSearch": "Lippman Connects",
+      "timezone": "America/Chicago",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/esr-chicago-2027/event.ics",
+      "sources": [
+        "https://www.lippmanconnects.com/esr?page=1",
+        "https://www.lippmanconnects.com/whats-next?page=5"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "475 USD; 425 USD за каждого дополнительного коллегу.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "large-show-roundtable-2027",
       "title": "Large Show Roundtable 2027",
       "eventType": "conference",
