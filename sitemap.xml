@@ -1446,9 +1446,19 @@
   <url>
     <loc>https://exposreda.ru/organizers/koelnmesse-japan/</loc>
   </url>
-<url><loc>https://exposreda.ru/exhibitions/site-global-conference-2027/</loc></url>
-<url><loc>https://exposreda.ru/exhibitions/site-incentive-summit-americas-2027/</loc></url>
-<url><loc>https://exposreda.ru/exhibitions/site-incentive-summit-2027/</loc></url>
-<url><loc>https://exposreda.ru/exhibitions/destinations-international-ceo-summit-2027/</loc></url>
-<url><loc>https://exposreda.ru/exhibitions/convention-sales-services-summit-2027/</loc></url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/site-global-conference-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/site-incentive-summit-americas-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/site-incentive-summit-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/destinations-international-ceo-summit-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/convention-sales-services-summit-2027/</loc>
+  </url>
 </urlset>
