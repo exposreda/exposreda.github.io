@@ -26,9 +26,11 @@ window.Expo064 = {
       "focus": "Обратите внимание на программу hosted buyers и возможности прямых переговоров с поставщиками.",
       "desc": "Профессиональная выставка индустрии встреч, конгрессов и корпоративных поездок. Представляет туристические направления, гостиницы, площадки и поставщиков услуг.",
       "practical": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
-      "organizerIds": [],
+      "organizerIds": [
+        "northstar-meetings-group"
+      ],
       "organizerSearch": "Northstar Meetings Group",
-      "organizerContact": "https://www.themeetingsshow.com/",
+      "organizerContact": "https://www.northstarmeetingsgroup.com/",
       "registration": "https://www.themeetingsshow.com/registeryourinterest",
       "registrationLabel": "Официальный сайт / регистрация",
       "registrationNote": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
@@ -82,9 +84,11 @@ window.Expo064 = {
       "focus": "Изучите решения для управления потоками посетителей, временной инфраструктуры и технического обеспечения.",
       "desc": "Выставка оборудования и услуг для массовых, спортивных, культурных и корпоративных мероприятий. Особое внимание уделяется инфраструктуре, безопасности и производственным технологиям.",
       "practical": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
-      "organizerIds": [],
+      "organizerIds": [
+        "mash-media"
+      ],
       "organizerSearch": "Mash Media",
-      "organizerContact": "https://www.eventproductionshow.co.uk/",
+      "organizerContact": "https://www.mashmedia.net/",
       "registration": "https://www.eventproductionshow.co.uk/registration",
       "registrationLabel": "Официальный сайт / регистрация",
       "registrationNote": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
@@ -145,9 +149,11 @@ window.Expo064 = {
       "focus": "Сравните предложения площадок, подрядчиков и решения по устойчивому развитию мероприятий.",
       "desc": "Выставка поставщиков услуг для деловых мероприятий, конференций и выставок. Экспозиция объединяет площадки, агентства, технологические компании и туристические направления.",
       "practical": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
-      "organizerIds": [],
+      "organizerIds": [
+        "mash-media"
+      ],
       "organizerSearch": "Mash Media",
-      "organizerContact": "https://www.international-confex.com/",
+      "organizerContact": "https://www.mashmedia.net/",
       "registration": "https://www.international-confex.com/",
       "registrationLabel": "Официальный сайт / регистрация",
       "registrationNote": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
@@ -201,7 +207,9 @@ window.Expo064 = {
       "focus": "Изучите инструменты MarTech, автоматизации, искусственного интеллекта и управления клиентским опытом.",
       "desc": "Новая выставка маркетинговых технологий для специалистов событийной индустрии. Проходит одновременно с Event Tech Live; одна регистрация предоставляет доступ к обоим мероприятиям.",
       "practical": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
-      "organizerIds": [],
+      "organizerIds": [
+        "amp-events"
+      ],
       "organizerSearch": "AMP Events Limited",
       "organizerContact": "https://eventtechlive.com/",
       "registration": "https://eventtechlive.com/register-interest/",
@@ -257,7 +265,9 @@ window.Expo064 = {
       "focus": "Сравните решения поставщиков на демонстрациях и оцените применимость технологий для собственных мероприятий.",
       "desc": "Профессиональная выставка цифровых решений для организации мероприятий: регистрация, приложения, аналитика, искусственный интеллект и взаимодействие с аудиторией.",
       "practical": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
-      "organizerIds": [],
+      "organizerIds": [
+        "amp-events"
+      ],
       "organizerSearch": "AMP Events Limited",
       "organizerContact": "https://eventtechlive.com/",
       "registration": "https://eventtechlive.com/register-interest/",
@@ -11799,7 +11809,7 @@ window.Expo064 = {
       "organizerIds": [
         "imex-group"
       ],
-      "organizerContact": "https://frankfurt.imexevents.com/",
+      "organizerContact": "https://imexevents.com/",
       "registration": "https://frankfurt.imexevents.com/",
       "registrationLabel": "Официальный сайт",
       "registrationNote": "Актуальные условия регистрации и доступа к деловой программе уточняйте на официальном сайте мероприятия перед поездкой.",
@@ -16823,12 +16833,16 @@ window.Expo064 = {
     {
       "id": "imex-group",
       "name": "IMEX Group",
-      "website": "https://frankfurt.imexevents.com/",
-      "description": "Организатор международных выставок индустрии деловых мероприятий IMEX.",
+      "website": "https://imexevents.com/",
+      "description": "Британский организатор международных профессиональных выставок индустрии деловых мероприятий, конгрессов и мотивационных поездок. Основные проекты — IMEX Frankfurt и IMEX America.",
       "sources": [
-        "https://frankfurt.imexevents.com/"
+        "https://imexevents.com/media/press-releases/imex-sunday-times-top-10-awards",
+        "https://imexevents.com/media/press-releases/the-imex-group-appoints-new-chief-operating-officer"
       ],
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-30",
+      "history": "Компания основана в 2001 году. Первый IMEX Frankfurt прошёл в 2003 году, а IMEX America стартовала в Лас-Вегасе в 2011 году.",
+      "statistics": "Две международные выставки; 82 сотрудника в Брайтоне по данным компании за 2025 год.",
+      "geography": "Великобритания, Германия, США; международная аудитория."
     },
     {
       "id": "messe-muenchen",
@@ -17046,6 +17060,52 @@ window.Expo064 = {
         "https://lk.parkzoo.ru/de/companies/company/2961-artis-ekspo.html"
       ],
       "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "amp-events",
+      "name": "AMP Events Limited",
+      "website": "https://eventtechlive.com/",
+      "description": "Британский организатор специализированных мероприятий в сфере событийных технологий. Компания развивает выставки, профессиональные премии и отраслевые информационные продукты для организаторов событий и поставщиков цифровых решений.",
+      "history": "Компания основана Адамом Парри. В 2027 году Event Tech Live проводится в четырнадцатый раз; одновременно запускается Marketing Technology Live London.",
+      "statistics": "14-й выпуск Event Tech Live в 2027 году; два выставочных проекта в Лондоне. Регистрационный номер компании: 08430479.",
+      "geography": "Великобритания, Лондон; международная профессиональная аудитория.",
+      "sources": [
+        "https://eventtechlive.com/key-facts/",
+        "https://eventtechlive.com/legal/privacy-policy-cookies/",
+        "https://eventtechlive.com/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "mash-media",
+      "name": "Mash Media",
+      "website": "https://www.mashmedia.net/",
+      "description": "Британская медиакомпания и организатор профессиональных мероприятий для выставочной, конгрессной и событийной индустрии. Объединяет отраслевые издания, выставки, встречи специалистов и премии.",
+      "history": "История компании восходит к отраслевому справочнику, выпущенному в конце 1994 года. Проект развивался под первоначальным названием The Exhibitor Club, затем расширил портфель медиа и мероприятий.",
+      "statistics": "По данным корпоративной страницы истории: более 40 сотрудников, около 30 продуктов и услуг, охват свыше 100 тысяч специалистов MICE ежегодно. Дата самих показателей не указана.",
+      "geography": "Великобритания; международная аудитория отраслевых изданий.",
+      "sources": [
+        "https://www.mashmedia.net/how-it-all-began",
+        "https://www.mashmedia.net/our-events",
+        "https://www.mashmedia.net/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "northstar-meetings-group",
+      "name": "Northstar Meetings Group",
+      "website": "https://www.northstarmeetingsgroup.com/",
+      "description": "Подразделение Northstar Travel Group, специализирующееся на профессиональной информации, деловых встречах, конгрессах, мотивационных поездках и спортивном туризме. Развивает отраслевые медиа и мероприятия для заказчиков и поставщиков услуг.",
+      "history": "The Meetings Show запущена в 2013 году. В 2019 году Northstar сообщила о приобретении выставочного бизнеса Centaur Travel & Meetings, включая The Meetings Show. В 2025 году материнская Northstar Travel Group вошла в состав JTB.",
+      "statistics": "2013 — первый выпуск The Meetings Show; 2019 — приобретение проекта Northstar. Сводная актуальная численность сотрудников подразделения не подтверждена.",
+      "geography": "США, Великобритания, Азиатско-Тихоокеанский регион; международный рынок деловых мероприятий.",
+      "sources": [
+        "https://www.northstarmeetingsgroup.com/About-Us",
+        "https://www.northstarmeetingsgroup.com/News/Industry/Northstar-Acquires-Centaur-Media-Travel-Meetings-Ltd-and-Meetings-Show/AMP",
+        "https://www.northstarmeetingsgroup.com/News/Industry/Northstar-Travel-Group-to-be-acquired-by-JTB-Corp",
+        "https://www.northstarmeetingsgroup.com/destination-guides/international"
+      ],
+      "checkedAt": "2026-12-30"
     }
   ],
   "venues": [
