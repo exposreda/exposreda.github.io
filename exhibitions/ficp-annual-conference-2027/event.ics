@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:ficp-annual-conference-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271111
+SUMMARY:FICP Annual Conference 2027
+LOCATION:Пуэрто-Рико\, США
+URL:https://exposreda.ru/exhibitions/ficp-annual-conference-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:iacc-americas-knowledge-exchange-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:IACC Americas Knowledge Exchange 2027
+LOCATION:Шарлотсвилл\, США
+URL:https://exposreda.ru/exhibitions/iacc-americas-knowledge-exchange-2027/
+END:VEVENT
+END:VCALENDAR

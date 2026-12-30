@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:sgmp-national-education-conference-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:SGMP National Education Conference 2027
+LOCATION:Питтсбург\, США
+URL:https://exposreda.ru/exhibitions/sgmp-national-education-conference-2027/
+END:VEVENT
+END:VCALENDAR

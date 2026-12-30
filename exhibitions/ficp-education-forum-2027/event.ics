@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:ficp-education-forum-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:FICP Education Forum 2027
+LOCATION:Марана\, Аризона\, США
+URL:https://exposreda.ru/exhibitions/ficp-education-forum-2027/
+END:VEVENT
+END:VCALENDAR
