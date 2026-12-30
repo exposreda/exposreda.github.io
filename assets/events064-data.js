@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "ufi-european-conference-2027",
+      "title": "UFI European Conference 2027",
+      "eventType": "conference",
+      "start": "2027-06-02",
+      "end": "2027-06-04",
+      "country": "Италия",
+      "city": "Римини",
+      "venue": "Rimini Expo Centre",
+      "topic": "Выставочная индустрия и международное сотрудничество",
+      "url": "https://www.ufi.org/events/ufi-european-conference-2027/",
+      "desc": "Европейская конференция UFI состоится 2–4 июня 2027 года в выставочном центре Римини. Принимающая сторона — Italian Exhibition Group. Встреча объединяет организаторов выставок, руководителей площадок, отраслевые ассоциации и поставщиков услуг. Участники обсуждают развитие выставочного бизнеса, инновации и международное сотрудничество. Регистрация открыта для специалистов отрасли; льготные тарифы действуют до 11 февраля 2027 года. В 2026 году конференция в Измире собрала около 400 делегатов, индекс NPS составил +60.",
+      "organizerIds": [],
+      "organizerSearch": "UFI",
+      "timezone": "Europe/Rome",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/ufi-european-conference-2027/event.ics",
+      "sources": [
+        "https://www.ufi.org/events/ufi-european-conference-2027/",
+        "https://www.ufi.org/media-releases/registration-now-open-for-2027-ufi-european-conference-in-rimini-italy/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Регистрация открыта.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "siso-ceo-summit-2027",
       "title": "SISO CEO Summit 2027",
       "eventType": "conference",

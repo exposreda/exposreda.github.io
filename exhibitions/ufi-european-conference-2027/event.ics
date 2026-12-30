@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:ufi-european-conference-2027@exposreda.ru
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:UFI European Conference 2027
+LOCATION:Rimini Expo Centre\, Italy
+URL:https://exposreda.ru/exhibitions/ufi-european-conference-2027/
+END:VEVENT
+END:VCALENDAR
