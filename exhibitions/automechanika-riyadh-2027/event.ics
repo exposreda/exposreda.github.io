@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:automechanika-riyadh-2027@exposreda.ru
+DTSTAMP:20261230T180000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270624
+SUMMARY:Automechanika Riyadh 2027
+LOCATION:Riyadh Front Exhibition & Conference Center
+URL:https://exposreda.ru/exhibitions/automechanika-riyadh-2027/
+END:VEVENT
+END:VCALENDAR

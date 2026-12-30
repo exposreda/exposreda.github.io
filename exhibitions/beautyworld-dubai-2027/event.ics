@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:beautyworld-dubai-2027@exposreda.ru
+DTSTAMP:20261230T180000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Beautyworld Dubai 2027
+LOCATION:Dubai Exhibition Centre
+URL:https://exposreda.ru/exhibitions/beautyworld-dubai-2027/
+END:VEVENT
+END:VCALENDAR

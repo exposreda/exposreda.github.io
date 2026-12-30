@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:paperworld-middle-east-2027@exposreda.ru
+DTSTAMP:20261230T180000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Paperworld Middle East 2027
+LOCATION:Dubai World Trade Centre
+URL:https://exposreda.ru/exhibitions/paperworld-middle-east-2027/
+END:VEVENT
+END:VCALENDAR
