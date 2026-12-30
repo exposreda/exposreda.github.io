@@ -1,6 +1,34 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "ufi-asia-pacific-conference-2027",
+      "title": "UFI Asia-Pacific Conference 2027",
+      "eventType": "conference",
+      "start": "2027-03-18",
+      "end": "2027-03-19",
+      "country": "Индонезия",
+      "city": "Бали, Нуса-Дуа",
+      "venue": "Bali Nusa Dua Convention Center",
+      "topic": "Выставочная индустрия и международное сотрудничество",
+      "url": "https://www.ufi.org/events/ufi-asia-pacific-conference-2027/",
+      "desc": "Азиатско-Тихоокеанская конференция UFI пройдёт 18–19 марта 2027 года на Бали при поддержке Indonesia Exhibition Companies Association (IECA). Организаторы выставок, операторы площадок и поставщики услуг обсудят перспективы регионального рынка и развитие международных деловых связей. Участие открыто для специалистов отрасли, включая компании, не входящие в UFI. В 2026 году встреча в Бангкоке собрала более 260 делегатов. Подробную программу, спикеров и тарифы следует проверять на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "UFI",
+      "timezone": "Asia/Makassar",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/ufi-asia-pacific-conference-2027/event.ics",
+      "sources": [
+        "https://www.ufi.org/events/ufi-asia-pacific-conference-2027/",
+        "https://www.ufi.org/media-releases/registration-now-open-for-the-2027-ufi-asia-pacific-conference-in-bali-indonesia/",
+        "https://www.ufi.org/events/ufi-asia-pacific-conference-2026/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Регистрация открыта.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "ufi-european-conference-2027",
       "title": "UFI European Conference 2027",
       "eventType": "conference",
