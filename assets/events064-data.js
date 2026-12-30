@@ -1,6 +1,32 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "pcma-convening-leaders-2027",
+      "title": "PCMA Convening Leaders 2027",
+      "eventType": "conference",
+      "start": "2027-01-10",
+      "end": "2027-01-13",
+      "country": "США",
+      "city": "Майами-Бич",
+      "venue": "Miami Beach Convention Center",
+      "topic": "Индустрия деловых мероприятий и профессиональное образование",
+      "url": "https://conveningleaders.org/",
+      "desc": "Ежегодная конференция PCMA объединяет профессионалов индустрии деловых мероприятий. В программе — образовательные сессии, обмен опытом организации мероприятий, обсуждение технологий и деловые встречи. Условия участия и актуальную программу следует уточнять на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "PCMA",
+      "timezone": "America/New_York",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/pcma-convening-leaders-2027/event.ics",
+      "sources": [
+        "https://conveningleaders.org/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Условия на официальном сайте.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "icca-congress-2027",
       "title": "66-й Всемирный конгресс ICCA 2027",
       "eventType": "conference",
