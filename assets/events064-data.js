@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "siso-leadership-conference-2027",
+      "title": "SISO Leadership Conference 2027",
+      "eventType": "conference",
+      "start": "2027-08-17",
+      "end": "2027-08-19",
+      "country": "США",
+      "city": "Детройт",
+      "venue": "Huntington Place",
+      "topic": "Управление выставочным бизнесом и инновации",
+      "url": "https://www.siso.org/leadership",
+      "desc": "Конференция SISO состоится 17–19 августа 2027 года в Детройте, в Huntington Place. Она ориентирована на собственников выставочных компаний, руководителей и перспективных управленцев. Тематика включает инновации, искусственный интеллект, аналитику данных, эффективность продаж и развитие бизнеса. Участники смогут обменяться практическим опытом и установить профессиональные контакты. Программу, спикеров и стоимость участия следует уточнять на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "SISO",
+      "timezone": "America/Detroit",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/siso-leadership-conference-2027/event.ics",
+      "sources": [
+        "https://www.siso.org/leadership",
+        "https://www.siso.org/leadership/the-siso-leadership-conference"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Условия на официальном сайте.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "ufi-global-ceo-summit-2027",
       "title": "UFI Global CEO Summit 2027",
       "eventType": "conference",
