@@ -1254,9 +1254,19 @@
   <url>
     <loc>https://exposreda.ru/exhibitions/icca-business-workshop-johannesburg-2027/</loc>
   </url>
-  <url><loc>https://exposreda.ru/exhibitions/mce-central-eastern-europe-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/events-club-associations-forum-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/mce-north-west-europe-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/events-club-life-sciences-forum-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/mce-south-europe-2027/</loc></url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/mce-central-eastern-europe-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/events-club-associations-forum-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/mce-north-west-europe-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/events-club-life-sciences-forum-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/mce-south-europe-2027/</loc>
+  </url>
 </urlset>
