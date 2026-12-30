@@ -1269,9 +1269,19 @@
   <url>
     <loc>https://exposreda.ru/exhibitions/mce-south-europe-2027/</loc>
   </url>
-  <url><loc>https://exposreda.ru/exhibitions/elx-annual-congress-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/admei-annual-conference-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/iapco-annual-meeting-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/cvent-connect-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/iapco-edge-amsterdam-2027/</loc></url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/elx-annual-congress-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/admei-annual-conference-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/iapco-annual-meeting-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/cvent-connect-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/iapco-edge-amsterdam-2027/</loc>
+  </url>
 </urlset>
