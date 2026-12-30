@@ -1,6 +1,32 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "ufi-global-ceo-summit-2027",
+      "title": "UFI Global CEO Summit 2027",
+      "eventType": "conference",
+      "start": "2027-01-27",
+      "end": "2027-01-29",
+      "country": "Испания",
+      "city": "Мадрид",
+      "venue": "Уточняется",
+      "topic": "Стратегия выставочного бизнеса",
+      "url": "https://www.ufi.org/events/ufi-global-ceo-summit-2027-in-madrid/",
+      "desc": "Саммит UFI пройдёт 27–29 января 2027 года в Мадриде. Закрытая конференция предназначена для руководителей международных выставочных компаний и операторов площадок. В центре внимания — стратегические вызовы отрасли, перспективы развития и обмен опытом между руководителями. Регистрация открыта для приглашённых руководителей соответствующего уровня. Конкретную площадку, программу и стоимость следует уточнять у организатора.",
+      "organizerIds": [],
+      "organizerSearch": "UFI",
+      "timezone": "Europe/Madrid",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/ufi-global-ceo-summit-2027/event.ics",
+      "sources": [
+        "https://www.ufi.org/events/ufi-global-ceo-summit-2027-in-madrid/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Только по приглашению.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "ufi-asia-pacific-conference-2027",
       "title": "UFI Asia-Pacific Conference 2027",
       "eventType": "conference",
