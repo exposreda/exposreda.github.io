@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:pcma-business-events-summit-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270624
+SUMMARY:PCMA Business Events Summit 2027
+LOCATION:South Lake Tahoe region\, Nevada\, USA
+URL:https://exposreda.ru/exhibitions/pcma-business-events-summit-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,6 +1,34 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "pcma-business-events-summit-2027",
+      "title": "PCMA Business Events Summit 2027",
+      "eventType": "conference",
+      "start": "2027-06-20",
+      "end": "2027-06-23",
+      "country": "США",
+      "city": "Южное побережье озера Тахо, Невада",
+      "venue": "Уточняется",
+      "topic": "MICE и профессиональное образование",
+      "url": "https://www.pcma.org/event/business-events-summit-2027/",
+      "desc": "Профессиональный образовательный саммит PCMA, ранее известный как edUcon, посвящён практическим навыкам управления деловыми мероприятиями. Формат включает углублённые занятия и совместное решение отраслевых задач. Участие предназначено для членов PCMA; новым участникам доступен тариф с членством. Ожидается около 800 специалистов. В 2026 году в Пуэрто-Рико участвовали 686 специалистов очно. Точная площадка и стоимость уточняются.",
+      "organizerIds": [],
+      "organizerSearch": "PCMA",
+      "timezone": "America/Los_Angeles",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/pcma-business-events-summit-2027/event.ics",
+      "sources": [
+        "https://www.pcma.org/event/business-events-summit-2027/",
+        "https://businesseventssummit.org/",
+        "https://www.pcma.org/press_release/pcma-business-events-summit-convened-industry-leaders-in-puerto-rico-to-explore-the-future-of-strategic-event-leadership/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Для членов PCMA; доступен тариф с членством.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "pcma-convening-latam-2027",
       "title": "PCMA Convening LATAM 2027",
       "eventType": "conference",
