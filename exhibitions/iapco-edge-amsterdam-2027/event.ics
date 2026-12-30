@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:iapco-edge-amsterdam-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:IAPCO EDGE Amsterdam 2027
+LOCATION:Амстердам\, Нидерланды
+URL:https://exposreda.ru/exhibitions/iapco-edge-amsterdam-2027/
+END:VEVENT
+END:VCALENDAR

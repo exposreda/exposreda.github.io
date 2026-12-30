@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:admei-annual-conference-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:ADMEI Annual Conference 2027
+LOCATION:Новый Орлеан\, США
+URL:https://exposreda.ru/exhibitions/admei-annual-conference-2027/
+END:VEVENT
+END:VCALENDAR

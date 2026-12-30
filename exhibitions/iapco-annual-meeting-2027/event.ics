@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:iapco-annual-meeting-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:IAPCO Annual Meeting & General Assembly 2027
+LOCATION:Мумбаи\, Индия
+URL:https://exposreda.ru/exhibitions/iapco-annual-meeting-2027/
+END:VEVENT
+END:VCALENDAR
