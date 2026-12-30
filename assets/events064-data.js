@@ -1,6 +1,32 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "mpi-world-education-congress-2027",
+      "title": "MPI World Education Congress 2027",
+      "eventType": "conference",
+      "start": "2027-06-28",
+      "end": "2027-06-30",
+      "country": "США",
+      "city": "Лас-Вегас",
+      "venue": "Уточняется",
+      "topic": "MICE и профессиональное образование",
+      "url": "https://www.mpi.org/events/events",
+      "desc": "Всемирный образовательный конгресс MPI объединяет специалистов деловых мероприятий. В центре внимания — профессиональное развитие, обмен опытом и деловые контакты. Программу, площадку и условия участия следует уточнять у организатора.",
+      "organizerIds": [],
+      "organizerSearch": "MPI",
+      "timezone": "America/Los_Angeles",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/mpi-world-education-congress-2027/event.ics",
+      "sources": [
+        "https://www.mpi.org/events/events"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Условия на официальном сайте.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "siso-leadership-conference-2027",
       "title": "SISO Leadership Conference 2027",
       "eventType": "conference",

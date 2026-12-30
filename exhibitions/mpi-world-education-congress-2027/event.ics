@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:mpi-world-education-congress-2027@exposreda.ru
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:MPI World Education Congress 2027
+LOCATION:Las Vegas\, USA
+URL:https://exposreda.ru/exhibitions/mpi-world-education-congress-2027/
+END:VEVENT
+END:VCALENDAR
