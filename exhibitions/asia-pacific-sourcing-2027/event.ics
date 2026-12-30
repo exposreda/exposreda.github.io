@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:asia-pacific-sourcing-2027@exposreda.ru
+DTSTAMP:20261230T190000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Asia-Pacific Sourcing 2027
+LOCATION:Koelnmesse
+URL:https://exposreda.ru/exhibitions/asia-pacific-sourcing-2027/
+END:VEVENT
+END:VCALENDAR

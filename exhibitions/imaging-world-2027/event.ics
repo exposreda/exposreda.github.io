@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:imaging-world-2027@exposreda.ru
+DTSTAMP:20261230T190000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:Imaging World inspired by photokina 2027
+LOCATION:Koelnmesse
+URL:https://exposreda.ru/exhibitions/imaging-world-2027/
+END:VEVENT
+END:VCALENDAR
