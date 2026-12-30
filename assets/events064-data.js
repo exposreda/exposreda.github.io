@@ -1,6 +1,32 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "ufi-global-congress-2027",
+      "title": "94-й Всемирный конгресс UFI — UFI Global Congress 2027",
+      "eventType": "conference",
+      "start": "2027-11-02",
+      "end": "2027-11-05",
+      "country": "Мексика",
+      "city": "Гвадалахара",
+      "venue": "Expo Guadalajara",
+      "topic": "Выставочная индустрия и международное сотрудничество",
+      "url": "https://www.ufi.org/events/94th-ufi-global-congress-in-guadalajara/",
+      "desc": "Ежегодный конгресс международной ассоциации выставочной индустрии UFI состоится 2–5 ноября 2027 года в Expo Guadalajara, Мексика. Принимающая сторона — Guadalajara Convention and Visitors Bureau. Конгресс объединяет руководителей выставочных компаний, операторов площадок и отраслевых специалистов для профессионального обмена, обсуждения развития выставочного бизнеса и международного сотрудничества. Участие предназначено для членов UFI; программу, спикеров и стоимость следует уточнять на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "UFI",
+      "timezone": "America/Mexico_City",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/ufi-global-congress-2027/event.ics",
+      "sources": [
+        "https://www.ufi.org/events/94th-ufi-global-congress-in-guadalajara/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Для членов UFI. Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "ruplastica-2027",
       "title": "RUPLASTICA 2027",
       "start": "2027-01-26",

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:ufi-global-congress-2027@exposreda.ru
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271106
+SUMMARY:UFI Global Congress 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://exposreda.ru/exhibitions/ufi-global-congress-2027/
+END:VEVENT
+END:VCALENDAR
