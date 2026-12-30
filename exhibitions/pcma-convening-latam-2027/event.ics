@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:pcma-convening-latam-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270427
+SUMMARY:PCMA Convening LATAM 2027
+LOCATION:The Westin Lima Hotel and Convention Center\, Lima\, Peru
+URL:https://exposreda.ru/exhibitions/pcma-convening-latam-2027/
+END:VEVENT
+END:VCALENDAR

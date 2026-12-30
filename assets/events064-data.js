@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "pcma-convening-latam-2027",
+      "title": "PCMA Convening LATAM 2027",
+      "eventType": "conference",
+      "start": "2027-04-24",
+      "end": "2027-04-26",
+      "country": "Перу",
+      "city": "Лима",
+      "venue": "The Westin Lima Hotel and Convention Center",
+      "topic": "MICE и инновации",
+      "url": "https://www.pcma.org/event/2027-convening-latam/",
+      "desc": "Конференция PCMA объединяет специалистов деловых мероприятий Латинской Америки. Основные направления — инновации, развитие региональной индустрии, обмен знаниями и установление профессиональных контактов между представителями различных отраслей. В 2026 году конференция в Кито собрала 503 участника из 22 стран. Программа и стоимость участия уточняются у организатора.",
+      "organizerIds": [],
+      "organizerSearch": "PCMA",
+      "timezone": "America/Lima",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/pcma-convening-latam-2027/event.ics",
+      "sources": [
+        "https://www.pcma.org/event/2027-convening-latam/",
+        "https://www.pcma.org/press_release/ceo-quarterly-update-june-2026/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "pcma-convening-apac-2027",
       "title": "PCMA Convening APAC 2027",
       "eventType": "conference",
