@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:site-global-conference-2027@exposreda.ru
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:SITE Global Conference 2027
+LOCATION:Ванкувер\, Канада
+URL:https://exposreda.ru/exhibitions/site-global-conference-2027/
+END:VEVENT
+END:VCALENDAR

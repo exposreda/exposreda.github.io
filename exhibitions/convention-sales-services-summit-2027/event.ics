@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:convention-sales-services-summit-2027@exposreda.ru
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Convention Sales & Services Summit 2027
+LOCATION:Финикс\, США
+URL:https://exposreda.ru/exhibitions/convention-sales-services-summit-2027/
+END:VEVENT
+END:VCALENDAR

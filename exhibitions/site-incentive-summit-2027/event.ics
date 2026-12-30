@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:site-incentive-summit-2027@exposreda.ru
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270717
+SUMMARY:SITE Incentive Summit 2027
+LOCATION:Марракеш\, Марокко
+URL:https://exposreda.ru/exhibitions/site-incentive-summit-2027/
+END:VEVENT
+END:VCALENDAR
