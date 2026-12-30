@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "mpi-emec-2027",
+      "title": "MPI European Meetings & Events Conference 2027",
+      "eventType": "conference",
+      "start": "2027-02-20",
+      "end": "2027-02-23",
+      "country": "Ирландия",
+      "city": "Голуэй",
+      "venue": "The Galmont Hotel & Spa",
+      "topic": "MICE и профессиональное образование",
+      "url": "https://emec.mpi.org/event/3ee7e0cc-5ef7-4d2a-8a78-5e480e652a4e/summary",
+      "desc": "Европейская конференция MPI впервые пройдёт в Ирландии. Основная площадка — The Galmont Hotel & Spa. Программа объединяет шесть направлений: лидерство, искусственный интеллект и инновации, событийный дизайн, партнёрство и развитие бизнеса, инклюзивность, устойчивое развитие и роль принимающей территории. Участники смогут обменяться практическим опытом и установить профессиональные контакты. Регистрация открыта.",
+      "organizerIds": [],
+      "organizerSearch": "MPI",
+      "timezone": "Europe/Dublin",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/mpi-emec-2027/event.ics",
+      "sources": [
+        "https://emec.mpi.org/event/3ee7e0cc-5ef7-4d2a-8a78-5e480e652a4e/summary",
+        "https://www.mpi.org/events/events"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Регистрация открыта.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "mpi-world-education-congress-2027",
       "title": "MPI World Education Congress 2027",
       "eventType": "conference",
