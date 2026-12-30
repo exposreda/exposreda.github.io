@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "large-show-roundtable-2027",
+      "title": "Large Show Roundtable 2027",
+      "eventType": "conference",
+      "start": "2027-11-04",
+      "end": "2027-11-04",
+      "country": "США",
+      "city": "Филадельфия",
+      "venue": "Уточняется",
+      "topic": "Управление крупными выставками",
+      "url": "https://www.lippmanconnects.com/lsr",
+      "desc": "Профессиональная встреча руководителей выставок B2B с чистой выставочной площадью от 11 613 м². Участники обсуждают привлечение посетителей, развитие команд, взаимодействие с экспонентами и поставщиками, обмениваются управленческим опытом. Предусмотрено 6 учебных часов для продления сертификации CEM. Время работы 07:30–16:00. Площадка и подробная программа 2027 года уточняются.",
+      "organizerIds": [],
+      "organizerSearch": "Lippman Connects",
+      "timezone": "America/New_York",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/large-show-roundtable-2027/event.ics",
+      "sources": [
+        "https://www.lippmanconnects.com/lsr",
+        "https://www.lippmanconnects.com/whats-next?page=8"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "495 USD; 445 USD за каждого дополнительного коллегу. На сайте доступна форма интереса.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "aar-chicago-2027",
       "title": "Attendee Acquisition Roundtable — Chicago 2027",
       "eventType": "conference",

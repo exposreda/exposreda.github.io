@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:large-show-roundtable-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Large Show Roundtable 2027
+LOCATION:Philadelphia\, USA
+URL:https://exposreda.ru/exhibitions/large-show-roundtable-2027/
+END:VEVENT
+END:VCALENDAR
