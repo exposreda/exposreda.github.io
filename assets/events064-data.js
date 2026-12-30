@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "ecef-2027",
+      "title": "Exhibition and Convention Executives Forum (ECEF) 2027",
+      "eventType": "conference",
+      "start": "2027-06-02",
+      "end": "2027-06-02",
+      "country": "США",
+      "city": "Вашингтон",
+      "venue": "Marriott Marquis",
+      "topic": "Управление выставочным бизнесом",
+      "url": "https://www.lippmanconnects.com/ecef",
+      "desc": "Форум руководителей выставочных и конгрессных компаний посвящён развитию бизнеса, обмену управленческим опытом и профессиональным контактам. Организатор рассчитывает объединить 250 руководителей. Предусмотрены деловые встречи и демонстрации технологий для маркетинга, продаж и операционного управления. В 2026 году юбилейный форум собрал 276 участников. IAEE признаёт 4,75 учебного часа для продления сертификации CEM.",
+      "organizerIds": [],
+      "organizerSearch": "Lippman Connects",
+      "timezone": "America/New_York",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/ecef-2027/event.ics",
+      "sources": [
+        "https://www.lippmanconnects.com/ecef",
+        "https://exhibitcitynews.com/ecef-25th-anniversary/"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Регистрация открыта. 795 USD до 28 февраля, далее 895 USD.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "pcma-business-events-summit-2027",
       "title": "PCMA Business Events Summit 2027",
       "eventType": "conference",
