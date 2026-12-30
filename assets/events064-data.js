@@ -14484,7 +14484,14 @@ window.Expo064 = {
       "registration": "",
       "registrationNote": "Площадка, регистрация и часы работы уточняются.",
       "hours": [],
-      "materials": [],
+      "materials": [
+        {
+          "status": "published",
+          "eventId": "kbu-expo-2027",
+          "url": "articles/kbu-expo-2027-anons/",
+          "title": "В Ташкенте впервые пройдёт международная выставка KBU EXPO 2027"
+        }
+      ],
       "sources": [
         {
           "name": "Письмо организатора от 29.12.2026 и оригинальный логотип KBU EXPO",
