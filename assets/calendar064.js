@@ -81,11 +81,24 @@
   };
 
   app.renderCalendar = function(personal = false) {
+    const geoOptions = [['','Все'],['ru','Россия'],['europe','Европа'],['asia','Азия'],['america','Америка'],['other','Другие']];
+    const geoNames = Object.fromEntries(geoOptions);
+    const geoRegion = country => {
+      const key = String(country || '').trim().toLowerCase();
+      if (!key) return '';
+      if (['россия','рф','russia','russian federation'].includes(key)) return 'ru';
+      const groups = {
+        europe: 'австрия|албания|андорра|беларусь|белоруссия|бельгия|болгария|босния и герцеговина|великобритания|венгрия|германия|греция|дания|ирландия|исландия|испания|италия|косово|латвия|литва|лихтенштейн|люксембург|мальта|молдавия|молдова|монако|нидерланды|норвегия|польша|португалия|румыния|сан-марино|северная македония|сербия|словакия|словения|украина|финляндия|франция|хорватия|черногория|чехия|швейцария|швеция|эстония|ватикан|соединенное королевство|соединённое королевство',
+        asia: 'азербайджан|армения|афганистан|бангладеш|бахрейн|бруней|бутан|вьетнам|грузия|израиль|индия|индонезия|иордания|ирак|иран|йемен|казахстан|камбоджа|катар|кипр|киргизия|кыргызстан|китай|кнр|кувейт|лаос|ливан|малайзия|мальдивы|монголия|мьянма|непал|оаэ|объединённые арабские эмираты|объединенные арабские эмираты|оман|пакистан|палестина|саудовская аравия|северная корея|сингапур|сирия|таджикистан|таиланд|тайвань|тимор-лесте|туркменистан|турция|узбекистан|филиппины|шри-ланка|южная корея|республика корея|япония|гонконг|макао',
+        america: 'антигуа и барбуда|аргентина|багамы|барбадос|белиз|боливия|бразилия|венесуэла|гаити|гайана|гватемала|гондурас|гренада|доминика|доминиканская республика|канада|колумбия|коста-рика|куба|мексика|никарагуа|панама|парагвай|перу|сальвадор|сент-китс и невис|сент-люсия|сент-винсент и гренадины|суринам|сша|соединенные штаты америки|соединённые штаты америки|тринидад и тобаго|уругвай|чили|эквадор|ямайка|пуэрто-рико'
+      };
+      return Object.keys(groups).find(region => groups[region].split('|').includes(key)) || 'other';
+    };
     let state = app.calendarState();
     const params = new URLSearchParams(location.hash.slice(1));
     state.eventType = ['exhibition','forum','conference','congress'].includes(params.get('eventType')) ? params.get('eventType') : '';
     state.admission = ['free','paid','unknown'].includes(params.get('admission')) ? params.get('admission') : '';
-    state.region = ['ru','world'].includes(params.get('region')) ? params.get('region') : '';
+    state.region = ([...geoOptions.map(([value])=>value),'world']).includes(params.get('region')) ? params.get('region') : '';
     state.view = params.get('view') === 'list' ? 'list' : '';
     const stateKey = personal ? 'personal' : 'public';
     const hasExplicitState = ['country', 'city', 'topic', 'venue', 'organizer', 'rec', 'admission', 'month', 'day', 'period', 'archive', 'eventType', 'region', 'view'].some(key => params.has(key));
@@ -122,7 +135,7 @@
       const a=event.visitorAdmission;
       return a && typeof a.text==='string' && a.text.trim() && typeof a.source==='string' && /^https?:\/\//i.test(a.source) && ['free','paid'].includes(a.kind) ? a.kind : 'unknown';
     };
-    const regionMatches = event => !state.region || (state.region === 'ru' ? event.country === 'Россия' : !!event.country && event.country !== 'Россия');
+    const regionMatches = event => !state.region || (state.region === 'world' ? !!geoRegion(event.country) && geoRegion(event.country) !== 'ru' : geoRegion(event.country) === state.region);
     const eligible = app.events.filter(event => regionMatches(event) && (!state.admission || admissionKind(event) === state.admission));
     const renderNow = new Date();
     const archived = new Map(eligible.map(event => [event, app.isArchived(event, renderNow)]));
@@ -191,10 +204,18 @@
         b.addEventListener('click',()=>change(value));row.append(b);
       }return row;
     };
-    root.append(bar('География',[['','Все'],['ru','Россия'],['world','Мир']],state.region,value=>updateState(state,{region:value,country:'',city:'',venue:''},personal)));
+    const geoBar = bar('География',geoOptions,state.region,value=>updateState(state,{region:value,country:'',city:'',venue:''},personal));
+    geoBar.classList.add('geo-filter064');
+    if (!document.getElementById('geo-filter-style064')) {
+      const style = element('style');
+      style.id = 'geo-filter-style064';
+      style.textContent = '.calendar-toggle-ux2.geo-filter064{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.geo-filter064 button{width:100%;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}@media(max-width:600px){.calendar-toggle-ux2.geo-filter064{grid-template-columns:repeat(3,minmax(0,1fr))}}';
+      document.head.append(style);
+    }
+    root.append(geoBar);
     root.append(bar('Режим просмотра',[['list','Список'],['','Календарь']],state.view,value=>updateState(state,{view:value},personal)));
     const chipValues = filterLabels.map(([key,label])=>[key,state[key]?label+': '+app.optionLabel(key,state[key]):'']);
-    chipValues.push(['rec',state.rec?'Поддержка РЭЦ':''],['admission',({free:'Бесплатные',paid:'Платные',unknown:'Стоимость не указана'})[state.admission]||''],['region',({ru:'Россия',world:'Мир'})[state.region]||'']);
+    chipValues.push(['rec',state.rec?'Поддержка РЭЦ':''],['admission',({free:'Бесплатные',paid:'Платные',unknown:'Стоимость не указана'})[state.admission]||''],['region',({...geoNames,world:'Мир'})[state.region]||'']);
     const activeChips=chipValues.filter(([,label])=>label);
     root.dataset.activeFilters=String(activeChips.length);
     if(activeChips.length){
