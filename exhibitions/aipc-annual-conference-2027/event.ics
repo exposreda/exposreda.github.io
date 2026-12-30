@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:aipc-annual-conference-2027@exposreda.ru
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270701
+SUMMARY:AIPC Annual Conference 2027
+LOCATION:St. John's Convention Centre\, Canada
+URL:https://exposreda.ru/exhibitions/aipc-annual-conference-2027/
+END:VEVENT
+END:VCALENDAR

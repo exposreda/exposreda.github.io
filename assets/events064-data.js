@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "aipc-annual-conference-2027",
+      "title": "AIPC Annual Conference 2027",
+      "eventType": "conference",
+      "start": "2027-06-27",
+      "end": "2027-06-30",
+      "country": "Канада",
+      "city": "Сент-Джонс",
+      "venue": "St. John's Convention Centre",
+      "topic": "Управление конгрессными и выставочными центрами",
+      "url": "https://aipc.org/annual-conference/",
+      "desc": "Ежегодная конференция Международной ассоциации конгрессных центров объединяет руководителей площадок и партнёров отрасли. В центре внимания — адаптация к технологическим, экономическим и экологическим изменениям, связь с местными сообществами и развитие будущих руководителей в рамках Future Shapers. Программа и условия регистрации уточняются.",
+      "organizerIds": [],
+      "organizerSearch": "AIPC",
+      "timezone": "America/St_Johns",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/aipc-annual-conference-2027/event.ics",
+      "sources": [
+        "https://aipc.org/annual-conference/",
+        "https://www.linkedin.com/posts/aipc_aipc-aipc2027-businessevents-activity-7478461460474634240-Z1G7"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "Условия уточняются.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "mpi-theevent-2027",
       "title": "MPI theEVENT 2027",
       "eventType": "conference",
