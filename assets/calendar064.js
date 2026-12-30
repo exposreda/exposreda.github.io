@@ -204,7 +204,19 @@
         b.addEventListener('click',()=>change(value));row.append(b);
       }return row;
     };
-    const geoBar = bar('География',geoOptions,state.region,value=>updateState(state,{region:value,country:'',city:'',venue:''},personal));
+    const geoTotals = new Map(geoOptions.map(([value]) => [value, 0]));
+    const geoState = { ...state, region:'', country:'', city:'', venue:'' };
+    for (const event of app.events) {
+      if (state.admission && admissionKind(event) !== state.admission) continue;
+      if (personal ? !savedSet.has(event.id) : app.isArchived(event, renderNow) !== (state.archive === '1')) continue;
+      if (!personal && state.archive !== '1' && state.eventType && (event.eventType || 'exhibition') !== state.eventType) continue;
+      if (!app.matches(event, geoState)) continue;
+      geoTotals.set('', geoTotals.get('') + 1);
+      const region = geoRegion(event.country);
+      if (region) geoTotals.set(region, (geoTotals.get(region) || 0) + 1);
+    }
+    const geoOptionsWithCounts = geoOptions.map(([value, name]) => [value, name + ' · ' + geoTotals.get(value)]);
+    const geoBar = bar('География',geoOptionsWithCounts,state.region,value=>updateState(state,{region:value,country:'',city:'',venue:''},personal));
     geoBar.classList.add('geo-filter064');
     if (!document.getElementById('geo-filter-style064')) {
       const style = element('style');
