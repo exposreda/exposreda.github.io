@@ -1,6 +1,33 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "aar-chicago-2027",
+      "title": "Attendee Acquisition Roundtable — Chicago 2027",
+      "eventType": "conference",
+      "start": "2027-07-29",
+      "end": "2027-07-29",
+      "country": "США",
+      "city": "Чикаго",
+      "venue": "Уточняется",
+      "topic": "Маркетинг выставок и привлечение посетителей",
+      "url": "https://www.lippmanconnects.com/aar",
+      "desc": "Профессиональная встреча маркетологов выставочной индустрии посвящена привлечению и удержанию посетителей, цифровому продвижению, исследованиям аудитории и обмену практическим опытом. Программа предусматривает 5,75 учебного часа для продления сертификации CEM. Время работы: 8:00–16:30. Площадка уточняется.",
+      "organizerIds": [],
+      "organizerSearch": "Lippman Connects",
+      "timezone": "America/Chicago",
+      "cover": "assets/events/conference-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/aar-chicago-2027/event.ics",
+      "sources": [
+        "https://www.lippmanconnects.com/aar",
+        "https://www.lippmanconnects.com/whats-next?page=5"
+      ],
+      "checkedAt": "2026-12-30",
+      "registrationNote": "475 USD; 425 USD за каждого дополнительного коллегу.",
+      "materials": [],
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ."
+    },
+    {
       "id": "ecef-2027",
       "title": "Exhibition and Convention Executives Forum (ECEF) 2027",
       "eventType": "conference",
