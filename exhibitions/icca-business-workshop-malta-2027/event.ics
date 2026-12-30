@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:icca-business-workshop-malta-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270314
+SUMMARY:ICCA Business Workshop Malta 2027
+LOCATION:Сент-Джулианс\, Мальта
+URL:https://exposreda.ru/exhibitions/icca-business-workshop-malta-2027/
+END:VEVENT
+END:VCALENDAR

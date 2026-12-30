@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:icca-business-workshop-johannesburg-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270912
+SUMMARY:ICCA Business Workshop Johannesburg 2027
+LOCATION:Йоханнесбург\, ЮАР
+URL:https://exposreda.ru/exhibitions/icca-business-workshop-johannesburg-2027/
+END:VEVENT
+END:VCALENDAR

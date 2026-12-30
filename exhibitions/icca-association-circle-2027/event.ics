@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:icca-association-circle-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270511
+SUMMARY:ICCA Association Circle 2027
+LOCATION:Франкфурт-на-Майне\, Германия
+URL:https://exposreda.ru/exhibitions/icca-association-circle-2027/
+END:VEVENT
+END:VCALENDAR
