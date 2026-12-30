@@ -1,6 +1,282 @@
 window.Expo064 = {
   "events": [
     {
+      "id": "the-meetings-show-2027",
+      "title": "The Meetings Show 2027",
+      "eventType": "exhibition",
+      "start": "2027-06-23",
+      "end": "2027-06-24",
+      "country": "Великобритания",
+      "city": "Лондон",
+      "venue": "Excel London",
+      "topic": "Деловые мероприятия и конгрессный туризм",
+      "url": "https://www.themeetingsshow.com/",
+      "summary": "Профессиональная выставка индустрии встреч, конгрессов и корпоративных поездок. Представляет туристические направления, гостиницы, площадки и поставщиков услуг.",
+      "description": [
+        "Профессиональная выставка индустрии встреч, конгрессов и корпоративных поездок. Представляет туристические направления, гостиницы, площадки и поставщиков услуг.",
+        "Целевая аудитория: Организаторы деловых мероприятий, закупщики, конгрессные бюро и агентства.",
+        "Условия допуска, расписание и регистрацию уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Деловые мероприятия и конгрессный туризм"
+      ],
+      "audience": "Организаторы деловых мероприятий, закупщики, конгрессные бюро и агентства.",
+      "focus": "Обратите внимание на программу hosted buyers и возможности прямых переговоров с поставщиками.",
+      "desc": "Профессиональная выставка индустрии встреч, конгрессов и корпоративных поездок. Представляет туристические направления, гостиницы, площадки и поставщиков услуг.",
+      "practical": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "Northstar Meetings Group",
+      "organizerContact": "https://www.themeetingsshow.com/",
+      "registration": "https://www.themeetingsshow.com/registeryourinterest",
+      "registrationLabel": "Официальный сайт / регистрация",
+      "registrationNote": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
+      "timezone": "Europe/London",
+      "address": "Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "venueUrl": "https://www.excel.london/",
+      "checkedAt": "2026-12-30",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.themeetingsshow.com/"
+        },
+        {
+          "name": "Информация организатора",
+          "url": "https://www.themeetingsshow.com/registeryourinterest"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/exhibition-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/the-meetings-show-2027/event.ics",
+      "hours": [],
+      "materials": [],
+      "seriesId": "the-meetings-show",
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ.",
+      "previousEditionStats": null
+    },
+    {
+      "id": "event-production-show-2027",
+      "title": "Event Production Show 2027",
+      "eventType": "exhibition",
+      "start": "2027-03-03",
+      "end": "2027-03-04",
+      "country": "Великобритания",
+      "city": "Лондон",
+      "venue": "Excel London",
+      "topic": "Производство мероприятий",
+      "url": "https://www.eventproductionshow.co.uk/",
+      "summary": "Выставка оборудования и услуг для массовых, спортивных, культурных и корпоративных мероприятий. Особое внимание уделяется инфраструктуре, безопасности и производственным технологиям.",
+      "description": [
+        "Выставка оборудования и услуг для массовых, спортивных, культурных и корпоративных мероприятий. Особое внимание уделяется инфраструктуре, безопасности и производственным технологиям.",
+        "Целевая аудитория: Продюсеры, технические директора, организаторы фестивалей и спортивных событий.",
+        "Условия допуска, расписание и регистрацию уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Производство мероприятий"
+      ],
+      "audience": "Продюсеры, технические директора, организаторы фестивалей и спортивных событий.",
+      "focus": "Изучите решения для управления потоками посетителей, временной инфраструктуры и технического обеспечения.",
+      "desc": "Выставка оборудования и услуг для массовых, спортивных, культурных и корпоративных мероприятий. Особое внимание уделяется инфраструктуре, безопасности и производственным технологиям.",
+      "practical": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "Mash Media",
+      "organizerContact": "https://www.eventproductionshow.co.uk/",
+      "registration": "https://www.eventproductionshow.co.uk/registration",
+      "registrationLabel": "Официальный сайт / регистрация",
+      "registrationNote": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
+      "timezone": "Europe/London",
+      "address": "Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "venueUrl": "https://www.excel.london/",
+      "checkedAt": "2026-12-30",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.eventproductionshow.co.uk/"
+        },
+        {
+          "name": "Информация организатора",
+          "url": "https://www.eventproductionshow.co.uk/about"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/exhibition-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/event-production-show-2027/event.ics",
+      "hours": [],
+      "materials": [],
+      "seriesId": "event-production-show",
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ.",
+      "previousEditionStats": null
+    },
+    {
+      "id": "international-confex-2027",
+      "title": "International Confex 2027",
+      "eventType": "exhibition",
+      "start": "2027-03-03",
+      "end": "2027-03-04",
+      "country": "Великобритания",
+      "city": "Лондон",
+      "venue": "Excel London",
+      "topic": "Выставочная индустрия и MICE",
+      "url": "https://www.international-confex.com/",
+      "summary": "Выставка поставщиков услуг для деловых мероприятий, конференций и выставок. Экспозиция объединяет площадки, агентства, технологические компании и туристические направления.",
+      "description": [
+        "Выставка поставщиков услуг для деловых мероприятий, конференций и выставок. Экспозиция объединяет площадки, агентства, технологические компании и туристические направления.",
+        "Целевая аудитория: Организаторы мероприятий, корпоративные заказчики, ассоциации и агентства.",
+        "Условия допуска, расписание и регистрацию уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Выставочная индустрия и MICE"
+      ],
+      "audience": "Организаторы мероприятий, корпоративные заказчики, ассоциации и агентства.",
+      "focus": "Сравните предложения площадок, подрядчиков и решения по устойчивому развитию мероприятий.",
+      "desc": "Выставка поставщиков услуг для деловых мероприятий, конференций и выставок. Экспозиция объединяет площадки, агентства, технологические компании и туристические направления.",
+      "practical": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "Mash Media",
+      "organizerContact": "https://www.international-confex.com/",
+      "registration": "https://www.international-confex.com/",
+      "registrationLabel": "Официальный сайт / регистрация",
+      "registrationNote": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
+      "timezone": "Europe/London",
+      "address": "Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "venueUrl": "https://www.excel.london/",
+      "checkedAt": "2026-12-30",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://www.international-confex.com/"
+        },
+        {
+          "name": "Информация организатора",
+          "url": "https://www.international-confex.com/about-confex"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/exhibition-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/international-confex-2027/event.ics",
+      "hours": [],
+      "materials": [],
+      "seriesId": "international-confex",
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ.",
+      "previousEditionStats": null
+    },
+    {
+      "id": "marketing-technology-live-london-2027",
+      "title": "Marketing Technology Live London 2027",
+      "eventType": "exhibition",
+      "start": "2027-11-10",
+      "end": "2027-11-11",
+      "country": "Великобритания",
+      "city": "Лондон",
+      "venue": "Excel London",
+      "topic": "Маркетинговые технологии",
+      "url": "https://eventtechlive.com/",
+      "summary": "Новая выставка маркетинговых технологий для специалистов событийной индустрии. Проходит одновременно с Event Tech Live; одна регистрация предоставляет доступ к обоим мероприятиям.",
+      "description": [
+        "Новая выставка маркетинговых технологий для специалистов событийной индустрии. Проходит одновременно с Event Tech Live; одна регистрация предоставляет доступ к обоим мероприятиям.",
+        "Целевая аудитория: Маркетологи, бренд-менеджеры, event-команды и специалисты по данным.",
+        "Условия допуска, расписание и регистрацию уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Маркетинговые технологии"
+      ],
+      "audience": "Маркетологи, бренд-менеджеры, event-команды и специалисты по данным.",
+      "focus": "Изучите инструменты MarTech, автоматизации, искусственного интеллекта и управления клиентским опытом.",
+      "desc": "Новая выставка маркетинговых технологий для специалистов событийной индустрии. Проходит одновременно с Event Tech Live; одна регистрация предоставляет доступ к обоим мероприятиям.",
+      "practical": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "AMP Events Limited",
+      "organizerContact": "https://eventtechlive.com/",
+      "registration": "https://eventtechlive.com/register-interest/",
+      "registrationLabel": "Официальный сайт / регистрация",
+      "registrationNote": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
+      "timezone": "Europe/London",
+      "address": "Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "venueUrl": "https://www.excel.london/",
+      "checkedAt": "2026-12-30",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://eventtechlive.com/"
+        },
+        {
+          "name": "Информация организатора",
+          "url": "https://eventtechlive.com/visitor-information/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/exhibition-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/marketing-technology-live-london-2027/event.ics",
+      "hours": [],
+      "materials": [],
+      "seriesId": "marketing-technology-live-london",
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ.",
+      "previousEditionStats": null
+    },
+    {
+      "id": "event-tech-live-london-2027",
+      "title": "Event Tech Live London 2027",
+      "eventType": "exhibition",
+      "start": "2027-11-10",
+      "end": "2027-11-11",
+      "country": "Великобритания",
+      "city": "Лондон",
+      "venue": "Excel London",
+      "topic": "Технологии для мероприятий",
+      "url": "https://eventtechlive.com/",
+      "summary": "Профессиональная выставка цифровых решений для организации мероприятий: регистрация, приложения, аналитика, искусственный интеллект и взаимодействие с аудиторией.",
+      "description": [
+        "Профессиональная выставка цифровых решений для организации мероприятий: регистрация, приложения, аналитика, искусственный интеллект и взаимодействие с аудиторией.",
+        "Целевая аудитория: Организаторы выставок и конференций, агентства, руководители цифровых проектов.",
+        "Условия допуска, расписание и регистрацию уточняйте на официальном сайте."
+      ],
+      "themes": [
+        "Технологии для мероприятий"
+      ],
+      "audience": "Организаторы выставок и конференций, агентства, руководители цифровых проектов.",
+      "focus": "Сравните решения поставщиков на демонстрациях и оцените применимость технологий для собственных мероприятий.",
+      "desc": "Профессиональная выставка цифровых решений для организации мероприятий: регистрация, приложения, аналитика, искусственный интеллект и взаимодействие с аудиторией.",
+      "practical": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
+      "organizerIds": [],
+      "organizerSearch": "AMP Events Limited",
+      "organizerContact": "https://eventtechlive.com/",
+      "registration": "https://eventtechlive.com/register-interest/",
+      "registrationLabel": "Официальный сайт / регистрация",
+      "registrationNote": "Условия допуска, расписание и регистрацию уточняйте на официальном сайте.",
+      "timezone": "Europe/London",
+      "address": "Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "venueUrl": "https://www.excel.london/",
+      "checkedAt": "2026-12-30",
+      "sources": [
+        {
+          "name": "Официальный сайт",
+          "url": "https://eventtechlive.com/"
+        },
+        {
+          "name": "Информация организатора",
+          "url": "https://eventtechlive.com/key-facts/"
+        }
+      ],
+      "sourcePresentation": "text",
+      "cover": "assets/events/exhibition-placeholder.webp",
+      "poster": "",
+      "ics": "exhibitions/event-tech-live-london-2027/event.ics",
+      "hours": [],
+      "materials": [],
+      "seriesId": "event-tech-live-london",
+      "coverCaption": "Временная обложка ЭКСПОСРЕДЫ.",
+      "previousEditionStats": {
+        "year": 2026,
+        "visitors": 2906,
+        "exhibitors": null,
+        "exhibitionArea": null,
+        "countries": null
+      }
+    },
+    {
       "id": "ficp-annual-conference-2027",
       "title": "FICP Annual Conference 2027",
       "eventType": "conference",

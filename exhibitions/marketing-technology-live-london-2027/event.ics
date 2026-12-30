@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:marketing-technology-live-london-2027@exposreda.ru
+DTSTAMP:20261230T180000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271112
+SUMMARY:Marketing Technology Live London 2027
+LOCATION:Excel London
+URL:https://exposreda.ru/exhibitions/marketing-technology-live-london-2027/
+END:VEVENT
+END:VCALENDAR
