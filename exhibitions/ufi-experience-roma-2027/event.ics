@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:ufi-experience-roma-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:UFI Experience Roma — Legacy & Reinvention
+LOCATION:Рим\, Италия
+URL:https://exposreda.ru/exhibitions/ufi-experience-roma-2027/
+END:VEVENT
+END:VCALENDAR

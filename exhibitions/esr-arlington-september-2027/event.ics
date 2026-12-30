@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:esr-arlington-september-2027@exposreda.ru
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Exhibit Sales Roundtable — Arlington September 2027
+LOCATION:Арлингтон\, США
+URL:https://exposreda.ru/exhibitions/esr-arlington-september-2027/
+END:VEVENT
+END:VCALENDAR
