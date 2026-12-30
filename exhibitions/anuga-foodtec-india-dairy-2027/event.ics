@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:anuga-foodtec-india-dairy-2027@exposreda.ru
+DTSTAMP:20261230T200000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:Anuga FoodTec India Dairy 2027
+LOCATION:Нью-Дели
+URL:https://exposreda.ru/exhibitions/anuga-foodtec-india-dairy-2027/
+END:VEVENT
+END:VCALENDAR
