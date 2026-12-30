@@ -1224,9 +1224,19 @@
   <url>
     <loc>https://exposreda.ru/exhibitions/esr-chicago-2027/</loc>
   </url>
-  <url><loc>https://exposreda.ru/exhibitions/esr-arlington-september-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/aar-arlington-october-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/esr-arlington-february-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/ufi-event-directors-summit-2027/</loc></url>
-  <url><loc>https://exposreda.ru/exhibitions/ufi-experience-roma-2027/</loc></url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/esr-arlington-september-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/aar-arlington-october-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/esr-arlington-february-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/ufi-event-directors-summit-2027/</loc>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/ufi-experience-roma-2027/</loc>
+  </url>
 </urlset>
