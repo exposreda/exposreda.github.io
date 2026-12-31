@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:di-marketing-communications-summit-2027@exposreda.ru
+DTSTAMP:20261231T073000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Marketing & Communications Summit 2027
+LOCATION:Майами\, США
+URL:https://exposreda.ru/exhibitions/di-marketing-communications-summit-2027/
+END:VEVENT
+END:VCALENDAR

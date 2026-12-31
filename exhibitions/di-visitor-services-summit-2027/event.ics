@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:di-visitor-services-summit-2027@exposreda.ru
+DTSTAMP:20261231T073000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Visitor Services Summit 2027
+LOCATION:Канзас-Сити\, США
+URL:https://exposreda.ru/exhibitions/di-visitor-services-summit-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EXPOSREDA//Events//RU
+BEGIN:VEVENT
+UID:di-advocacy-action-2027@exposreda.ru
+DTSTAMP:20261231T073000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271021
+SUMMARY:Advocacy & Action: The Destination Impact Event 2027
+LOCATION:Миннеаполис\, США
+URL:https://exposreda.ru/exhibitions/di-advocacy-action-2027/
+END:VEVENT
+END:VCALENDAR
