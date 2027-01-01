@@ -34,7 +34,7 @@
     "exhibitions": [
       "/exhibitions/uzglass-2027"
     ],
-    "organizerPath": null,
+    "organizerPath": "/organizers/yt-international-enterprise",
     "pdf": "documents/cooperation/uzglass-2027.pdf",
     "status": "document_confirmed",
     "publicationPermission": true,
@@ -50,7 +50,7 @@
     "exhibitions": [
       "/exhibitions/afriglass-windex-africa-2027"
     ],
-    "organizerPath": null,
+    "organizerPath": "/organizers/yt-international-enterprise",
     "pdf": "documents/cooperation/afriglass-windex-africa-2027.pdf",
     "status": "document_confirmed",
     "publicationPermission": true,
