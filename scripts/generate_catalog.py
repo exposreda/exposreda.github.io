@@ -50,7 +50,7 @@ for i,(label,rows) in enumerate(groups.items()):
     sections.append('<section class="event-section064" id="catalog-'+str(i)+'"><h2>'+escape(label)+' ('+str(len(rows))+')</h2><ul>'+links+'</ul></section>')
 nav=' · '.join('<a href="/catalog/#catalog-'+str(i)+'">'+escape(label)+'</a>' for i,label in enumerate(groups))
 main='<main><h1>Каталог материалов ЭКСПОСРЕДЫ</h1><p>Все разделы проекта в одном месте.</p><p>'+nav+'</p>'+''.join(sections)+'</main>'
-template,n=re.subn(r'<main(?:\\s[^>]*)?>[\\s\\S]*?</main>',lambda _:main,template,count=1)
+template,n=re.subn(r'<main(?:\s[^>]*)?>[\s\S]*?</main>',lambda _:main,template,count=1)
 assert n==1 and groups
 p=root/'catalog/index.html'; p.parent.mkdir(exist_ok=True); p.write_text(template,encoding='utf-8')
 print('Catalog entries:',sum(map(len,groups.values())))
