@@ -1491,6 +1491,12 @@
   <url>
     <loc>https://exposreda.ru/catalog/</loc>
   </url>
-<url><loc>https://exposreda.ru/organizers/zhenwei-exhibition-group/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://exposreda.ru/exhibitions/cippe-beijing-2027/</loc><lastmod>2027-01-01</lastmod></url>
+  <url>
+    <loc>https://exposreda.ru/organizers/zhenwei-exhibition-group/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://exposreda.ru/exhibitions/cippe-beijing-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
 </urlset>
