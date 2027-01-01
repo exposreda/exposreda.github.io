@@ -194,9 +194,52 @@ for label,groups in meta_groups.items():
     for value,group in groups.items():
         if len(group)>1:
             issue('METADATA DUPLICATE '+label,' | '.join(group))
+# Static internal link audit. JS-rendered links are outside this check.
+from urllib.parse import urljoin
+class InternalLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs=[]; self.base_href=None
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='base' and self.base_href is None and a.get('href'):
+            self.base_href=a['href']
+        if tag in ('a','area') and a.get('href'):
+            self.hrefs.append(a['href'])
+def local_path(u):
+    p=unquote(urlsplit(u).path)
+    return p[:-10] if p.endswith('/index.html') else p
+indexed={local_path(u):u for u in urls if u and u.startswith(base)}
+incoming=collections.defaultdict(set)
+broken=collections.defaultdict(set)
+link_checked=0
+for u in sorted(set(indexed.values())):
+    p=root/unquote(urlsplit(u).path.lstrip('/'))
+    if p.is_dir(): p=p/'index.html'
+    if not p.is_file() or p.suffix.lower() not in ('.html','.htm'): continue
+    parser=InternalLinks(); parser.feed(p.read_text(encoding='utf-8'))
+    link_checked+=1
+    effective=urljoin(u,parser.base_href or u)
+    for href in set(parser.hrefs):
+        href=href.strip()
+        if not href or href.startswith('#'): continue
+        try:
+            target=urlsplit(urljoin(effective,href))
+            if target.scheme not in ('http','https') or target.hostname!='exposreda.ru': continue
+            clean=base.rstrip('/')+target.path
+            key=local_path(clean)
+            if not exists(clean):
+                broken[clean].add(u); continue
+            if key not in indexed and key+'/' in indexed: key+='/'
+            if key in indexed and indexed[key]!=u: incoming[key].add(u)
+        except (ValueError,OSError): continue
+# Advisory only: dynamic navigation and JS-generated links can change reachability.
+link_advice=[('BROKEN STATIC LINK',f'{target}: '+ ' | '.join(sorted(sources))) for target,sources in sorted(broken.items())]
+link_advice += [('NO STATIC INBOUND LINK',u) for key,u in sorted(indexed.items()) if key!='/' and not incoming[key]]
 lines=['# EXPO technical audit','',f'Events: {len(events)}; publications: {len(pubs)}; sitemap: {len(urls)}; findings: {len(issues)}','','## 2027 calendar (start month)']+[f'- {m:02}: {months[m]}' for m in range(1,13)]+['','## Findings']+[f'- {k}: {v}' for k,v in issues]
 lines+=['','## Pending editorial verification']+[f'- {k}: {v}' for k,v in pending]
 lines+=['',f'## Metadata length recommendations ({meta_checked} pages checked)']+[f'- {k}: {v}' for k,v in meta_advice]
+lines+=['',f'## Static internal links ({link_checked} pages; advisory only)']+[f'- {k}: {v}' for k,v in link_advice]
 report='\n'.join(lines)+'\n'
 pathlib.Path('expo-audit.md').write_text(report,encoding='utf-8')
 print(report)
