@@ -46,6 +46,7 @@ for x in read_data('assets/editorial055.js')['publications']:
     if not any(add(base+'articles/'+v+'/') for v in [x.get('slug') or str(x['id']),str(x['id'])]): missing.append(('article',x['id']))
 for x in read_data('assets/events064-data.js')['events']:
     if not add(base+'exhibitions/'+x['id']+'/'): missing.append(('event',x['id']))
+add(base+'catalog/')
 if missing: print('Pages not eligible:',missing)
 assert len(seen)==len(top)
 ET.indent(tree,space='  ')
