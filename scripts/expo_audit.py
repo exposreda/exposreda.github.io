@@ -144,8 +144,59 @@ for x in pubs:
         target=p.url or u
         if target.startswith(base+'articles/') and exists(target):
             schema_check(target,x,False); break
+# Metadata audit of sitemap URLs (canonical indexable HTML pages).
+class PageMetadata(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.titles=[]; self.descriptions=[]; self.canonicals=[]
+        self.in_title=False; self.buf=[]; self.noindex=False
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='title':
+            self.in_title=True; self.buf=[]
+        if tag=='meta':
+            name=(a.get('name') or '').lower()
+            content=a.get('content') or ''
+            if name=='description': self.descriptions.append(content)
+            if name in ('robots','googlebot') and 'noindex' in content.lower(): self.noindex=True
+            if (a.get('http-equiv') or '').lower()=='refresh': self.noindex=True
+        if tag=='link' and 'canonical' in (a.get('rel') or '').lower().split():
+            self.canonicals.append(a.get('href'))
+    def handle_data(self,value):
+        if self.in_title: self.buf.append(value)
+    def handle_endtag(self,tag):
+        if tag=='title' and self.in_title:
+            self.titles.append(''.join(self.buf)); self.in_title=False
+def normalize_meta(value):
+    return ' '.join(value.split()).casefold()
+meta_groups={'TITLE':collections.defaultdict(list),'DESCRIPTION':collections.defaultdict(list)}
+meta_advice=[]
+meta_checked=0
+for u in sorted(set(v for v in urls if v and v.startswith(base))):
+    p=root/unquote(urlsplit(u).path.lstrip('/'))
+    if p.is_dir(): p=p/'index.html'
+    if not p.is_file() or p.suffix.lower() not in ('.html','.htm'): continue
+    m=PageMetadata(); m.feed(p.read_text(encoding='utf-8'))
+    if m.noindex:
+        issue('METADATA NONINDEXABLE SITEMAP',u); continue
+    if m.canonicals!=[u]:
+        issue('METADATA CANONICAL',f'{u}: {m.canonicals}')
+        if m.canonicals and u not in m.canonicals: continue
+    meta_checked+=1
+    for label,values,low,high in [('TITLE',m.titles,30,65),('DESCRIPTION',m.descriptions,70,160)]:
+        if len(values)!=1 or not normalize_meta(values[0]):
+            issue('METADATA '+label,f'{u}: missing, empty or multiple tags'); continue
+        value=' '.join(values[0].split())
+        meta_groups[label][normalize_meta(value)].append(u)
+        if not low<=len(value)<=high:
+            meta_advice.append((label,f'{u}: {len(value)} characters'))
+for label,groups in meta_groups.items():
+    for value,group in groups.items():
+        if len(group)>1:
+            issue('METADATA DUPLICATE '+label,' | '.join(group))
 lines=['# EXPO technical audit','',f'Events: {len(events)}; publications: {len(pubs)}; sitemap: {len(urls)}; findings: {len(issues)}','','## 2027 calendar (start month)']+[f'- {m:02}: {months[m]}' for m in range(1,13)]+['','## Findings']+[f'- {k}: {v}' for k,v in issues]
 lines+=['','## Pending editorial verification']+[f'- {k}: {v}' for k,v in pending]
+lines+=['',f'## Metadata length recommendations ({meta_checked} pages checked)']+[f'- {k}: {v}' for k,v in meta_advice]
 report='\n'.join(lines)+'\n'
 pathlib.Path('expo-audit.md').write_text(report,encoding='utf-8')
 print(report)
