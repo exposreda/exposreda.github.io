@@ -43,6 +43,8 @@ import re
 template=re.sub(r'<title>.*?</title>','<title>Каталог материалов и выставок | ЭКСПОСРЕДА</title>',template,count=1,flags=re.S)
 template=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="Каталог публикаций, выставок, организаторов и выставочных площадок ЭКСПОСРЕДЫ. Все разделы в одном списке.">',template,count=1)
 template=template.replace('https://exposreda.ru/about/','https://exposreda.ru/catalog/')
+template=template.replace('"@type": "AboutPage", "name": "О проекте ЭКСПОСРЕДА"','"@type": "CollectionPage", "name": "Каталог материалов ЭКСПОСРЕДЫ"')
+template=re.sub(r'<script src="assets/about06815.js[^>]*></script>','',template)
 template=re.sub(r'<meta property="og:(title|description)"[^>]*>','',template)
 sections=[]
 for i,(label,rows) in enumerate(groups.items()):
