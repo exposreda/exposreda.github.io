@@ -1,0 +1,22 @@
+name: EXPO performance inventory
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/performance_inventory.py'
+      - '.github/workflows/exposreda-performance.yml'
+  schedule:
+    - cron: '25 5 * * 1'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/performance_inventory.py | tee performance-inventory.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: performance-inventory
+          path: performance-inventory.txt
