@@ -234,6 +234,7 @@ for u in sorted(set(indexed.values())):
             if key in indexed and indexed[key]!=u: incoming[key].add(u)
         except (ValueError,OSError): continue
 # Advisory only: dynamic navigation and JS-generated links can change reachability.
+print(f'Static link coverage: {sum(bool(incoming[k]) for k in indexed if k != chr(47))}/{sum(k != chr(47) for k in indexed)} non-home sitemap pages with inbound links; {len(broken)} missing targets')
 link_advice=[('BROKEN STATIC LINK',f'{target}: '+ ' | '.join(sorted(sources))) for target,sources in sorted(broken.items())]
 link_advice += [('NO STATIC INBOUND LINK',u) for key,u in sorted(indexed.items()) if key!='/' and not incoming[key]]
 lines=['# EXPO technical audit','',f'Events: {len(events)}; publications: {len(pubs)}; sitemap: {len(urls)}; findings: {len(issues)}','','## 2027 calendar (start month)']+[f'- {m:02}: {months[m]}' for m in range(1,13)]+['','## Findings']+[f'- {k}: {v}' for k,v in issues]
