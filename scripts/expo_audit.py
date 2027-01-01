@@ -233,6 +233,21 @@ for u in sorted(set(indexed.values())):
             if key not in indexed and key+'/' in indexed: key+='/'
             if key in indexed and indexed[key]!=u: incoming[key].add(u)
         except (ValueError,OSError): continue
+# Measure shortest static navigation distance from the home page.
+outgoing=collections.defaultdict(set)
+for key,sources in incoming.items():
+    for source in sources: outgoing[local_path(source)].add(key)
+depth={'/':0}
+queue=collections.deque(['/'])
+while queue:
+    source=queue.popleft()
+    for target in outgoing[source]:
+        if target not in depth:
+            depth[target]=depth[source]+1
+            queue.append(target)
+depth_counts=collections.Counter(depth.values())
+depth_advice=[('STATIC DEPTH OVER 3',f'{indexed[k]}: {d} clicks') for k,d in sorted(depth.items()) if d>3 and k in indexed]
+depth_advice += [('STATIC UNREACHABLE',u) for k,u in sorted(indexed.items()) if k not in depth]
 # Advisory only: dynamic navigation and JS-generated links can change reachability.
 print(f'Static link coverage: {sum(bool(incoming[k]) for k in indexed if k != chr(47))}/{sum(k != chr(47) for k in indexed)} non-home sitemap pages with inbound links; {len(broken)} missing targets')
 link_advice=[('BROKEN STATIC LINK',f'{target}: '+ ' | '.join(sorted(sources))) for target,sources in sorted(broken.items())]
@@ -241,6 +256,7 @@ lines=['# EXPO technical audit','',f'Events: {len(events)}; publications: {len(p
 lines+=['','## Pending editorial verification']+[f'- {k}: {v}' for k,v in pending]
 lines+=['',f'## Metadata length recommendations ({meta_checked} pages checked)']+[f'- {k}: {v}' for k,v in meta_advice]
 lines+=['',f'## Static internal links ({link_checked} pages; advisory only)']+[f'- {k}: {v}' for k,v in link_advice]
+lines+=['','## Static navigation depth (advisory)']+[f'- {d} clicks: {n} pages' for d,n in sorted(depth_counts.items())]+[f'- {k}: {v}' for k,v in depth_advice]
 report='\n'.join(lines)+'\n'
 pathlib.Path('expo-audit.md').write_text(report,encoding='utf-8')
 print(report)
