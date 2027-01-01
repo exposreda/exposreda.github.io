@@ -12,7 +12,9 @@ window.Expo064 = {
       "topic": "Маркетинг территорий и деловой туризм",
       "url": "https://www.ustravel.org/sites/default/files/2026-10/KeyEventDates-2027.pdf",
       "desc": "Educational Seminar for Tourism Organizations — образовательная конференция профессионалов маркетинга туристических направлений. Организатор заявляет обучение, обмен идеями и профессиональное сотрудничество. Для представителей конгрессных бюро мероприятие интересно как площадка изучения подходов к продвижению территорий. Открытие регистрации запланировано на весну 2027 года.",
-      "organizerIds": [],
+      "organizerIds": [
+        "us-travel-association"
+      ],
       "organizerSearch": "U.S. Travel Association",
       "timezone": "America/Chicago",
       "cover": "assets/events/conference-placeholder.webp",
@@ -38,7 +40,9 @@ window.Expo064 = {
       "topic": "Маркетинг территорий и деловой туризм",
       "url": "https://destinationsinternational.org/upcoming-events",
       "desc": "Межфункциональный саммит специалистов по финансам, персоналу, операционной деятельности и технологиям организаций по развитию туристических направлений. Для руководителей конгрессных бюро и событийных команд актуальны вопросы организации внутренних процессов и взаимодействия подразделений. Детальная программа уточняется.",
-      "organizerIds": [],
+      "organizerIds": [
+        "destinations-international"
+      ],
       "organizerSearch": "Destinations International",
       "timezone": "America/Chicago",
       "cover": "assets/events/conference-placeholder.webp",
@@ -64,7 +68,9 @@ window.Expo064 = {
       "topic": "Маркетинг территорий и деловой туризм",
       "url": "https://destinationsinternational.org/advocacy-action-destination-impact-event",
       "desc": "Конференция объединяет направления общественного воздействия и представления интересов туристических территорий. В центре внимания развитие кадров, доступность, взаимодействие с местными сообществами, исследования и государственная политика. Для специалистов MICE полезна возможность изучить подходы к оценке общественной пользы деловых мероприятий.",
-      "organizerIds": [],
+      "organizerIds": [
+        "destinations-international"
+      ],
       "organizerSearch": "Destinations International",
       "timezone": "America/Chicago",
       "cover": "assets/events/conference-placeholder.webp",
@@ -90,7 +96,9 @@ window.Expo064 = {
       "topic": "Маркетинг территорий и деловой туризм",
       "url": "https://destinationsinternational.org/upcoming-events",
       "desc": "Однодневная профессиональная встреча специалистов по обслуживанию посетителей. Организатор заявляет интерактивные занятия и обмен опытом между коллегами. Для выставочных площадок и конгрессных бюро особенно актуальны вопросы информирования гостей и качества обслуживания. Саммит проходит в даты ежегодной конференции ассоциации; условия отдельной регистрации следует уточнить.",
-      "organizerIds": [],
+      "organizerIds": [
+        "destinations-international"
+      ],
       "organizerSearch": "Destinations International",
       "timezone": "America/Chicago",
       "cover": "assets/events/conference-placeholder.webp",
@@ -116,7 +124,9 @@ window.Expo064 = {
       "topic": "Маркетинг территорий и деловой туризм",
       "url": "https://destinationsinternational.org/2027-marketing-communications-summit",
       "desc": "Саммит специалистов по маркетингу территорий, коммуникациям и связям с общественностью. В программе обсуждение искусственного интеллекта, новых технологий, ожиданий аудитории и сторителлинга. Предусмотрен дополнительный практикум в Wynwood Walls. Для конгрессных бюро мероприятие полезно при разработке стратегии продвижения принимающего направления.",
-      "organizerIds": [],
+      "organizerIds": [
+        "destinations-international"
+      ],
       "organizerSearch": "Destinations International",
       "timezone": "America/New_York",
       "cover": "assets/events/conference-placeholder.webp",
@@ -142,7 +152,9 @@ window.Expo064 = {
       "topic": "MICE и деловой туризм",
       "url": "https://destinationsinternational.org/events/convention-sales-services-summit",
       "desc": "Профессиональный саммит специалистов по продажам и обслуживанию конгрессов. Образовательные направления рассчитаны на руководителей, специалистов по продвижению территорий и сотрудников конгрессных служб. В центре внимания — развитие команд, качество обслуживания клиентов и обмен практическим опытом.",
-      "organizerIds": [],
+      "organizerIds": [
+        "destinations-international"
+      ],
       "organizerSearch": "Destinations International",
       "timezone": "America/Phoenix",
       "cover": "assets/events/conference-placeholder.webp",
@@ -168,7 +180,9 @@ window.Expo064 = {
       "topic": "MICE и деловой туризм",
       "url": "https://destinationsinternational.org/events/ceo-summit",
       "desc": "Саммит руководителей организаций по развитию туристических направлений. Тематика включает стратегическое лидерство, устойчивое развитие, управление командами и профессиональное благополучие. Формат предполагает экспертные выступления и обсуждения с коллегами. Участникам следует заранее проверить требования к категории регистрации.",
-      "organizerIds": [],
+      "organizerIds": [
+        "destinations-international"
+      ],
       "organizerSearch": "Destinations International",
       "timezone": "America/Phoenix",
       "cover": "assets/events/conference-placeholder.webp",
@@ -2887,7 +2901,9 @@ window.Expo064 = {
       "topic": "MICE и организация мероприятий",
       "url": "https://destinationsinternational.org/upcoming-events",
       "desc": "Ежегодная встреча специалистов по маркетингу и управлению туристическими направлениями, включая конгрессные бюро. Практические сессии и обмен опытом.",
-      "organizerIds": [],
+      "organizerIds": [
+        "destinations-international"
+      ],
       "organizerSearch": "Destinations International",
       "timezone": "America/Chicago",
       "cover": "assets/events/conference-placeholder.webp",
@@ -19684,6 +19700,24 @@ window.Expo064 = {
         "https://koelnmesse.jp/"
       ],
       "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "destinations-international",
+      "name": "Destinations International",
+      "website": "https://destinationsinternational.org/",
+      "description": "Профессиональная ассоциация организаций по продвижению туристических направлений и конгрессных бюро.",
+      "sources": [
+        "https://destinationsinternational.org/"
+      ]
+    },
+    {
+      "id": "us-travel-association",
+      "name": "U.S. Travel Association",
+      "website": "https://www.ustravel.org/",
+      "description": "Американская отраслевая ассоциация туристической индустрии, организующая образовательный семинар ESTO.",
+      "sources": [
+        "https://www.ustravel.org/"
+      ]
     }
   ],
   "venues": [
