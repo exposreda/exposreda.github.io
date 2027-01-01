@@ -257,6 +257,33 @@ lines+=['','## Pending editorial verification']+[f'- {k}: {v}' for k,v in pendin
 lines+=['',f'## Metadata length recommendations ({meta_checked} pages checked)']+[f'- {k}: {v}' for k,v in meta_advice]
 lines+=['',f'## Static internal links ({link_checked} pages; advisory only)']+[f'- {k}: {v}' for k,v in link_advice]
 lines+=['','## Static navigation depth (advisory)']+[f'- {d} clicks: {n} pages' for d,n in sorted(depth_counts.items())]+[f'- {k}: {v}' for k,v in depth_advice]
+# Breadcrumb structured data coverage; recommendations, not indexing requirements.
+breadcrumb_advice=[]
+breadcrumb_checked=0
+breadcrumb_present=0
+for u in sorted(set(v for v in urls if v and v.startswith(base))):
+    if not urlsplit(u).path.startswith(('/articles/','/exhibitions/','/organizers/','/venues/')): continue
+    p=root/unquote(urlsplit(u).path.lstrip('/'))
+    if p.is_dir(): p=p/'index.html'
+    if not p.is_file(): continue
+    parser=Structured(); parser.feed(p.read_text(encoding='utf-8'))
+    breadcrumb_checked+=1
+    matches=[]
+    for block in parser.blocks:
+        try:
+            for n in nodes(json.loads(block)):
+                t=n.get('@type',[])
+                if t=='BreadcrumbList' or isinstance(t,list) and 'BreadcrumbList' in t: matches.append(n)
+        except ValueError: continue
+    if not matches:
+        breadcrumb_advice.append(('BREADCRUMB MISSING',u)); continue
+    breadcrumb_present+=1
+    if len(matches)!=1:
+        breadcrumb_advice.append(('BREADCRUMB MULTIPLE',u)); continue
+    items=matches[0].get('itemListElement')
+    if not isinstance(items,list) or len(items)<2 or any(not isinstance(x,dict) or x.get('@type')!='ListItem' or x.get('position')!=i or not x.get('name') or (i<len(items) and not x.get('item')) for i,x in enumerate(items,1)):
+        breadcrumb_advice.append(('BREADCRUMB STRUCTURE',u))
+lines+=['',f'## Breadcrumb coverage ({breadcrumb_present}/{breadcrumb_checked} pages; advisory)']+[f'- {k}: {v}' for k,v in breadcrumb_advice]
 report='\n'.join(lines)+'\n'
 pathlib.Path('expo-audit.md').write_text(report,encoding='utf-8')
 print(report)
